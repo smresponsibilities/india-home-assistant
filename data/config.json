@@ -1,0 +1,26 @@
+{
+  "title": "India Home Assistant",
+  "purpose": "Exact-model India availability and Home Assistant integration evidence.",
+  "kind": "home-assistant",
+  "categories": [
+    "Switches and plugs",
+    "Lighting",
+    "Fans and appliances",
+    "Sensors",
+    "Energy and gateways"
+  ],
+  "metadata_fields": [
+    "model",
+    "hardware_firmware",
+    "protocol",
+    "integration",
+    "setup",
+    "operation_local_cloud",
+    "offline_behavior",
+    "power_loss_recovery",
+    "availability",
+    "limitations",
+    "evidence_class"
+  ],
+  "launch_gate": "30 model-level records (proposed)"
+}
