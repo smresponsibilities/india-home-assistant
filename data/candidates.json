@@ -190,5 +190,41 @@
     "status": "under-review",
     "reason": "Tapo C220 pan/tilt camera official India catalog; V1 and V2 support pages https://www.tp-link.com/in/support/download/tapo-c220/v1/ and https://www.tp-link.com/in/support/download/tapo-c220/v2/. Exact C220 listed in https://www.home-assistant.io/integrations/tplink/. Do not infer all AI detection entities, local-only operation or compatibility across revisions; verify stock, firmware and authentication. No physical test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/smart-gardening-and-agriculture-solutions-66/sonoff-snzb-01p-zigbee-30-938",
+    "status": "under-review",
+    "reason": "SONOFF SNZB-01P wireless button; Indian store exact model and Zigbee2MQTT exact device https://www.zigbee2mqtt.io/devices/SNZB-01P.html. HA via MQTT discovery https://www.home-assistant.io/integrations/mqtt/. Requires compatible Zigbee coordinator and broker; verify revision, stock and button events. Not a certified emergency alarm. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-snzb-02p-zigbee-temperature-and-humidity-sensor-936",
+    "status": "under-review",
+    "reason": "SONOFF SNZB-02P temperature/humidity sensor; Indian shop exact model and https://www.zigbee2mqtt.io/devices/SNZB-02P.html; HA via MQTT https://www.home-assistant.io/integrations/mqtt/. Distinct from SNZB-02D; verify stock, revision, calibration, coordinator and reporting interval. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-snzb-03p-zigbee30-motion-sensor-5-seconds-faster-detection-smart-home-security-human-body-detection-smart-scene-via-ewelink-work-with-alexa-google-home-934",
+    "status": "under-review",
+    "reason": "SONOFF SNZB-03P PIR motion sensor; Indian shop exact model and https://www.zigbee2mqtt.io/devices/SNZB-03P; HA via MQTT https://www.home-assistant.io/integrations/mqtt/. Distinct from 03PR2 and mmWave presence sensors; verify revision, stock and occupancy timeout. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-senseguard-motion-gen2-zigbee-motion-sensor-snzb-03pr2-1558",
+    "status": "under-review",
+    "reason": "SONOFF SNZB-03PR2 second-generation motion sensor, listed separately by Indian store and exact model https://www.zigbee2mqtt.io/devices/SNZB-03PR2.html; HA via MQTT https://www.home-assistant.io/integrations/mqtt/. Verify revision, firmware, stock and exposed features; not interchangeable with 03P. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c520ws/",
+    "status": "under-review",
+    "reason": "Tapo C520WS outdoor pan/tilt camera; official India catalog and V1/V2 evidence https://www.tp-link.com/in/support/faq/4191/; exact model named by https://www.home-assistant.io/integrations/tplink/. Regional stock/regulatory uncertainty reported at https://community.tp-link.com/en/home/forum/topic/856008 (unverified user reports); verify availability, firmware, camera credentials and third-party compatibility before admission. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c325wb/",
+    "status": "under-review",
+    "reason": "Tapo C325WB outdoor camera; India product page and support https://www.tp-link.com/in/support/download/tapo-c325wb/; exact model named by https://www.home-assistant.io/integrations/tplink/. Verify stock, revision, local stream and camera-account configuration; regional availability uncertain. No physical test.",
+    "checked_on": "2026-12-16"
   }
 ]
