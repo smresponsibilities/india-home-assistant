@@ -106,5 +106,11 @@
     "status": "under-review",
     "reason": "SONOFF SNZB-06P24 24 GHz mmWave presence sensor India product listing, exact-model Zigbee2MQTT https://www.zigbee2mqtt.io/devices/SNZB-06P24.html documents occupancy zones and OTA. Verify stock, exact model/firmware, coordinator and actual pairing; no physical test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://in.poshace.com/broadlink-rm4-mini-smart-remote-2-4ghz-wi-fi-only-ir-blaster-hub-for-smart-home-automation-infrared-tv-air-conditioner-remote-replacement-compatible-with-alexa-google-assistant-ifttt.html",
+    "status": "under-review",
+    "reason": "Broadlink RM4 mini exact model, India-facing import-to-order retailer listing observed 2026-12-16: INR 4139 prepaid / 4599 COD including duties and taxes; not domestic stock, retailer estimates 12–21 days. Official HA integration https://www.home-assistant.io/integrations/broadlink/ lists RM4 mini as IR remote; 2.4 GHz Wi-Fi, not RF. Verify setup/unlock, firmware, actual availability and local operation. No physical test.",
+    "checked_on": "2026-12-16"
   }
 ]
