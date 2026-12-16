@@ -4,5 +4,6 @@ Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exa
 Second expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.
 Third expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.
 Fourth expansion: Three SONOFF models separately matched against exact Zigbee2MQTT documentation and Indian storefront; stock and firmware remain unknown.
+Fifth expansion: India download catalog and HA supported-model list intersected by exact model; no inference of retail availability from support listings. Tapo H110 launch saved as lead only, not confirmed HA support. SONOFF dongle-E store text has conflicting chipset wording; rely on exact adapter documentation and confirm hardware before purchase.
 
-28 structured observations; 37 source-register entries; 0 structured contradictions; 43 candidate URLs. All under review. CSV is a flat convenience export; JSON retains provenance and contradictions. No automated admission.
+52 structured observations; 51 source-register entries; 0 structured contradictions; 57 candidate URLs. All under review. CSV is a flat convenience export; JSON retains provenance and contradictions. No automated admission.

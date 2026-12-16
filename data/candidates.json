@@ -256,5 +256,89 @@
     "status": "under-review",
     "reason": "Exact model occupancy zone and radar controls. See structured source register; unresolved fields remain unknown.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/?type=smb",
+    "status": "under-review",
+    "reason": "India support catalog model names, not confirmation of Indian retail stock or regional electrical variant. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-bulb/tapo-l920-5/",
+    "status": "under-review",
+    "reason": "India light strip product listing. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-bulb/tapo-l930-5/",
+    "status": "under-review",
+    "reason": "India light strip product listing. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/press/news/22533/",
+    "status": "under-review",
+    "reason": "India product launch; exact model not in official HA list. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-zbmini-zigbee-two-way-smart-switch-981",
+    "status": "under-review",
+    "reason": "India storefront exact model. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-zbminil2-extreme-zigbee-mini-smart-switch-1283",
+    "status": "under-review",
+    "reason": "India storefront exact model. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/category/zigbee-devices-58",
+    "status": "under-review",
+    "reason": "India storefront model listing. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/ZBMINI",
+    "status": "under-review",
+    "reason": "Exact model switch support. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/ZBMINIL2.html",
+    "status": "under-review",
+    "reason": "Exact model switch; end device, not router. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/ZBMINIR2.html",
+    "status": "under-review",
+    "reason": "Exact model switch and detached relay controls. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/productssonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e-995",
+    "status": "under-review",
+    "reason": "India exact adapter listing; chipset listing inconsistent. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-zb-dongle-p-zigbee-30-usb-dongle-plus-wireless-zigbee-gateway-analyzer-zigbee2mqtt-usb-interface-capture-with-antenna-979?attribute_values=2",
+    "status": "under-review",
+    "reason": "India exact adapter listing. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/guide/adapters/emberznet.html",
+    "status": "under-review",
+    "reason": "ZBDongle-E adapter support. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/guide/adapters/zstack.html",
+    "status": "under-review",
+    "reason": "ZBDongle-P CC2652P versus E EFR32MG21 adapter distinction. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
   }
 ]
