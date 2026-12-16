@@ -100,5 +100,11 @@
     "status": "under-review",
     "reason": "SwitchBot Bot button pusher, Indian retailer listing; exact Bot (WoHand) supported via official local Bluetooth integration https://www.home-assistant.io/integrations/switchbot/. Vendor hub is optional for remote access, not established as necessary for local HA Bluetooth. Verify exact model, stock, Bluetooth range and pairing; no physical test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-senseguard-presence-core-24ghz-zigbee-human-presence-sensor-s-1556",
+    "status": "under-review",
+    "reason": "SONOFF SNZB-06P24 24 GHz mmWave presence sensor India product listing, exact-model Zigbee2MQTT https://www.zigbee2mqtt.io/devices/SNZB-06P24.html documents occupancy zones and OTA. Verify stock, exact model/firmware, coordinator and actual pairing; no physical test.",
+    "checked_on": "2026-12-16"
   }
 ]
