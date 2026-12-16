@@ -4,6 +4,7 @@ from datetime import date
 from urllib.parse import urlencode, urlsplit
 
 from validate import safe_url
+from maintenance_ha_evidence import supporting_urls
 
 ACTIVE = frozenset({"under-review", "requires-manual-verification", "pending", "approved"})
 SEARCH = {
@@ -47,6 +48,8 @@ def inspect_candidates(entries, candidates, config, monitor, today, mode, repo_k
                 if isinstance(u, str)}
     admitted_roots = {repo_key(u) for u in admitted} - {None}
     urls = {u for c in active if (u := candidate_url(c.get("url"))) and u not in admitted}
+    if kind == "home-assistant":
+        urls.update(supporting_urls(active) - admitted)
     # Resume queues can hold personal documents. Do not fetch any candidate
     # source or repository until explicit admission and consent.
     roots = ({repo_key(u) for u in urls} - {None} - admitted_roots) if kind != "resumes" else set()

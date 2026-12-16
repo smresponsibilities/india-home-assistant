@@ -1,11 +1,15 @@
 """Read-only adapters for explicit, official package/store/manifest source URLs."""
 import re
+from maintenance_ha_evidence import compatibility_adapter
 from urllib.parse import quote, urlsplit, unquote
 
 NAME = r"[A-Za-z0-9][A-Za-z0-9._+-]{0,127}"
 
 
 def adapter(url):
+    compatibility = compatibility_adapter(url)
+    if compatibility:
+        return compatibility
     try:
         p = urlsplit(url)
         if p.scheme != "https" or p.netloc != p.hostname or p.query or p.fragment:

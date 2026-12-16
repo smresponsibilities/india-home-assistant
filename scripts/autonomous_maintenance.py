@@ -16,6 +16,7 @@ from check_links import public_endpoint, PinnedHTTPS
 from validate import ROOT, load, validate
 from review_freshness import review
 from maintenance_adapters import adapter, parse_metadata
+from maintenance_ha_evidence import parse_compatibility
 from maintenance_candidates import inspect_candidates
 
 REPO = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]*/[A-Za-z0-9_.-]+")
@@ -141,7 +142,8 @@ class Monitor:
                 return {"state": "unavailable", "http": status}, None
         if adapter_kind:
             try:
-                value = parse_metadata(adapter_kind, json.loads(body))
+                value = (parse_compatibility(adapter_kind, url, body) if adapter_kind in ("ha-core-evidence", "zigbee-model-evidence")
+                         else parse_metadata(adapter_kind, json.loads(body)))
                 digest = hashlib.sha256(json.dumps(value, sort_keys=True).encode()).hexdigest()
                 state = "baseline" if not old.get("digest") else (
                     "unchanged" if old["digest"] == digest else "changed-review")
@@ -265,6 +267,14 @@ def main():
         ):
             result, data = monitor.get(url, adapter_kind=kind)
             report["live_probes"][kind] = dict(result, metadata=data)
+        if config["kind"] == "home-assistant":
+            report["optional_compatibility_probes"] = {}
+            for url in ("https://www.home-assistant.io/integrations/tradfri/",
+                        "https://www.zigbee2mqtt.io/devices/ICPSHC24-30EU-IL-1_ICPSHC24-10EU-IL-2.html"):
+                kind, endpoint = adapter(url)
+                result, data = monitor.get(endpoint, adapter_kind=kind)
+                report["optional_compatibility_probes"][url] = dict(result, metadata=data)
+                print("Compatibility probe", url, result["state"], result.get("http"))
         for kind, result in report["live_probes"].items():
             print("Live probe", kind, result["state"], result.get("http"))
     report["catalog_sha256"] = hashlib.sha256((ROOT / "data/entries.json").read_bytes()).hexdigest()
