@@ -220,5 +220,41 @@
     "status": "under-review",
     "reason": "BADRING exact model; India retail evidence missing. Stock and hardware revision remain unknown unless documented.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-zigbee-door-window-sensor-snzb-04p-932",
+    "status": "under-review",
+    "reason": "India storefront exact contact sensor. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-snzb-06p-zigbee-human-presence-sensor-933",
+    "status": "under-review",
+    "reason": "India storefront 5.8 GHz presence sensor. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-senseguard-presence-core-24ghz-zigbee-human-presence-sensor-s-1556",
+    "status": "under-review",
+    "reason": "India storefront 24 GHz presence sensor. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/SNZB-04P.html",
+    "status": "under-review",
+    "reason": "Exact model tamper, battery and voltage entities. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/SNZB-06P.html",
+    "status": "under-review",
+    "reason": "Exact model occupancy and adjustable timeout/sensitivity. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/SNZB-06P24.html",
+    "status": "under-review",
+    "reason": "Exact model occupancy zone and radar controls. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
   }
 ]

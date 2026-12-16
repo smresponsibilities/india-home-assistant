@@ -232,6 +232,48 @@
       "scope": "BADRING exact model; India retail evidence missing",
       "observed_on": "2026-12-16",
       "kind": "community"
+    },
+    {
+      "id": "sonoff-04p-in",
+      "url": "https://www.sonoff.in/shop/sonoff-zigbee-door-window-sensor-snzb-04p-932",
+      "scope": "India storefront exact contact sensor",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-06p-in",
+      "url": "https://www.sonoff.in/shop/sonoff-snzb-06p-zigbee-human-presence-sensor-933",
+      "scope": "India storefront 5.8 GHz presence sensor",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-06p24-in",
+      "url": "https://www.sonoff.in/shop/sonoff-senseguard-presence-core-24ghz-zigbee-human-presence-sensor-s-1556",
+      "scope": "India storefront 24 GHz presence sensor",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "z2m-04p",
+      "url": "https://www.zigbee2mqtt.io/devices/SNZB-04P.html",
+      "scope": "Exact model tamper, battery and voltage entities",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "z2m-06p",
+      "url": "https://www.zigbee2mqtt.io/devices/SNZB-06P.html",
+      "scope": "Exact model occupancy and adjustable timeout/sensitivity",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "z2m-06p24",
+      "url": "https://www.zigbee2mqtt.io/devices/SNZB-06P24.html",
+      "scope": "Exact model occupancy zone and radar controls",
+      "observed_on": "2026-12-16",
+      "kind": "community"
     }
   ],
   "records": [
@@ -1289,7 +1331,142 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "sonoff-snzb-04p",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "SNZB-04P Door/window sensor",
+        "retail_identifier": "SNZB-04P",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model documented: tamper, battery and voltage; coordinator and MQTT bridge required; no physical verification",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-04p-in"
+        ],
+        "product": [
+          "sonoff-04p-in"
+        ],
+        "retail_identifier": [
+          "sonoff-04p-in"
+        ],
+        "india_listing": [
+          "sonoff-04p-in"
+        ],
+        "protocol": [
+          "sonoff-04p-in"
+        ],
+        "integration": [
+          "z2m-04p"
+        ],
+        "integration_scope": [
+          "z2m-04p"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-snzb-06p",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "SNZB-06P 5.8 GHz presence sensor",
+        "retail_identifier": "SNZB-06P",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model documented: occupancy, timeout and sensitivity; coordinator and MQTT bridge required; no physical verification",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-06p-in"
+        ],
+        "product": [
+          "sonoff-06p-in"
+        ],
+        "retail_identifier": [
+          "sonoff-06p-in"
+        ],
+        "india_listing": [
+          "sonoff-06p-in"
+        ],
+        "protocol": [
+          "sonoff-06p-in"
+        ],
+        "integration": [
+          "z2m-06p"
+        ],
+        "integration_scope": [
+          "z2m-06p"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-snzb-06p24",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "SNZB-06P24 24 GHz presence sensor",
+        "retail_identifier": "SNZB-06P24",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model documented: occupancy zones and radar sensitivity; coordinator and MQTT bridge required; no physical verification",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-06p24-in"
+        ],
+        "product": [
+          "sonoff-06p24-in"
+        ],
+        "retail_identifier": [
+          "sonoff-06p24-in"
+        ],
+        "india_listing": [
+          "sonoff-06p24-in"
+        ],
+        "protocol": [
+          "sonoff-06p24-in"
+        ],
+        "integration": [
+          "z2m-06p24"
+        ],
+        "integration_scope": [
+          "z2m-06p24"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed."
+  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Three SONOFF models separately matched against exact Zigbee2MQTT documentation and Indian storefront; stock and firmware remain unknown."
 }

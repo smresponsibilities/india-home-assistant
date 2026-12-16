@@ -24,3 +24,6 @@
 "ikea-e2013","2026-12-16","under-review","IKEA","PARASOLL","E2013","","","","","Zigbee2MQTT","Exact model; upstream warns of battery drain and recurring unavailability; India retail listing missing","","","","",""
 "ikea-e2134","2026-12-16","under-review","IKEA","VALLHORN","E2134","","","","","Zigbee2MQTT","Exact model documented; India retail listing missing","","","","",""
 "ikea-e2202","2026-12-16","under-review","IKEA","BADRING","E2202","","","","","Zigbee2MQTT","Exact model documented; India retail listing missing","","","","",""
+"sonoff-snzb-04p","2026-12-16","under-review","SONOFF","SNZB-04P Door/window sensor","SNZB-04P","","true","","Zigbee","Zigbee2MQTT","Exact model documented: tamper, battery and voltage; coordinator and MQTT bridge required; no physical verification","","","","",""
+"sonoff-snzb-06p","2026-12-16","under-review","SONOFF","SNZB-06P 5.8 GHz presence sensor","SNZB-06P","","true","","Zigbee","Zigbee2MQTT","Exact model documented: occupancy, timeout and sensitivity; coordinator and MQTT bridge required; no physical verification","","","","",""
+"sonoff-snzb-06p24","2026-12-16","under-review","SONOFF","SNZB-06P24 24 GHz presence sensor","SNZB-06P24","","true","","Zigbee","Zigbee2MQTT","Exact model documented: occupancy zones and radar sensitivity; coordinator and MQTT bridge required; no physical verification","","","","",""
