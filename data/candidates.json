@@ -178,5 +178,17 @@
     "status": "under-review",
     "reason": "Xiaomi Smart Air Purifier 4 India SKU model AC-M16-SC, 2.4 GHz Wi-Fi. Exact physical model and protocol ID zhimi.airp.mb5 explicitly listed at https://www.home-assistant.io/integrations/xiaomi_miio/. MiOT controls, fan modes, sensors; verify account setup, token handling, firmware, stock and actual local/cloud behavior. No physical test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c210/",
+    "status": "under-review",
+    "reason": "Tapo C210 pan/tilt Wi-Fi camera listed by TP-Link India including V1 product page https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c210/v1/. Exact C210 listed in official HA integration https://www.home-assistant.io/integrations/tplink/. Verify Indian stock, hardware revision, firmware, local streaming and third-party authentication; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c220/",
+    "status": "under-review",
+    "reason": "Tapo C220 pan/tilt camera official India catalog; V1 and V2 support pages https://www.tp-link.com/in/support/download/tapo-c220/v1/ and https://www.tp-link.com/in/support/download/tapo-c220/v2/. Exact C220 listed in https://www.home-assistant.io/integrations/tplink/. Do not infer all AI detection entities, local-only operation or compatibility across revisions; verify stock, firmware and authentication. No physical test.",
+    "checked_on": "2026-12-16"
   }
 ]
