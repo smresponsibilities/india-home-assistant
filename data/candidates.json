@@ -306,12 +306,6 @@
     "checked_on": "2026-12-16"
   },
   {
-    "url": "https://github.com/selvakk2k/ha-panasonic-ac-in",
-    "status": "under-review",
-    "reason": "Creator @selvakk2k explicitly approved inclusion with “Sure, go ahead” in issue #2: https://github.com/smresponsibilities/india-home-assistant/issues/2#issuecomment-7737035482. Consent is satisfied; do not request it again. Apache-2.0 custom Home Assistant integration for India-market Panasonic air conditioners using MirAIe. Its README describes cloud MQTT, local UDP, Matter and local IR fallback, energy statistics and inverter diagnostics. This remains a research candidate, not a model-level catalog entry: exact supported Panasonic India model numbers/revisions, firmware matrix, cloud credential handling, local-network permissions and independent test evidence must be verified before publishing under the repo's exact-model criteria. No physical testing claimed.",
-    "checked_on": "2026-12-16"
-  },
-  {
     "url": "https://github.com/selvakk2k/ha-bldc-fan-ir",
     "status": "under-review",
     "reason": "MIT-licensed Home Assistant custom integration for Indian BLDC ceiling fans using IR blasters. README documents native fan entities, speed tiers, timer modes and smart power-switch bindings; named supported brands include Atomberg, Superfan, Orient, Activa and Goldmedal, with ESPHome/Broadlink/Tuya multi-blaster dispatch. Verify the exact remote protocol and fan model before use; IR control may not provide true device state feedback, and power restoration behavior depends on the fan and smart switch. No physical testing or manufacturer affiliation.",
