@@ -4,5 +4,53 @@
     "status": "under-review",
     "reason": "IKEA TRÅDFRI 30 W LED driver, India article 403.426.62. Integration evidence: https://www.home-assistant.io/integrations/tradfri/ and https://www.zigbee2mqtt.io/devices/ICPSHC24-30EU-IL-1_ICPSHC24-10EU-IL-2.html. Exact hardware revision mapping and local availability not confirmed; no physical test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-plug/tapo-p110/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo P110 India product page: Wi-Fi energy-monitoring plug. HA official TP-Link Smart Home lists P110: https://www.home-assistant.io/integrations/tplink/. Firmware, Indian socket/revision, availability, setup and offline behavior still need verification; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-bulb/tapo-l530e/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo L530E India product page: multicolor Wi-Fi bulb. Official HA TP-Link Smart Home lists L530E: https://www.home-assistant.io/integrations/tplink/. Revision, socket type, retail stock and offline setup unknown; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-l510e/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo L510E India support listing; official HA TP-Link Smart Home lists model https://www.home-assistant.io/integrations/tplink/. India support listing is not proof of retail stock or electrical variant; hold.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-p100/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo P100 India support listing V2; official HA TP-Link Smart Home lists P100 https://www.home-assistant.io/integrations/tplink/. Indian plug/socket compatibility, stock and exact firmware unknown; hold.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-p115/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo P115 India support listing V1; official HA TP-Link Smart Home lists P115 https://www.home-assistant.io/integrations/tplink/. International voltage and socket variants differ; India support page is not proof of local retail compatibility; hold.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c100/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C100 India product page; official HA TP-Link Smart Home lists C100 https://www.home-assistant.io/integrations/tplink/. Revision, local stream capabilities, account/setup and offline behavior unknown; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c200/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C200 India product page; official HA TP-Link Smart Home lists C200 https://www.home-assistant.io/integrations/tplink/. India V1 page https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c200/v1/; revision-specific feature verification pending; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c210/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C210 India product page; official HA TP-Link Smart Home lists C210 https://www.home-assistant.io/integrations/tplink/. India V1 page https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c210/v1/; revision-specific local control, stock and offline behavior pending; no physical test.",
+    "checked_on": "2026-12-16"
   }
 ]
