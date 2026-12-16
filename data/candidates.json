@@ -136,5 +136,11 @@
     "status": "under-review",
     "reason": "Croma 43-inch 2026 QLED Google TV exact model CREL043UGQ024652, Indian retailer product listing and explicit verified model in https://www.home-assistant.io/integrations/croma_infrared/; new core integration December 2026 https://www.home-assistant.io/blog/2026/12/02/release-202612/. Requires configured IR emitter; commands one-way, assumed rather than measured state. Other models not certified by this evidence. Stock and physical testing pending.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.ikea.com/in/en/customer-service/product-support/support-for-dirigera-hub-and-ikea-home-smart-app-pub28333db0/",
+    "status": "under-review",
+    "reason": "IKEA DIRIGERA hub India official support page; Home Assistant https://www.home-assistant.io/integrations/tradfri/ explicitly supports DIRIGERA via Matter or HomeKit device, not legacy TRADFRI integration. Matter bridge documentation https://www.home-assistant.io/integrations/matter/. Exact India retail SKU, stock, firmware and exposed device entities unverified; no physical test.",
+    "checked_on": "2026-12-16"
   }
 ]
