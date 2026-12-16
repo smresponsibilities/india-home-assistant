@@ -268,5 +268,29 @@
     "status": "under-review",
     "reason": "Tapo C225 pan/tilt camera; Indian catalog https://www.tp-link.com/in/home-networking/cloud-camera/?app=tapo&page=2 and V1/V2 support https://www.tp-link.com/in/support/download/tapo-c225/v2/. Exact model in https://www.home-assistant.io/integrations/tplink/. Camera account required for live view; verify firmware, third-party compatibility, privacy and regional availability. No physical test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-bulb/tapo-l900-5/",
+    "status": "under-review",
+    "reason": "Tapo L900-5 Wi-Fi light strip, official India catalog and V1.20 support https://www.tp-link.com/in/support/download/tapo-l900-5/. Exact model supported by https://www.home-assistant.io/integrations/tplink/. Tapo cloud credentials required for integration authentication; verify firmware, effects, offline behavior and retail stock. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-bulb/tapo-l930-5/",
+    "status": "under-review",
+    "reason": "Tapo L930-5 multicolor light strip, official India catalog and support https://www.tp-link.com/in/support/download/tapo-l930-5/. Exact model in https://www.home-assistant.io/integrations/tplink/. Verify revision, firmware, effect controls, authentication and stock; do not infer all vendor app features are available locally. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-snzb-06p-zigbee-human-presence-sensor-933",
+    "status": "under-review",
+    "reason": "SONOFF SNZB-06P Zigbee presence sensor India store listing; distinct from SNZB-06P24. Exact Zigbee2MQTT documentation https://www.zigbee2mqtt.io/devices/SNZB-06P.html confirms occupancy, sensitivity, timeout, illumination and OTA. Vendor firmware guide https://www.sonoff.in/blog/product-guides-3/snzb-06p-firmware-upgrade-and-home-assistant-operation-guide-111 identifies firmware-dependent minimum timeout. Verify stock, revision, coordinator and actual detection. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-zigbee-water-leak-sensor-snzb-05p-937",
+    "status": "under-review",
+    "reason": "SONOFF SNZB-05P Zigbee water leak sensor India store listing; exact Zigbee2MQTT support https://www.zigbee2mqtt.io/devices/SNZB-05P.html exposes water_leak, battery and battery_low with OTA support. Detection cable bundle is same sensor model, not a separate candidate. Verify stock, coordinator and firmware; no physical leak test or guaranteed flood protection.",
+    "checked_on": "2026-12-16"
   }
 ]
