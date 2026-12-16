@@ -141,6 +141,97 @@
       "scope": "India V1 motion sensor listing",
       "observed_on": "2026-12-16",
       "kind": "official"
+    },
+    {
+      "id": "tapo-t110-in",
+      "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t110/",
+      "scope": "India contact sensor product",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-t310-in",
+      "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t310/",
+      "scope": "India temperature humidity sensor product",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-t315-in",
+      "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t315/",
+      "scope": "India temperature humidity monitor product",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-t300-in",
+      "url": "https://www.tp-link.com/in/support/faq/3658/",
+      "scope": "India water leak sensor support FAQ; no retail stock proof",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-s200b-in",
+      "url": "https://www.tp-link.com/in/home-networking/smart-switch/tapo-s200b/",
+      "scope": "India smart button product",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-s200d-in",
+      "url": "https://www.tp-link.com/in/home-networking/smart-switch/tapo-s200d/",
+      "scope": "India dimmer remote product",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-02p-in",
+      "url": "https://www.sonoff.in/shop/sonoff-snzb-02p-zigbee-temperature-and-humidity-sensor-936",
+      "scope": "India storefront exact model listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-03p-in",
+      "url": "https://www.sonoff.in/shop/sonoff-snzb-03p-zigbee30-motion-sensor-5-seconds-faster-detection-smart-home-security-human-body-detection-smart-scene-via-ewelink-work-with-alexa-google-home-934",
+      "scope": "India storefront exact model listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "z2m-02p",
+      "url": "https://www.zigbee2mqtt.io/devices/SNZB-02P.html",
+      "scope": "Exact-model Zigbee2MQTT compatibility",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "z2m-03p",
+      "url": "https://www.zigbee2mqtt.io/devices/SNZB-03P",
+      "scope": "Exact-model Zigbee2MQTT compatibility",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "z2m-ikea-parasoll",
+      "url": "https://www.zigbee2mqtt.io/devices/E2013.html",
+      "scope": "PARASOLL exact model and known battery/availability issues; Indian retail evidence missing",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "z2m-ikea-vallhorn",
+      "url": "https://www.zigbee2mqtt.io/devices/E2134.html",
+      "scope": "VALLHORN exact model; India retail evidence missing",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "z2m-ikea-badring",
+      "url": "https://www.zigbee2mqtt.io/devices/E2202.html",
+      "scope": "BADRING exact model; India retail evidence missing",
+      "observed_on": "2026-12-16",
+      "kind": "community"
     }
   ],
   "records": [
@@ -742,7 +833,463 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "tapo-t110",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo T110 contact sensor",
+        "retail_identifier": "T110",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official Home Assistant hub-connected model list; exact Indian hardware revision untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-t110-in"
+        ],
+        "product": [
+          "tapo-t110-in"
+        ],
+        "retail_identifier": [
+          "tapo-t110-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-t110-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-t310",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo T310 temperature and humidity sensor",
+        "retail_identifier": "T310",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official Home Assistant hub-connected model list; exact Indian hardware revision untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-t310-in"
+        ],
+        "product": [
+          "tapo-t310-in"
+        ],
+        "retail_identifier": [
+          "tapo-t310-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-t310-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-t315",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo T315 temperature and humidity monitor",
+        "retail_identifier": "T315",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official Home Assistant hub-connected model list; exact Indian hardware revision untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-t315-in"
+        ],
+        "product": [
+          "tapo-t315-in"
+        ],
+        "retail_identifier": [
+          "tapo-t315-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-t315-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-t300",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo T300 water leak sensor",
+        "retail_identifier": "T300",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official Home Assistant hub-connected model list; exact Indian hardware revision untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-t300-in"
+        ],
+        "product": [
+          "tapo-t300-in"
+        ],
+        "retail_identifier": [
+          "tapo-t300-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-s200b",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo S200B smart button",
+        "retail_identifier": "S200B",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official Home Assistant hub-connected model list; exact Indian hardware revision untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-s200b-in"
+        ],
+        "product": [
+          "tapo-s200b-in"
+        ],
+        "retail_identifier": [
+          "tapo-s200b-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-s200b-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-s200d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo S200D remote dimmer",
+        "retail_identifier": "S200D",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official Home Assistant hub-connected model list; exact Indian hardware revision untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-s200d-in"
+        ],
+        "product": [
+          "tapo-s200d-in"
+        ],
+        "retail_identifier": [
+          "tapo-s200d-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-s200d-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-snzb-02p",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "SNZB-02P temperature and humidity sensor",
+        "retail_identifier": "SNZB-02P",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee 3.0",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model documented by Zigbee2MQTT; Home Assistant via MQTT requires compatible coordinator; physical setup untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-02p-in"
+        ],
+        "product": [
+          "sonoff-02p-in"
+        ],
+        "retail_identifier": [
+          "sonoff-02p-in"
+        ],
+        "india_listing": [
+          "sonoff-02p-in"
+        ],
+        "protocol": [
+          "sonoff-02p-in"
+        ],
+        "integration": [
+          "z2m-02p"
+        ],
+        "integration_scope": [
+          "z2m-02p"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-snzb-03p",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "SNZB-03P motion sensor",
+        "retail_identifier": "SNZB-03P",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee 3.0",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model documented by Zigbee2MQTT; Home Assistant via MQTT requires compatible coordinator; physical setup untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-03p-in"
+        ],
+        "product": [
+          "sonoff-03p-in"
+        ],
+        "retail_identifier": [
+          "sonoff-03p-in"
+        ],
+        "india_listing": [
+          "sonoff-03p-in"
+        ],
+        "protocol": [
+          "sonoff-03p-in"
+        ],
+        "integration": [
+          "z2m-03p"
+        ],
+        "integration_scope": [
+          "z2m-03p"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "ikea-e2013",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "IKEA",
+        "product": "PARASOLL",
+        "retail_identifier": "E2013",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model; upstream warns of battery drain and recurring unavailability; India retail listing missing",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "z2m-ikea-parasoll"
+        ],
+        "product": [
+          "z2m-ikea-parasoll"
+        ],
+        "retail_identifier": [
+          "z2m-ikea-parasoll"
+        ],
+        "integration": [
+          "z2m-ikea-parasoll"
+        ],
+        "integration_scope": [
+          "z2m-ikea-parasoll"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "ikea-e2134",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "IKEA",
+        "product": "VALLHORN",
+        "retail_identifier": "E2134",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model documented; India retail listing missing",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "z2m-ikea-vallhorn"
+        ],
+        "product": [
+          "z2m-ikea-vallhorn"
+        ],
+        "retail_identifier": [
+          "z2m-ikea-vallhorn"
+        ],
+        "integration": [
+          "z2m-ikea-vallhorn"
+        ],
+        "integration_scope": [
+          "z2m-ikea-vallhorn"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "ikea-e2202",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "IKEA",
+        "product": "BADRING",
+        "retail_identifier": "E2202",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model documented; India retail listing missing",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "z2m-ikea-badring"
+        ],
+        "product": [
+          "z2m-ikea-badring"
+        ],
+        "retail_identifier": [
+          "z2m-ikea-badring"
+        ],
+        "integration": [
+          "z2m-ikea-badring"
+        ],
+        "integration_scope": [
+          "z2m-ikea-badring"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null."
+  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed."
 }

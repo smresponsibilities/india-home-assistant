@@ -142,5 +142,83 @@
     "status": "under-review",
     "reason": "TP-Link Tapo T100 India product page; current retail stock unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. HA lists this as hub-connected.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t110/",
+    "status": "under-review",
+    "reason": "India contact sensor product. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t310/",
+    "status": "under-review",
+    "reason": "India temperature humidity sensor product. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t315/",
+    "status": "under-review",
+    "reason": "India temperature humidity monitor product. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/faq/3658/",
+    "status": "under-review",
+    "reason": "India water leak sensor support FAQ; no retail stock proof. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-switch/tapo-s200b/",
+    "status": "under-review",
+    "reason": "India smart button product. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-switch/tapo-s200d/",
+    "status": "under-review",
+    "reason": "India dimmer remote product. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-snzb-02p-zigbee-temperature-and-humidity-sensor-936",
+    "status": "under-review",
+    "reason": "India storefront exact model listing. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-snzb-03p-zigbee30-motion-sensor-5-seconds-faster-detection-smart-home-security-human-body-detection-smart-scene-via-ewelink-work-with-alexa-google-home-934",
+    "status": "under-review",
+    "reason": "India storefront exact model listing. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/SNZB-02P.html",
+    "status": "under-review",
+    "reason": "Exact-model Zigbee2MQTT compatibility. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/SNZB-03P",
+    "status": "under-review",
+    "reason": "Exact-model Zigbee2MQTT compatibility. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/E2013.html",
+    "status": "under-review",
+    "reason": "PARASOLL exact model and known battery/availability issues; Indian retail evidence missing. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/E2134.html",
+    "status": "under-review",
+    "reason": "VALLHORN exact model; India retail evidence missing. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/E2202.html",
+    "status": "under-review",
+    "reason": "BADRING exact model; India retail evidence missing. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
   }
 ]
