@@ -226,5 +226,47 @@
     "status": "under-review",
     "reason": "Tapo C325WB outdoor camera; India product page and support https://www.tp-link.com/in/support/download/tapo-c325wb/; exact model named by https://www.home-assistant.io/integrations/tplink/. Verify stock, revision, local stream and camera-account configuration; regional availability uncertain. No physical test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t315/",
+    "status": "under-review",
+    "reason": "Tapo T315 temperature/humidity monitor; official Indian product listing and exact model in HA supported hub-connected devices https://www.home-assistant.io/integrations/tplink/. Requires compatible Tapo hub, account authentication and verification of hardware/firmware revision; stock not confirmed. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t100/v1/",
+    "status": "under-review",
+    "reason": "Tapo T100 motion sensor; India V1 and V1.2 product evidence https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t100/v1.2/. Listed as hub-connected device in https://www.home-assistant.io/integrations/tplink/. Verify hub, regional hardware, firmware, stock and motion entities. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-t300/v1/",
+    "status": "under-review",
+    "reason": "Tapo T300 water leak sensor; India V1 support and India catalog https://www.tp-link.com/in/technology/tapo-sensor/; V1.80 support https://www.tp-link.com/in/support/download/tapo-t300/v1.80/. Exact HA model https://www.home-assistant.io/integrations/tplink/. Hub and authentication required; stock and revision not confirmed; not a certified standalone flood protection system. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-switch/tapo-s200b/",
+    "status": "under-review",
+    "reason": "Tapo S200B smart button; Indian catalog and V1 support https://www.tp-link.com/in/support/download/tapo-s200b/v1/. Exact model in https://www.home-assistant.io/integrations/tplink/ but official known limitation: button press alerts not currently supported in native HA integration. Hold functional admission pending event support or separately verified alternative; hub, revision and stock require review. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-switch/tapo-s200d/",
+    "status": "under-review",
+    "reason": "Tapo S200D remote dimmer; Indian product page and V1 support https://www.tp-link.com/in/support/download/tapo-s200d/v1/. Exact model in https://www.home-assistant.io/integrations/tplink/ but HA does not currently report button press events. Do not infer rotary or press automation; hub, revision and stock require review. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-bulb/tapo-l920-5/",
+    "status": "under-review",
+    "reason": "Tapo L920-5 multicolor light strip; Indian catalog and V1/V2 support https://www.tp-link.com/in/support/download/tapo-l920-5/. Exact model in https://www.home-assistant.io/integrations/tplink/. Local operation after provisioning; cloud account credentials required for local authentication. Verify firmware, available light effects, hardware revision and stock. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-c225/",
+    "status": "under-review",
+    "reason": "Tapo C225 pan/tilt camera; Indian catalog https://www.tp-link.com/in/home-networking/cloud-camera/?app=tapo&page=2 and V1/V2 support https://www.tp-link.com/in/support/download/tapo-c225/v2/. Exact model in https://www.home-assistant.io/integrations/tplink/. Camera account required for live view; verify firmware, third-party compatibility, privacy and regional availability. No physical test.",
+    "checked_on": "2026-12-16"
   }
 ]
