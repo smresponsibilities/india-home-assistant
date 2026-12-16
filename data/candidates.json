@@ -118,5 +118,17 @@
     "status": "under-review",
     "reason": "IKEA RODRET wireless dimmer/power switch article 405.597.98, India listing; INR 499 observed 2026-12-16 at https://www.ikea.com/in/en/cat/smart-lighting-36812/. Zigbee2MQTT exact device E2201 documented https://www.zigbee2mqtt.io/devices/E2201.html. Confirm India label/model mapping, coordinator, stock and physical pairing; no physical test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-zb-dongle-p-zigbee-30-usb-dongle-plus-wireless-zigbee-gateway-analyzer-zigbee2mqtt-usb-interface-capture-with-antenna-979",
+    "status": "under-review",
+    "reason": "SONOFF ZBDongle-P USB coordinator India listing; exact zStack adapter documented https://www.zigbee2mqtt.io/guide/adapters/zstack.html. Verify coordinator firmware, revision and stock; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/6920075777659-sonoff-dongle-e-zigbee3-0-usb-zb-usb-interface-capture-with-antenna-gateway-analyzer-base-on-ti-cc2652p-cp2102n-995",
+    "status": "under-review",
+    "reason": "SONOFF ZBDongle-E India listing; EmberZNet adapter documented https://www.zigbee2mqtt.io/guide/adapters/emberznet.html. Retailer URL/image metadata incorrectly references CC2652P while category https://www.sonoff.in/shop/category/zigbee-devices-58 identifies EFR32MG21; confirm physical model before purchase. Coordinator firmware and pairing untested.",
+    "checked_on": "2026-12-16"
   }
 ]
