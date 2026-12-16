@@ -142,5 +142,11 @@
     "status": "under-review",
     "reason": "IKEA DIRIGERA hub India official support page; Home Assistant https://www.home-assistant.io/integrations/tradfri/ explicitly supports DIRIGERA via Matter or HomeKit device, not legacy TRADFRI integration. Matter bridge documentation https://www.home-assistant.io/integrations/matter/. Exact India retail SKU, stock, firmware and exposed device entities unverified; no physical test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://web.smarteefi.com/sf-powerplug.html",
+    "status": "under-review",
+    "reason": "Smarteefi SE51 and SE51-USB power extensions made in India, exact model specifications in official vendor catalogue. Manufacturer HACS integration https://github.com/coreembedded/smarteefi-homeassistant documents switch/outlet entities, tested x86 Linux 64-bit, polling updates. Exact model/firmware mapping and local versus cloud dependency not independently established; community fork https://community.home-assistant.io/t/custom-integration-smarteefi-smart-power-strip-switches-made-in-india-with-device-registry-local-control/1033526 reports local control but is not certification. Verify stock, separate model rows, security and pairing. No physical test.",
+    "checked_on": "2026-12-16"
   }
 ]
