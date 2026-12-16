@@ -22,5 +22,23 @@
     "status": "under-review",
     "reason": "Tapo L530E multicolor Wi-Fi bulb, official India product page; explicit exact model support https://www.home-assistant.io/integrations/tplink/ and India hardware support https://www.tp-link.com/in/support/download/tapo-l530e/. Verify socket type, hardware version, stock, firmware and offline operation; no hardware test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-hub/tapo-h100/",
+    "status": "under-review",
+    "reason": "Tapo H100 hub listed by TP-Link India and supported explicitly at https://www.home-assistant.io/integrations/tplink/. Authentication required and firmware may require third-party integration toggle; community report https://community.home-assistant.io/t/tapo-unsupported-device-encrypt-scheme-tpap-found-a-workaround-custom-integration/1026982 flags a recent firmware issue, not independently reproduced. India stock and exact revision unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t110/",
+    "status": "under-review",
+    "reason": "Tapo T110 contact sensor India listing; official Home Assistant TP-Link integration supports as hub-connected device https://www.home-assistant.io/integrations/tplink/. Requires compatible hub; firmware, regional SKU and local behavior not physically tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t310/",
+    "status": "under-review",
+    "reason": "Tapo T310 temperature/humidity sensor India listing specifies H100 required; exact model supported as hub-connected device https://www.home-assistant.io/integrations/tplink/. Verify regional revision, hub firmware and actual availability; no device test.",
+    "checked_on": "2026-12-16"
   }
 ]
