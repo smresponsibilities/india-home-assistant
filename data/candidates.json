@@ -112,5 +112,11 @@
     "status": "under-review",
     "reason": "Broadlink RM4 mini exact model, India-facing import-to-order retailer listing observed 2026-12-16: INR 4139 prepaid / 4599 COD including duties and taxes; not domestic stock, retailer estimates 12–21 days. Official HA integration https://www.home-assistant.io/integrations/broadlink/ lists RM4 mini as IR remote; 2.4 GHz Wi-Fi, not RF. Verify setup/unlock, firmware, actual availability and local operation. No physical test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.ikea.com/in/en/p/rodret-wireless-dimmer-power-switch-smart-white-40559798/",
+    "status": "under-review",
+    "reason": "IKEA RODRET wireless dimmer/power switch article 405.597.98, India listing; INR 499 observed 2026-12-16 at https://www.ikea.com/in/en/cat/smart-lighting-36812/. Zigbee2MQTT exact device E2201 documented https://www.zigbee2mqtt.io/devices/E2201.html. Confirm India label/model mapping, coordinator, stock and physical pairing; no physical test.",
+    "checked_on": "2026-12-16"
   }
 ]
