@@ -40,5 +40,23 @@
     "status": "under-review",
     "reason": "Tapo T310 temperature/humidity sensor India listing specifies H100 required; exact model supported as hub-connected device https://www.home-assistant.io/integrations/tplink/. Verify regional revision, hub firmware and actual availability; no device test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-zbminil2-extreme-zigbee-mini-smart-switch-1283",
+    "status": "under-review",
+    "reason": "SONOFF ZBMINIL2 no-neutral Zigbee relay India listing; exact model support https://www.zigbee2mqtt.io/devices/ZBMINIL2.html. Verify stock, hardware revision, coordinator firmware and installation by qualified electrician. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-snzb-02d-smart-temperature-humidity-sensor-831",
+    "status": "under-review",
+    "reason": "SONOFF SNZB-02D LCD temperature/humidity sensor India listing; exact Zigbee2MQTT support https://www.zigbee2mqtt.io/devices/SNZB-02D.html; documented reporting behavior after OTA update. Verify stock, revision and actual pairing; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-zigbee-door-window-sensor-snzb-04p-932",
+    "status": "under-review",
+    "reason": "SONOFF SNZB-04P Zigbee door/window contact sensor India listing; exact model support https://www.zigbee2mqtt.io/devices/SNZB-04P.html. Verify stock and coordinator firmware; no physical test.",
+    "checked_on": "2026-12-16"
   }
 ]
