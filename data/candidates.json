@@ -340,5 +340,41 @@
     "status": "under-review",
     "reason": "ZBDongle-P CC2652P versus E EFR32MG21 adapter distinction. See structured source register; unresolved fields remain unknown.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.shop.sonoff.in/product/sonoff-zigbee-wireless-switch-snzb-01p/",
+    "status": "under-review",
+    "reason": "India exact model storefront listing. Stock and physical testing unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/SNZB-01P.html",
+    "status": "under-review",
+    "reason": "Integration evidence: Button actions and battery; sleeping end device; coordinator and MQTT bridge required.. Stock and physical testing unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-snzb-02d-smart-temperature-humidity-sensor-831",
+    "status": "under-review",
+    "reason": "India exact model storefront listing. Stock and physical testing unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/SNZB-02D.html",
+    "status": "under-review",
+    "reason": "Integration evidence: Temperature and humidity reporting; upstream notes reporting parameters can reset after firmware update; coordinator and MQTT bridge required.. Stock and physical testing unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-minir4m-mini-extreme-wifi-smart-home-switch-detach-relay-matter-voice-control-with-alexa-google-home-811",
+    "status": "under-review",
+    "reason": "India exact model storefront listing. Stock and physical testing unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "status": "under-review",
+    "reason": "Integration evidence: India listing names Matter and Home Assistant; official integration supports local communication. Exact device commissioning, hardware revision and offline setup untested.. Stock and physical testing unknown.",
+    "checked_on": "2026-12-16"
   }
 ]

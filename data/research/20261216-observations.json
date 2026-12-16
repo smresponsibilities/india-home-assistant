@@ -373,6 +373,48 @@
       "scope": "ZBDongle-P CC2652P versus E EFR32MG21 adapter distinction",
       "observed_on": "2026-12-16",
       "kind": "community"
+    },
+    {
+      "id": "sonoff-snzb-01p-in",
+      "url": "https://www.shop.sonoff.in/product/sonoff-zigbee-wireless-switch-snzb-01p/",
+      "scope": "India exact model storefront listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-snzb-01p-integration",
+      "url": "https://www.zigbee2mqtt.io/devices/SNZB-01P.html",
+      "scope": "Integration evidence: Button actions and battery; sleeping end device; coordinator and MQTT bridge required.",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "sonoff-snzb-02d-in",
+      "url": "https://www.sonoff.in/shop/sonoff-snzb-02d-smart-temperature-humidity-sensor-831",
+      "scope": "India exact model storefront listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-snzb-02d-integration",
+      "url": "https://www.zigbee2mqtt.io/devices/SNZB-02D.html",
+      "scope": "Integration evidence: Temperature and humidity reporting; upstream notes reporting parameters can reset after firmware update; coordinator and MQTT bridge required.",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "sonoff-minir4m-in",
+      "url": "https://www.sonoff.in/shop/sonoff-minir4m-mini-extreme-wifi-smart-home-switch-detach-relay-matter-voice-control-with-alexa-google-home-811",
+      "scope": "India exact model storefront listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-minir4m-integration",
+      "url": "https://www.home-assistant.io/integrations/matter/",
+      "scope": "Integration evidence: India listing names Matter and Home Assistant; official integration supports local communication. Exact device commissioning, hardware revision and offline setup untested.",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -2646,7 +2688,151 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "sonoff-snzb-01p",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "SNZB-01P wireless button",
+        "retail_identifier": "SNZB-01P",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Button actions and battery; sleeping end device; coordinator and MQTT bridge required.",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-snzb-01p-in"
+        ],
+        "product": [
+          "sonoff-snzb-01p-in"
+        ],
+        "retail_identifier": [
+          "sonoff-snzb-01p-in"
+        ],
+        "india_listing": [
+          "sonoff-snzb-01p-in"
+        ],
+        "protocol": [
+          "sonoff-snzb-01p-in"
+        ],
+        "integration": [
+          "sonoff-snzb-01p-in",
+          "sonoff-snzb-01p-integration"
+        ],
+        "integration_scope": [
+          "sonoff-snzb-01p-in",
+          "sonoff-snzb-01p-integration"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-snzb-02d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "SNZB-02D LCD temperature and humidity sensor",
+        "retail_identifier": "SNZB-02D",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Temperature and humidity reporting; upstream notes reporting parameters can reset after firmware update; coordinator and MQTT bridge required.",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-snzb-02d-in"
+        ],
+        "product": [
+          "sonoff-snzb-02d-in"
+        ],
+        "retail_identifier": [
+          "sonoff-snzb-02d-in"
+        ],
+        "india_listing": [
+          "sonoff-snzb-02d-in"
+        ],
+        "protocol": [
+          "sonoff-snzb-02d-in"
+        ],
+        "integration": [
+          "sonoff-snzb-02d-in",
+          "sonoff-snzb-02d-integration"
+        ],
+        "integration_scope": [
+          "sonoff-snzb-02d-in",
+          "sonoff-snzb-02d-integration"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-minir4m",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "MINIR4M Matter smart relay",
+        "retail_identifier": "MINIR4M",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Matter over Wi-Fi",
+        "integration": "Matter",
+        "integration_scope": "India listing names Matter and Home Assistant; official integration supports local communication. Exact device commissioning, hardware revision and offline setup untested.",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-minir4m-in"
+        ],
+        "product": [
+          "sonoff-minir4m-in"
+        ],
+        "retail_identifier": [
+          "sonoff-minir4m-in"
+        ],
+        "india_listing": [
+          "sonoff-minir4m-in"
+        ],
+        "protocol": [
+          "sonoff-minir4m-in"
+        ],
+        "integration": [
+          "sonoff-minir4m-in",
+          "sonoff-minir4m-integration"
+        ],
+        "integration_scope": [
+          "sonoff-minir4m-in",
+          "sonoff-minir4m-integration"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Three SONOFF models separately matched against exact Zigbee2MQTT documentation and Indian storefront; stock and firmware remain unknown.\nFifth expansion: India download catalog and HA supported-model list intersected by exact model; no inference of retail availability from support listings. Tapo H110 launch saved as lead only, not confirmed HA support. SONOFF dongle-E store text has conflicting chipset wording; rely on exact adapter documentation and confirm hardware before purchase."
+  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Three SONOFF models separately matched against exact Zigbee2MQTT documentation and Indian storefront; stock and firmware remain unknown.\nFifth expansion: India download catalog and HA supported-model list intersected by exact model; no inference of retail availability from support listings. Tapo H110 launch saved as lead only, not confirmed HA support. SONOFF dongle-E store text has conflicting chipset wording; rely on exact adapter documentation and confirm hardware before purchase.\nAdditional exact-model evidence: SNZB-01P, SNZB-02D and MINIR4M. Existing switches, coordinators and strip records from the concurrent branch update were deduplicated. India listing is not retail stock or a physical test."
 }
