@@ -130,5 +130,11 @@
     "status": "under-review",
     "reason": "SONOFF ZBDongle-E India listing; EmberZNet adapter documented https://www.zigbee2mqtt.io/guide/adapters/emberznet.html. Retailer URL/image metadata incorrectly references CC2652P while category https://www.sonoff.in/shop/category/zigbee-devices-58 identifies EFR32MG21; confirm physical model before purchase. Coordinator firmware and pairing untested.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.croma.com/croma-109-cm-43-inch-1-star-qled-4k-ultra-hd-smart-google-tv-with-google-voice-assistant-2026-model-/p/323042",
+    "status": "under-review",
+    "reason": "Croma 43-inch 2026 QLED Google TV exact model CREL043UGQ024652, Indian retailer product listing and explicit verified model in https://www.home-assistant.io/integrations/croma_infrared/; new core integration December 2026 https://www.home-assistant.io/blog/2026/12/02/release-202612/. Requires configured IR emitter; commands one-way, assumed rather than measured state. Other models not certified by this evidence. Stock and physical testing pending.",
+    "checked_on": "2026-12-16"
   }
 ]
