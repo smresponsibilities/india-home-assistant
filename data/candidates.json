@@ -292,5 +292,29 @@
     "status": "under-review",
     "reason": "SONOFF SNZB-05P Zigbee water leak sensor India store listing; exact Zigbee2MQTT support https://www.zigbee2mqtt.io/devices/SNZB-05P.html exposes water_leak, battery and battery_low with OTA support. Detection cable bundle is same sensor model, not a separate candidate. Verify stock, coordinator and firmware; no physical leak test or guaranteed flood protection.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/gpdl49/ha-daikin-india",
+    "status": "under-review",
+    "reason": "MIT-licensed Home Assistant custom integration for Daikin air conditioners sold in India and using the GO DAIKIN India app. README documents direct local LAN control via the adapter's DSIOT HTTP API, plus optional Daikin-cloud control; India-specific modes include Streamer, Good Sleep, Dew Clean, odour prevention and Intelligent Eye where hardware supports them. The author explicitly labels it early testing (v0.2); protocol was reverse engineered from app traffic and is not confirmed across every AC. Not affiliated with Daikin. Test exact adapter/fimware combinations and inspect credential/local-network exposure before use; no physical test or vendor certification.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/john-lazarus/mg-ismart-india-ha",
+    "status": "under-review",
+    "reason": "MIT-licensed India-specific MG iSMART Home Assistant custom integration. README documents vehicle status, door/window/boot/bonnet/lock/fuel/range/odometer/temperature/EV charging sensors, GPS device tracker, and PIN-gated remote controls. It calls MG India TAP/gateway endpoints directly and explicitly warns not to run alongside the generic MG/SAIC integration on the same account. Security/operational limitations: one MG login session per account can sign the phone app out; SMS MFA is not supported; GPS/vehicle-location data is sensitive; remote AC may require MG's paid subscription. Not affiliated with MG/SAIC/JSW MG. No vehicle testing or vendor approval.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/selvakk2k/ha-panasonic-ac-in",
+    "status": "under-review",
+    "reason": "Apache-2.0 Home Assistant integration for India-market Panasonic air conditioners using the MirAIe platform; explicitly not compatible with global Comfort Cloud models. README documents combined Cloud MQTT, local UDP, Matter and local IR failover, energy statistics and inverter diagnostics, with a companion dashboard card. Review API credentials, cloud account handling, local network permissions, IR/Matter fallback and exact model coverage. Third-party integration; physical compatibility and firmware matrix not independently tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/selvakk2k/ha-bldc-fan-ir",
+    "status": "under-review",
+    "reason": "MIT-licensed Home Assistant custom integration for Indian BLDC ceiling fans using IR blasters. README documents native fan entities, speed tiers, timer modes and smart power-switch bindings; named supported brands include Atomberg, Superfan, Orient, Activa and Goldmedal, with ESPHome/Broadlink/Tuya multi-blaster dispatch. Verify the exact remote protocol and fan model before use; IR control may not provide true device state feedback, and power restoration behavior depends on the fan and smart switch. No physical testing or manufacturer affiliation.",
+    "checked_on": "2026-12-16"
   }
 ]
