@@ -415,6 +415,62 @@
       "scope": "Integration evidence: India listing names Matter and Home Assistant; official integration supports local communication. Exact device commissioning, hardware revision and offline setup untested.",
       "observed_on": "2026-12-16",
       "kind": "official"
+    },
+    {
+      "id": "tapo-p110-in",
+      "url": "https://www.tp-link.com/in/home-networking/smart-plug/tapo-p110/",
+      "scope": "India model product listing; actual stock unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-p100-in",
+      "url": "https://www.tp-link.com/in/support/download/tapo-p100/",
+      "scope": "India model download support page; retail availability unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-p115-in",
+      "url": "https://www.tp-link.com/in/support/download/tapo-p115/",
+      "scope": "India model download support page; retail availability unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-l530e-in",
+      "url": "https://www.tp-link.com/in/home-networking/smart-bulb/tapo-l530e/",
+      "scope": "India model product listing; actual stock unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-l510e-in",
+      "url": "https://www.tp-link.com/in/support/download/tapo-l510e/",
+      "scope": "India model download support page; retail availability unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c100-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c100/",
+      "scope": "India model product listing; actual stock unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c200-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c200/",
+      "scope": "India model product listing; actual stock unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c210-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c210/",
+      "scope": "India model product listing; actual stock unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -2832,7 +2888,366 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "tapo-p110",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo P110 Wi-Fi energy monitoring plug",
+        "retail_identifier": "P110",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Exact model listed by official Home Assistant integration; Indian revision, socket/voltage and physical operation unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-p110-in"
+        ],
+        "product": [
+          "tapo-p110-in"
+        ],
+        "retail_identifier": [
+          "tapo-p110-in"
+        ],
+        "india_listing": [
+          "tapo-p110-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "protocol": [
+          "tapo-p110-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-p100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo P100 smart plug",
+        "retail_identifier": "P100",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Exact model listed by official Home Assistant integration; Indian revision, socket/voltage and physical operation unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tapo-p100-in"
+        ],
+        "product": [
+          "tapo-p100-in"
+        ],
+        "retail_identifier": [
+          "tapo-p100-in"
+        ],
+        "india_support_listing": [
+          "tapo-p100-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-p115",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo P115 smart plug",
+        "retail_identifier": "P115",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Exact model listed by official Home Assistant integration; Indian revision, socket/voltage and physical operation unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tapo-p115-in"
+        ],
+        "product": [
+          "tapo-p115-in"
+        ],
+        "retail_identifier": [
+          "tapo-p115-in"
+        ],
+        "india_support_listing": [
+          "tapo-p115-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-l530e",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo L530E Wi-Fi multicolor bulb",
+        "retail_identifier": "L530E",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Exact model listed by official Home Assistant integration; Indian revision, socket/voltage and physical operation unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-l530e-in"
+        ],
+        "product": [
+          "tapo-l530e-in"
+        ],
+        "retail_identifier": [
+          "tapo-l530e-in"
+        ],
+        "india_listing": [
+          "tapo-l530e-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "protocol": [
+          "tapo-l530e-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-l510e",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo L510E smart bulb",
+        "retail_identifier": "L510E",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Exact model listed by official Home Assistant integration; Indian revision, socket/voltage and physical operation unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tapo-l510e-in"
+        ],
+        "product": [
+          "tapo-l510e-in"
+        ],
+        "retail_identifier": [
+          "tapo-l510e-in"
+        ],
+        "india_support_listing": [
+          "tapo-l510e-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C100 Wi-Fi security camera",
+        "retail_identifier": "C100",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Exact model listed by official Home Assistant integration; Indian revision, socket/voltage and physical operation unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c100-in"
+        ],
+        "product": [
+          "tapo-c100-in"
+        ],
+        "retail_identifier": [
+          "tapo-c100-in"
+        ],
+        "india_listing": [
+          "tapo-c100-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "protocol": [
+          "tapo-c100-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c200",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C200 Wi-Fi pan/tilt security camera",
+        "retail_identifier": "C200",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Exact model listed by official Home Assistant integration; Indian revision, socket/voltage and physical operation unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c200-in"
+        ],
+        "product": [
+          "tapo-c200-in"
+        ],
+        "retail_identifier": [
+          "tapo-c200-in"
+        ],
+        "india_listing": [
+          "tapo-c200-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "protocol": [
+          "tapo-c200-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c210",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C210 Wi-Fi pan/tilt security camera",
+        "retail_identifier": "C210",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Exact model listed by official Home Assistant integration; Indian revision, socket/voltage and physical operation unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c210-in"
+        ],
+        "product": [
+          "tapo-c210-in"
+        ],
+        "retail_identifier": [
+          "tapo-c210-in"
+        ],
+        "india_listing": [
+          "tapo-c210-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "protocol": [
+          "tapo-c210-in"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Three SONOFF models separately matched against exact Zigbee2MQTT documentation and Indian storefront; stock and firmware remain unknown.\nFifth expansion: India download catalog and HA supported-model list intersected by exact model; no inference of retail availability from support listings. Tapo H110 launch saved as lead only, not confirmed HA support. SONOFF dongle-E store text has conflicting chipset wording; rely on exact adapter documentation and confirm hardware before purchase.\nAdditional exact-model evidence: SNZB-01P, SNZB-02D and MINIR4M. Existing switches, coordinators and strip records from the concurrent branch update were deduplicated. India listing is not retail stock or a physical test."
+  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Three SONOFF models separately matched against exact Zigbee2MQTT documentation and Indian storefront; stock and firmware remain unknown.\nFifth expansion: India download catalog and HA supported-model list intersected by exact model; no inference of retail availability from support listings. Tapo H110 launch saved as lead only, not confirmed HA support. SONOFF dongle-E store text has conflicting chipset wording; rely on exact adapter documentation and confirm hardware before purchase.\nAdditional exact-model evidence: SNZB-01P, SNZB-02D and MINIR4M. Existing switches, coordinators and strip records from the concurrent branch update were deduplicated. India listing is not retail stock or a physical test.\nSixth expansion: Eight previously queued exact Tapo models now structured. Support-only listings do not establish Indian sales; no stock or physical testing claimed."
 }
