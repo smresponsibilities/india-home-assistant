@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "url": "https://www.ikea.com/in/en/p/tradfri-driver-for-wireless-control-smart-grey-40342662/",
+    "status": "under-review",
+    "reason": "IKEA TRÅDFRI 30 W LED driver, India article 403.426.62. Integration evidence: https://www.home-assistant.io/integrations/tradfri/ and https://www.zigbee2mqtt.io/devices/ICPSHC24-30EU-IL-1_ICPSHC24-10EU-IL-2.html. Exact hardware revision mapping and local availability not confirmed; no physical test.",
+    "checked_on": "2026-12-16"
+  }
+]
