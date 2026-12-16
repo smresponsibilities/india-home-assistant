@@ -471,6 +471,41 @@
       "scope": "India model product listing; actual stock unknown",
       "observed_on": "2026-12-16",
       "kind": "official"
+    },
+    {
+      "id": "tapo-community-camera",
+      "url": "https://github.com/JurajNyiri/HomeAssistant-Tapo-Control",
+      "scope": "Upstream community list of user-reported supported cameras; firmware and ONVIF limitations documented",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "tapo-c310-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c310/",
+      "scope": "India outdoor Wi-Fi camera model listing; stock and delivered revision unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c320ws-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c320ws/",
+      "scope": "India outdoor Wi-Fi camera model listing; stock and delivered revision unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c500-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c500/?app=t",
+      "scope": "India outdoor Wi-Fi camera model listing; stock and delivered revision unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c510w-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c510w/",
+      "scope": "India outdoor Wi-Fi camera model listing; stock and delivered revision unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -3247,7 +3282,191 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "tapo-c310",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C310 outdoor camera",
+        "retail_identifier": "C310",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "Tapo Cameras Control (community)",
+        "integration_scope": "Upstream lists user-reported model support; not official core model certification; firmware and ONVIF event support may vary",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c310-in"
+        ],
+        "product": [
+          "tapo-c310-in"
+        ],
+        "retail_identifier": [
+          "tapo-c310-in"
+        ],
+        "india_listing": [
+          "tapo-c310-in"
+        ],
+        "protocol": [
+          "tapo-c310-in"
+        ],
+        "integration": [
+          "tapo-community-camera"
+        ],
+        "integration_scope": [
+          "tapo-community-camera"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c320ws",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C320WS outdoor camera",
+        "retail_identifier": "C320WS",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "Tapo Cameras Control (community)",
+        "integration_scope": "Upstream lists user-reported model support; not official core model certification; firmware and ONVIF event support may vary",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c320ws-in"
+        ],
+        "product": [
+          "tapo-c320ws-in"
+        ],
+        "retail_identifier": [
+          "tapo-c320ws-in"
+        ],
+        "india_listing": [
+          "tapo-c320ws-in"
+        ],
+        "protocol": [
+          "tapo-c320ws-in"
+        ],
+        "integration": [
+          "tapo-community-camera"
+        ],
+        "integration_scope": [
+          "tapo-community-camera"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c500",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C500 outdoor camera",
+        "retail_identifier": "C500",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "Tapo Cameras Control (community)",
+        "integration_scope": "Upstream lists user-reported model support; not official core model certification; firmware and ONVIF event support may vary",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c500-in"
+        ],
+        "product": [
+          "tapo-c500-in"
+        ],
+        "retail_identifier": [
+          "tapo-c500-in"
+        ],
+        "india_listing": [
+          "tapo-c500-in"
+        ],
+        "protocol": [
+          "tapo-c500-in"
+        ],
+        "integration": [
+          "tapo-community-camera"
+        ],
+        "integration_scope": [
+          "tapo-community-camera"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c510w",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C510W outdoor camera",
+        "retail_identifier": "C510W",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "Tapo Cameras Control (community)",
+        "integration_scope": "Upstream lists user-reported model support; not official core model certification; firmware and ONVIF event support may vary",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c510w-in"
+        ],
+        "product": [
+          "tapo-c510w-in"
+        ],
+        "retail_identifier": [
+          "tapo-c510w-in"
+        ],
+        "india_listing": [
+          "tapo-c510w-in"
+        ],
+        "protocol": [
+          "tapo-c510w-in"
+        ],
+        "integration": [
+          "tapo-community-camera"
+        ],
+        "integration_scope": [
+          "tapo-community-camera"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Three SONOFF models separately matched against exact Zigbee2MQTT documentation and Indian storefront; stock and firmware remain unknown.\nFifth expansion: India download catalog and HA supported-model list intersected by exact model; no inference of retail availability from support listings. Tapo H110 launch saved as lead only, not confirmed HA support. SONOFF dongle-E store text has conflicting chipset wording; rely on exact adapter documentation and confirm hardware before purchase.\nAdditional exact-model evidence: SNZB-01P, SNZB-02D and MINIR4M. Existing switches, coordinators and strip records from the concurrent branch update were deduplicated. India listing is not retail stock or a physical test.\nSixth expansion: Eight previously queued exact Tapo models now structured. Support-only listings do not establish Indian sales; no stock or physical testing claimed."
+  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Three SONOFF models separately matched against exact Zigbee2MQTT documentation and Indian storefront; stock and firmware remain unknown.\nFifth expansion: India download catalog and HA supported-model list intersected by exact model; no inference of retail availability from support listings. Tapo H110 launch saved as lead only, not confirmed HA support. SONOFF dongle-E store text has conflicting chipset wording; rely on exact adapter documentation and confirm hardware before purchase.\nAdditional exact-model evidence: SNZB-01P, SNZB-02D and MINIR4M. Existing switches, coordinators and strip records from the concurrent branch update were deduplicated. India listing is not retail stock or a physical test.\nSixth expansion: Eight previously queued exact Tapo models now structured. Support-only listings do not establish Indian sales; no stock or physical testing claimed.\nSeventh expansion: Four cameras use upstream community support evidence, not the official HA core supported model list. Indian product listings do not establish retail stock; physical tests absent."
 }
