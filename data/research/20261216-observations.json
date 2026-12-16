@@ -1,0 +1,748 @@
+{
+  "field_names": [
+    "brand",
+    "product",
+    "retail_identifier",
+    "hardware_revision",
+    "india_listing",
+    "current_stock",
+    "protocol",
+    "integration",
+    "integration_scope",
+    "local_control",
+    "cloud_dependency",
+    "offline_setup",
+    "physical_test",
+    "voltage"
+  ],
+  "sources": [
+    {
+      "id": "hue-bridge-in",
+      "url": "https://www.philips-hue.com/en-in/p/hue-bridge/8719514342545",
+      "observed_on": "2026-12-16",
+      "scope": "India product listing",
+      "kind": "official"
+    },
+    {
+      "id": "hue-bulb-new",
+      "url": "https://www.philips-hue.com/en-in/p/hue-white-and-color-ambiance-a60-e27-smart-bulb-800/8719514393110",
+      "observed_on": "2026-12-16",
+      "scope": "India bulb listing and Bluetooth/bridge features",
+      "kind": "official"
+    },
+    {
+      "id": "hue-bulb-old",
+      "url": "https://www.philips-hue.com/en-in/p/hue-white-and-color-ambiance-a60-e27-smart-bulb-800/8718696725603",
+      "observed_on": "2026-12-16",
+      "scope": "India listing explicitly no longer available",
+      "kind": "official"
+    },
+    {
+      "id": "ha-hue",
+      "url": "https://www.home-assistant.io/integrations/hue/",
+      "observed_on": "2026-12-16",
+      "scope": "Official Hue integration, local event stream for V2 bridge",
+      "kind": "official"
+    },
+    {
+      "id": "ha-hue-ble",
+      "url": "https://www.home-assistant.io/integrations/hue_ble",
+      "observed_on": "2026-12-16",
+      "scope": "Official Hue BLE integration class, not individual SKU certification",
+      "kind": "official"
+    },
+    {
+      "id": "atomberg-elite",
+      "url": "https://atomberg.com/products/atomberg-renesa-elite-bldc-motor-3-blade-ceiling-fan?sku=FG0675",
+      "observed_on": "2026-12-16",
+      "scope": "India product listing",
+      "kind": "official"
+    },
+    {
+      "id": "atomberg-community",
+      "url": "https://github.com/ratulbmg/atomberg-home-assistant",
+      "observed_on": "2026-12-16",
+      "scope": "Community integration lists Renesa Elite; cloud API",
+      "kind": "community"
+    },
+    {
+      "id": "atomberg-halo",
+      "url": "https://atomberg.com/products/atomberg-renesa-halo-bldc-motor-3-blade-ceiling-fan?variant=45713699700789",
+      "observed_on": "2026-12-16",
+      "scope": "India product listing and app control",
+      "kind": "official"
+    },
+    {
+      "id": "tinxy-2node",
+      "url": "https://tinxy.in/product/2-node-smart-switch/",
+      "observed_on": "2026-12-16",
+      "scope": "India product listing",
+      "kind": "official"
+    },
+    {
+      "id": "ha-tplink-models",
+      "url": "https://www.home-assistant.io/integrations/tplink",
+      "scope": "Official model support list; exact hardware/firmware and country variant not guaranteed",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c220-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c220/v1/",
+      "scope": "India C220 V1 product page",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c520ws-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c520ws/",
+      "scope": "India outdoor Wi-Fi camera product page",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c225-in",
+      "url": "https://www.tp-link.com/in/support/download/tapo-c225/v1/",
+      "scope": "India V1 support listing; not retail availability",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-l535e-in",
+      "url": "https://www.tp-link.com/in/support/download/tapo-l535e/",
+      "scope": "India V1 support listing; not retail availability",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c325wb-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c325wb/",
+      "scope": "India outdoor Wi-Fi camera listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c720-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c720/",
+      "scope": "India floodlight camera listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-h100-in",
+      "url": "https://www.tp-link.com/in/home-networking/smart-hub/tapo-h100/",
+      "scope": "India Sub-GHz smart hub product page",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-t100-in",
+      "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t100/v1/",
+      "scope": "India V1 motion sensor listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    }
+  ],
+  "records": [
+    {
+      "id": "hue-bridge-8719514342545",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Philips Hue",
+        "product": "Hue Bridge",
+        "retail_identifier": "EAN 8719514342545",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Hue",
+        "integration_scope": "official integration; V2 local event stream, exact revision unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "hue-bridge-in"
+        ],
+        "product": [
+          "hue-bridge-in"
+        ],
+        "retail_identifier": [
+          "hue-bridge-in"
+        ],
+        "india_listing": [
+          "hue-bridge-in"
+        ],
+        "integration": [
+          "ha-hue"
+        ],
+        "integration_scope": [
+          "ha-hue"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hue-bulb-8719514393110",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Philips Hue",
+        "product": "A60 E27 800-class colour bulb",
+        "retail_identifier": "EAN 8719514393110",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Bluetooth; Hue Bridge supported",
+        "integration": "Hue / Hue BLE",
+        "integration_scope": "official integration family; exact SKU compatibility unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "hue-bulb-new"
+        ],
+        "product": [
+          "hue-bulb-new"
+        ],
+        "retail_identifier": [
+          "hue-bulb-new"
+        ],
+        "india_listing": [
+          "hue-bulb-new"
+        ],
+        "protocol": [
+          "hue-bulb-new"
+        ],
+        "integration": [
+          "ha-hue",
+          "ha-hue-ble"
+        ],
+        "integration_scope": [
+          "ha-hue",
+          "ha-hue-ble"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hue-bulb-8718696725603",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Philips Hue",
+        "product": "A60 E27 800-class colour bulb",
+        "retail_identifier": "EAN 8718696725603",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": "manufacturer says no longer available",
+        "protocol": null,
+        "integration": "Hue",
+        "integration_scope": "official integration family; exact SKU compatibility unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "hue-bulb-old"
+        ],
+        "product": [
+          "hue-bulb-old"
+        ],
+        "retail_identifier": [
+          "hue-bulb-old"
+        ],
+        "india_listing": [
+          "hue-bulb-old"
+        ],
+        "current_stock": [
+          "hue-bulb-old"
+        ],
+        "integration": [
+          "ha-hue"
+        ],
+        "integration_scope": [
+          "ha-hue"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "atomberg-renesa-elite-fg0675",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Atomberg",
+        "product": "Renesa Elite Smart",
+        "retail_identifier": "SKU FG0675",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "atomberg-home-assistant",
+        "integration_scope": "community cloud API; model family listed, SKU untested",
+        "local_control": null,
+        "cloud_dependency": true,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "atomberg-elite"
+        ],
+        "product": [
+          "atomberg-elite"
+        ],
+        "retail_identifier": [
+          "atomberg-elite"
+        ],
+        "india_listing": [
+          "atomberg-elite"
+        ],
+        "integration": [
+          "atomberg-community"
+        ],
+        "integration_scope": [
+          "atomberg-community"
+        ],
+        "cloud_dependency": [
+          "atomberg-community"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "atomberg-renesa-halo",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Atomberg",
+        "product": "Renesa Halo",
+        "retail_identifier": null,
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": null,
+        "integration_scope": null,
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "atomberg-halo"
+        ],
+        "product": [
+          "atomberg-halo"
+        ],
+        "india_listing": [
+          "atomberg-halo"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tinxy-2-node",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Tinxy",
+        "product": "2 Node Smart Switch",
+        "retail_identifier": null,
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": null,
+        "integration_scope": null,
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tinxy-2node"
+        ],
+        "product": [
+          "tinxy-2node"
+        ],
+        "india_listing": [
+          "tinxy-2node"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c220",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C220 Pan/tilt security camera",
+        "retail_identifier": "C220",
+        "hardware_revision": "V1",
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c220-in"
+        ],
+        "product": [
+          "tapo-c220-in"
+        ],
+        "retail_identifier": [
+          "tapo-c220-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "hardware_revision": [
+          "tapo-c220-in"
+        ],
+        "india_listing": [
+          "tapo-c220-in"
+        ],
+        "protocol": [
+          "tapo-c220-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c520ws",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C520WS Outdoor pan/tilt camera",
+        "retail_identifier": "C520WS",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c520ws-in"
+        ],
+        "product": [
+          "tapo-c520ws-in"
+        ],
+        "retail_identifier": [
+          "tapo-c520ws-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-c520ws-in"
+        ],
+        "protocol": [
+          "tapo-c520ws-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c225",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C225 Pan/tilt security camera",
+        "retail_identifier": "C225",
+        "hardware_revision": "V1",
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c225-in"
+        ],
+        "product": [
+          "tapo-c225-in"
+        ],
+        "retail_identifier": [
+          "tapo-c225-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "hardware_revision": [
+          "tapo-c225-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-l535e",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo L535E Smart bulb",
+        "retail_identifier": "L535E",
+        "hardware_revision": "V1",
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-l535e-in"
+        ],
+        "product": [
+          "tapo-l535e-in"
+        ],
+        "retail_identifier": [
+          "tapo-l535e-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "hardware_revision": [
+          "tapo-l535e-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c325wb",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C325WB Outdoor security camera",
+        "retail_identifier": "C325WB",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c325wb-in"
+        ],
+        "product": [
+          "tapo-c325wb-in"
+        ],
+        "retail_identifier": [
+          "tapo-c325wb-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-c325wb-in"
+        ],
+        "protocol": [
+          "tapo-c325wb-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c720",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C720 Floodlight camera",
+        "retail_identifier": "C720",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c720-in"
+        ],
+        "product": [
+          "tapo-c720-in"
+        ],
+        "retail_identifier": [
+          "tapo-c720-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-c720-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-h100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo H100 Smart hub",
+        "retail_identifier": "H100",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Sub-GHz",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-h100-in"
+        ],
+        "product": [
+          "tapo-h100-in"
+        ],
+        "retail_identifier": [
+          "tapo-h100-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-h100-in"
+        ],
+        "protocol": [
+          "tapo-h100-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-t100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo T100 Motion sensor",
+        "retail_identifier": "T100",
+        "hardware_revision": "V1",
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list, hub-connected; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-t100-in"
+        ],
+        "product": [
+          "tapo-t100-in"
+        ],
+        "retail_identifier": [
+          "tapo-t100-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "hardware_revision": [
+          "tapo-t100-in"
+        ],
+        "india_listing": [
+          "tapo-t100-in"
+        ]
+      },
+      "contradictions": []
+    }
+  ],
+  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null."
+}

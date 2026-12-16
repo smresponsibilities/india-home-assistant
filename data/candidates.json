@@ -4,5 +4,143 @@
     "status": "under-review",
     "reason": "IKEA TRÅDFRI 30 W LED driver, India article 403.426.62. Integration evidence: https://www.home-assistant.io/integrations/tradfri/ and https://www.zigbee2mqtt.io/devices/ICPSHC24-30EU-IL-1_ICPSHC24-10EU-IL-2.html. Exact hardware revision mapping and local availability not confirmed; no physical test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-plug/tapo-p110/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo P110 India product page: Wi-Fi energy-monitoring plug. HA official TP-Link Smart Home lists P110: https://www.home-assistant.io/integrations/tplink/. Firmware, Indian socket/revision, availability, setup and offline behavior still need verification; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-bulb/tapo-l530e/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo L530E India product page: multicolor Wi-Fi bulb. Official HA TP-Link Smart Home lists L530E: https://www.home-assistant.io/integrations/tplink/. Revision, socket type, retail stock and offline setup unknown; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-l510e/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo L510E India support listing; official HA TP-Link Smart Home lists model https://www.home-assistant.io/integrations/tplink/. India support listing is not proof of retail stock or electrical variant; hold.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-p100/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo P100 India support listing V2; official HA TP-Link Smart Home lists P100 https://www.home-assistant.io/integrations/tplink/. Indian plug/socket compatibility, stock and exact firmware unknown; hold.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-p115/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo P115 India support listing V1; official HA TP-Link Smart Home lists P115 https://www.home-assistant.io/integrations/tplink/. International voltage and socket variants differ; India support page is not proof of local retail compatibility; hold.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c100/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C100 India product page; official HA TP-Link Smart Home lists C100 https://www.home-assistant.io/integrations/tplink/. Revision, local stream capabilities, account/setup and offline behavior unknown; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c200/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C200 India product page; official HA TP-Link Smart Home lists C200 https://www.home-assistant.io/integrations/tplink/. India V1 page https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c200/v1/; revision-specific feature verification pending; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c210/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C210 India product page; official HA TP-Link Smart Home lists C210 https://www.home-assistant.io/integrations/tplink/. India V1 page https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c210/v1/; revision-specific local control, stock and offline behavior pending; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.philips-hue.com/en-in/p/hue-bridge/8719514342545",
+    "status": "under-review",
+    "reason": "Philips Hue Bridge EAN 8719514342545 Indian product listing. Official HA Hue integration https://www.home-assistant.io/integrations/hue/ documents local event stream on V2 square bridge; exact hardware model and Indian stock need confirmation. Setup uses router and Hue app; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.philips-hue.com/en-in/p/hue-white-and-color-ambiance-a60-e27-smart-bulb-800/8719514393110",
+    "status": "under-review",
+    "reason": "Hue A60 E27 800-class colour bulb EAN 8719514393110: Indian product listing confirms Bluetooth and bridge support, 806 lm. HA Hue https://www.home-assistant.io/integrations/hue/ and Hue BLE https://www.home-assistant.io/integrations/hue_ble/ integration-level evidence only. Exact model/revision, offline setup and stock unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.philips-hue.com/en-in/p/hue-white-and-color-ambiance-a60-e27-smart-bulb-800/8718696725603",
+    "status": "under-review",
+    "reason": "Hue A60 E27 EAN 8718696725603 Indian listing explicitly says item no longer available; older bridge-required model. Historical availability only; do not publish as currently sold. HA Hue integration-level evidence https://www.home-assistant.io/integrations/hue/.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.philips-hue.com/en-in/p/hue-white-and-color-ambiance-starter-kit-3-e27-smart-bulbs-1100/8719514457751",
+    "status": "under-review",
+    "reason": "Philips Hue 3 E27 bulb plus Bridge kit EAN 8719514457751 Indian listing; bundle not three independent device models. HA Hue integration https://www.home-assistant.io/integrations/hue/; exact component IDs and stock pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://atomberg.com/products/atomberg-renesa-elite-bldc-motor-3-blade-ceiling-fan?sku=FG0675",
+    "status": "under-review",
+    "reason": "Atomberg Renesa Elite Smart SKU FG0675 India product listing. Community cloud integration https://github.com/ratulbmg/atomberg-home-assistant lists Renesa Elite among Wi-Fi models; not official HA core integration. Exact hardware/firmware and SKU-specific entity support untested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://atomberg.com/products/atomberg-renesa-halo-bldc-motor-3-blade-ceiling-fan?variant=45713699700789",
+    "status": "under-review",
+    "reason": "Atomberg Renesa Halo India product listing confirms app/voice IoT control; community Atomberg integration https://github.com/ratulbmg/atomberg-home-assistant does not explicitly list Halo in retrieved supported model list. HA compatibility unknown; do not infer from Elite or Renesa family.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://tinxy.in/product/2-node-smart-switch/",
+    "status": "under-review",
+    "reason": "Tinxy 2 Node smart switch India product listing. Community cloud integration https://github.com/arevindh/ha-tinxy-cloud and local https://github.com/arevindh/tinxylocal; local support limited to older models according to cloud repo. Exact revision, key provisioning and model compatibility unknown; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c220/v1/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C220 India product page; current retail stock unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c520ws/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C520WS India product page; current retail stock unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-c225/v1/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C225 India support documentation only; current retail availability unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-l535e/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo L535E India support documentation only; current retail availability unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c325wb/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C325WB India product page; current retail stock unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c720/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C720 India product page; current retail stock unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-hub/tapo-h100/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo H100 India product page; current retail stock unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t100/v1/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo T100 India product page; current retail stock unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. HA lists this as hub-connected.",
+    "checked_on": "2026-12-16"
   }
 ]
