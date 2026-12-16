@@ -160,5 +160,11 @@
     "status": "under-review",
     "reason": "Smartify Layer Dimmer 1 India catalog Zigbee retrofit dimmer, SRP INR 4200 per https://docs.smartify.in/docs/products/retrofit. Vendor HA setup https://docs.smartify.in/docs/for-installers/home-assistant-config; independent exact fingerprint/firmware and dimming compatibility not established. Confirm stock, pairing and load type; qualified electrician required. No physical test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.lighting.philips.co.in/consumer/p/bulb-philips-smart-wi-fi-9w-led-bulb-b22-pro/8718699732561",
+    "status": "under-review",
+    "reason": "Philips Smart Wi-Fi 9W B22 Pro, India EAN 8718699732561, MRP INR 1999, explicitly WiZ app compatible. Official Home Assistant WiZ integration https://www.home-assistant.io/integrations/wiz/ uses local push with local connectivity enabled. Exact EAN/firmware pairing, feature support and stock untested; not exact-model certification.",
+    "checked_on": "2026-12-16"
   }
 ]
