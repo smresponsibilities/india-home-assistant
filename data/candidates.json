@@ -148,5 +148,17 @@
     "status": "under-review",
     "reason": "Smarteefi SE51 and SE51-USB power extensions made in India, exact model specifications in official vendor catalogue. Manufacturer HACS integration https://github.com/coreembedded/smarteefi-homeassistant documents switch/outlet entities, tested x86 Linux 64-bit, polling updates. Exact model/firmware mapping and local versus cloud dependency not independently established; community fork https://community.home-assistant.io/t/custom-integration-smarteefi-smart-power-strip-switches-made-in-india-with-device-registry-local-control/1033526 reports local control but is not certification. Verify stock, separate model rows, security and pairing. No physical test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.smartify.in/docs/products/retrofit/1-channel-zigbee-retrofit-relay",
+    "status": "under-review",
+    "reason": "Smartify Layer Relay 1 India catalog Zigbee 3.0 single channel retrofit relay, SRP INR 4500. Vendor HA ZHA/Zigbee2MQTT instructions https://docs.smartify.in/docs/for-installers/home-assistant-config, independent exact fingerprint support unverified. Confirm model identifier, stock, firmware and pairing. Qualified electrician required; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.smartify.in/docs/products/retrofit/1-channel-zigbee-retrofit-dimmer",
+    "status": "under-review",
+    "reason": "Smartify Layer Dimmer 1 India catalog Zigbee retrofit dimmer, SRP INR 4200 per https://docs.smartify.in/docs/products/retrofit. Vendor HA setup https://docs.smartify.in/docs/for-installers/home-assistant-config; independent exact fingerprint/firmware and dimming compatibility not established. Confirm stock, pairing and load type; qualified electrician required. No physical test.",
+    "checked_on": "2026-12-16"
   }
 ]
