@@ -78,6 +78,69 @@
       "observed_on": "2026-12-16",
       "scope": "India product listing",
       "kind": "official"
+    },
+    {
+      "id": "ha-tplink-models",
+      "url": "https://www.home-assistant.io/integrations/tplink",
+      "scope": "Official model support list; exact hardware/firmware and country variant not guaranteed",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c220-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c220/v1/",
+      "scope": "India C220 V1 product page",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c520ws-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c520ws/",
+      "scope": "India outdoor Wi-Fi camera product page",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c225-in",
+      "url": "https://www.tp-link.com/in/support/download/tapo-c225/v1/",
+      "scope": "India V1 support listing; not retail availability",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-l535e-in",
+      "url": "https://www.tp-link.com/in/support/download/tapo-l535e/",
+      "scope": "India V1 support listing; not retail availability",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c325wb-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c325wb/",
+      "scope": "India outdoor Wi-Fi camera listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c720-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c720/",
+      "scope": "India floodlight camera listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-h100-in",
+      "url": "https://www.tp-link.com/in/home-networking/smart-hub/tapo-h100/",
+      "scope": "India Sub-GHz smart hub product page",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-t100-in",
+      "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t100/v1/",
+      "scope": "India V1 motion sensor listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
     }
   ],
   "records": [
@@ -325,7 +388,361 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "tapo-c220",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C220 Pan/tilt security camera",
+        "retail_identifier": "C220",
+        "hardware_revision": "V1",
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c220-in"
+        ],
+        "product": [
+          "tapo-c220-in"
+        ],
+        "retail_identifier": [
+          "tapo-c220-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "hardware_revision": [
+          "tapo-c220-in"
+        ],
+        "india_listing": [
+          "tapo-c220-in"
+        ],
+        "protocol": [
+          "tapo-c220-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c520ws",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C520WS Outdoor pan/tilt camera",
+        "retail_identifier": "C520WS",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c520ws-in"
+        ],
+        "product": [
+          "tapo-c520ws-in"
+        ],
+        "retail_identifier": [
+          "tapo-c520ws-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-c520ws-in"
+        ],
+        "protocol": [
+          "tapo-c520ws-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c225",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C225 Pan/tilt security camera",
+        "retail_identifier": "C225",
+        "hardware_revision": "V1",
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c225-in"
+        ],
+        "product": [
+          "tapo-c225-in"
+        ],
+        "retail_identifier": [
+          "tapo-c225-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "hardware_revision": [
+          "tapo-c225-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-l535e",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo L535E Smart bulb",
+        "retail_identifier": "L535E",
+        "hardware_revision": "V1",
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-l535e-in"
+        ],
+        "product": [
+          "tapo-l535e-in"
+        ],
+        "retail_identifier": [
+          "tapo-l535e-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "hardware_revision": [
+          "tapo-l535e-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c325wb",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C325WB Outdoor security camera",
+        "retail_identifier": "C325WB",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c325wb-in"
+        ],
+        "product": [
+          "tapo-c325wb-in"
+        ],
+        "retail_identifier": [
+          "tapo-c325wb-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-c325wb-in"
+        ],
+        "protocol": [
+          "tapo-c325wb-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c720",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C720 Floodlight camera",
+        "retail_identifier": "C720",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c720-in"
+        ],
+        "product": [
+          "tapo-c720-in"
+        ],
+        "retail_identifier": [
+          "tapo-c720-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-c720-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-h100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo H100 Smart hub",
+        "retail_identifier": "H100",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Sub-GHz",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-h100-in"
+        ],
+        "product": [
+          "tapo-h100-in"
+        ],
+        "retail_identifier": [
+          "tapo-h100-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-h100-in"
+        ],
+        "protocol": [
+          "tapo-h100-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-t100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo T100 Motion sensor",
+        "retail_identifier": "T100",
+        "hardware_revision": "V1",
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list, hub-connected; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-t100-in"
+        ],
+        "product": [
+          "tapo-t100-in"
+        ],
+        "retail_identifier": [
+          "tapo-t100-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "hardware_revision": [
+          "tapo-t100-in"
+        ],
+        "india_listing": [
+          "tapo-t100-in"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock."
+  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null."
 }

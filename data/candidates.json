@@ -94,5 +94,53 @@
     "status": "under-review",
     "reason": "Tinxy 2 Node smart switch India product listing. Community cloud integration https://github.com/arevindh/ha-tinxy-cloud and local https://github.com/arevindh/tinxylocal; local support limited to older models according to cloud repo. Exact revision, key provisioning and model compatibility unknown; no physical test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c220/v1/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C220 India product page; current retail stock unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c520ws/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C520WS India product page; current retail stock unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-c225/v1/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C225 India support documentation only; current retail availability unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-l535e/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo L535E India support documentation only; current retail availability unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c325wb/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C325WB India product page; current retail stock unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c720/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C720 India product page; current retail stock unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-hub/tapo-h100/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo H100 India product page; current retail stock unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t100/v1/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo T100 India product page; current retail stock unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. HA lists this as hub-connected.",
+    "checked_on": "2026-12-16"
   }
 ]
