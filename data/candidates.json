@@ -58,5 +58,23 @@
     "status": "under-review",
     "reason": "SONOFF SNZB-04P Zigbee door/window contact sensor India listing; exact model support https://www.zigbee2mqtt.io/devices/SNZB-04P.html. Verify stock and coordinator firmware; no physical test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.cohesiveglobal.com/shelly/shelly-1pm-gen3.php",
+    "status": "under-review",
+    "reason": "Shelly 1PM Gen3 Indian distributor listing; native Home Assistant Shelly integration https://www.home-assistant.io/integrations/shelly/ documents generation 3 support. Model-specific firmware/entity behavior, local stock, price and physical testing pending; qualified electrician for mains installation.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.cohesiveglobal.com/shelly/shelly-1pm-mini-gen3.php",
+    "status": "under-review",
+    "reason": "Shelly 1PM Mini Gen3 India distributor listing; generation 3 supported by native https://www.home-assistant.io/integrations/shelly/. Exact SKU/firmware, metering entities, stock and local operation untested. Qualified electrician for mains installation.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.cohesiveglobal.com/shelly/shelly-1-mini-gen3.php",
+    "status": "under-review",
+    "reason": "Shelly 1 Mini Gen3 India distributor listing; native Shelly generation 3 integration documented https://www.home-assistant.io/integrations/shelly/. Do not equate dry-contact relay features with metering models; exact hardware revision and firmware, stock, entity support and physical testing pending.",
+    "checked_on": "2026-12-16"
   }
 ]
