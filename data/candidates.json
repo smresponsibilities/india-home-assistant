@@ -52,5 +52,47 @@
     "status": "under-review",
     "reason": "TP-Link Tapo C210 India product page; official HA TP-Link Smart Home lists C210 https://www.home-assistant.io/integrations/tplink/. India V1 page https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c210/v1/; revision-specific local control, stock and offline behavior pending; no physical test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.philips-hue.com/en-in/p/hue-bridge/8719514342545",
+    "status": "under-review",
+    "reason": "Philips Hue Bridge EAN 8719514342545 Indian product listing. Official HA Hue integration https://www.home-assistant.io/integrations/hue/ documents local event stream on V2 square bridge; exact hardware model and Indian stock need confirmation. Setup uses router and Hue app; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.philips-hue.com/en-in/p/hue-white-and-color-ambiance-a60-e27-smart-bulb-800/8719514393110",
+    "status": "under-review",
+    "reason": "Hue A60 E27 800-class colour bulb EAN 8719514393110: Indian product listing confirms Bluetooth and bridge support, 806 lm. HA Hue https://www.home-assistant.io/integrations/hue/ and Hue BLE https://www.home-assistant.io/integrations/hue_ble/ integration-level evidence only. Exact model/revision, offline setup and stock unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.philips-hue.com/en-in/p/hue-white-and-color-ambiance-a60-e27-smart-bulb-800/8718696725603",
+    "status": "under-review",
+    "reason": "Hue A60 E27 EAN 8718696725603 Indian listing explicitly says item no longer available; older bridge-required model. Historical availability only; do not publish as currently sold. HA Hue integration-level evidence https://www.home-assistant.io/integrations/hue/.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.philips-hue.com/en-in/p/hue-white-and-color-ambiance-starter-kit-3-e27-smart-bulbs-1100/8719514457751",
+    "status": "under-review",
+    "reason": "Philips Hue 3 E27 bulb plus Bridge kit EAN 8719514457751 Indian listing; bundle not three independent device models. HA Hue integration https://www.home-assistant.io/integrations/hue/; exact component IDs and stock pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://atomberg.com/products/atomberg-renesa-elite-bldc-motor-3-blade-ceiling-fan?sku=FG0675",
+    "status": "under-review",
+    "reason": "Atomberg Renesa Elite Smart SKU FG0675 India product listing. Community cloud integration https://github.com/ratulbmg/atomberg-home-assistant lists Renesa Elite among Wi-Fi models; not official HA core integration. Exact hardware/firmware and SKU-specific entity support untested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://atomberg.com/products/atomberg-renesa-halo-bldc-motor-3-blade-ceiling-fan?variant=45713699700789",
+    "status": "under-review",
+    "reason": "Atomberg Renesa Halo India product listing confirms app/voice IoT control; community Atomberg integration https://github.com/ratulbmg/atomberg-home-assistant does not explicitly list Halo in retrieved supported model list. HA compatibility unknown; do not infer from Elite or Renesa family.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://tinxy.in/product/2-node-smart-switch/",
+    "status": "under-review",
+    "reason": "Tinxy 2 Node smart switch India product listing. Community cloud integration https://github.com/arevindh/ha-tinxy-cloud and local https://github.com/arevindh/tinxylocal; local support limited to older models according to cloud repo. Exact revision, key provisioning and model compatibility unknown; no physical test.",
+    "checked_on": "2026-12-16"
   }
 ]
