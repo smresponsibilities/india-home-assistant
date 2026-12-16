@@ -1,0 +1,331 @@
+{
+  "field_names": [
+    "brand",
+    "product",
+    "retail_identifier",
+    "hardware_revision",
+    "india_listing",
+    "current_stock",
+    "protocol",
+    "integration",
+    "integration_scope",
+    "local_control",
+    "cloud_dependency",
+    "offline_setup",
+    "physical_test",
+    "voltage"
+  ],
+  "sources": [
+    {
+      "id": "hue-bridge-in",
+      "url": "https://www.philips-hue.com/en-in/p/hue-bridge/8719514342545",
+      "observed_on": "2026-12-16",
+      "scope": "India product listing",
+      "kind": "official"
+    },
+    {
+      "id": "hue-bulb-new",
+      "url": "https://www.philips-hue.com/en-in/p/hue-white-and-color-ambiance-a60-e27-smart-bulb-800/8719514393110",
+      "observed_on": "2026-12-16",
+      "scope": "India bulb listing and Bluetooth/bridge features",
+      "kind": "official"
+    },
+    {
+      "id": "hue-bulb-old",
+      "url": "https://www.philips-hue.com/en-in/p/hue-white-and-color-ambiance-a60-e27-smart-bulb-800/8718696725603",
+      "observed_on": "2026-12-16",
+      "scope": "India listing explicitly no longer available",
+      "kind": "official"
+    },
+    {
+      "id": "ha-hue",
+      "url": "https://www.home-assistant.io/integrations/hue/",
+      "observed_on": "2026-12-16",
+      "scope": "Official Hue integration, local event stream for V2 bridge",
+      "kind": "official"
+    },
+    {
+      "id": "ha-hue-ble",
+      "url": "https://www.home-assistant.io/integrations/hue_ble",
+      "observed_on": "2026-12-16",
+      "scope": "Official Hue BLE integration class, not individual SKU certification",
+      "kind": "official"
+    },
+    {
+      "id": "atomberg-elite",
+      "url": "https://atomberg.com/products/atomberg-renesa-elite-bldc-motor-3-blade-ceiling-fan?sku=FG0675",
+      "observed_on": "2026-12-16",
+      "scope": "India product listing",
+      "kind": "official"
+    },
+    {
+      "id": "atomberg-community",
+      "url": "https://github.com/ratulbmg/atomberg-home-assistant",
+      "observed_on": "2026-12-16",
+      "scope": "Community integration lists Renesa Elite; cloud API",
+      "kind": "community"
+    },
+    {
+      "id": "atomberg-halo",
+      "url": "https://atomberg.com/products/atomberg-renesa-halo-bldc-motor-3-blade-ceiling-fan?variant=45713699700789",
+      "observed_on": "2026-12-16",
+      "scope": "India product listing and app control",
+      "kind": "official"
+    },
+    {
+      "id": "tinxy-2node",
+      "url": "https://tinxy.in/product/2-node-smart-switch/",
+      "observed_on": "2026-12-16",
+      "scope": "India product listing",
+      "kind": "official"
+    }
+  ],
+  "records": [
+    {
+      "id": "hue-bridge-8719514342545",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Philips Hue",
+        "product": "Hue Bridge",
+        "retail_identifier": "EAN 8719514342545",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Hue",
+        "integration_scope": "official integration; V2 local event stream, exact revision unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "hue-bridge-in"
+        ],
+        "product": [
+          "hue-bridge-in"
+        ],
+        "retail_identifier": [
+          "hue-bridge-in"
+        ],
+        "india_listing": [
+          "hue-bridge-in"
+        ],
+        "integration": [
+          "ha-hue"
+        ],
+        "integration_scope": [
+          "ha-hue"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hue-bulb-8719514393110",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Philips Hue",
+        "product": "A60 E27 800-class colour bulb",
+        "retail_identifier": "EAN 8719514393110",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Bluetooth; Hue Bridge supported",
+        "integration": "Hue / Hue BLE",
+        "integration_scope": "official integration family; exact SKU compatibility unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "hue-bulb-new"
+        ],
+        "product": [
+          "hue-bulb-new"
+        ],
+        "retail_identifier": [
+          "hue-bulb-new"
+        ],
+        "india_listing": [
+          "hue-bulb-new"
+        ],
+        "protocol": [
+          "hue-bulb-new"
+        ],
+        "integration": [
+          "ha-hue",
+          "ha-hue-ble"
+        ],
+        "integration_scope": [
+          "ha-hue",
+          "ha-hue-ble"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hue-bulb-8718696725603",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Philips Hue",
+        "product": "A60 E27 800-class colour bulb",
+        "retail_identifier": "EAN 8718696725603",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": "manufacturer says no longer available",
+        "protocol": null,
+        "integration": "Hue",
+        "integration_scope": "official integration family; exact SKU compatibility unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "hue-bulb-old"
+        ],
+        "product": [
+          "hue-bulb-old"
+        ],
+        "retail_identifier": [
+          "hue-bulb-old"
+        ],
+        "india_listing": [
+          "hue-bulb-old"
+        ],
+        "current_stock": [
+          "hue-bulb-old"
+        ],
+        "integration": [
+          "ha-hue"
+        ],
+        "integration_scope": [
+          "ha-hue"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "atomberg-renesa-elite-fg0675",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Atomberg",
+        "product": "Renesa Elite Smart",
+        "retail_identifier": "SKU FG0675",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "atomberg-home-assistant",
+        "integration_scope": "community cloud API; model family listed, SKU untested",
+        "local_control": null,
+        "cloud_dependency": true,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "atomberg-elite"
+        ],
+        "product": [
+          "atomberg-elite"
+        ],
+        "retail_identifier": [
+          "atomberg-elite"
+        ],
+        "india_listing": [
+          "atomberg-elite"
+        ],
+        "integration": [
+          "atomberg-community"
+        ],
+        "integration_scope": [
+          "atomberg-community"
+        ],
+        "cloud_dependency": [
+          "atomberg-community"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "atomberg-renesa-halo",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Atomberg",
+        "product": "Renesa Halo",
+        "retail_identifier": null,
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": null,
+        "integration_scope": null,
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "atomberg-halo"
+        ],
+        "product": [
+          "atomberg-halo"
+        ],
+        "india_listing": [
+          "atomberg-halo"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tinxy-2-node",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Tinxy",
+        "product": "2 Node Smart Switch",
+        "retail_identifier": null,
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": null,
+        "integration_scope": null,
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null
+      },
+      "evidence": {
+        "brand": [
+          "tinxy-2node"
+        ],
+        "product": [
+          "tinxy-2node"
+        ],
+        "india_listing": [
+          "tinxy-2node"
+        ]
+      },
+      "contradictions": []
+    }
+  ],
+  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock."
+}
