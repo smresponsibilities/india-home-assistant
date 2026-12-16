@@ -4,5 +4,173 @@
     "status": "under-review",
     "reason": "IKEA TRÅDFRI 30 W LED driver, India article 403.426.62. Integration evidence: https://www.home-assistant.io/integrations/tradfri/ and https://www.zigbee2mqtt.io/devices/ICPSHC24-30EU-IL-1_ICPSHC24-10EU-IL-2.html. Exact hardware revision mapping and local availability not confirmed; no physical test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-plug/tapo-p110/",
+    "status": "under-review",
+    "reason": "Tapo P110 energy-monitoring plug listed on TP-Link India; exact P110 model listed at https://www.home-assistant.io/integrations/tplink/; local access on newer devices requires TP-Link cloud credentials. Verify India hardware version, plug/socket rating, availability, firmware and local control after setup; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c200/",
+    "status": "under-review",
+    "reason": "Tapo C200 India official camera listing; exact model supported by HA TP-Link Smart Home https://www.home-assistant.io/integrations/tplink/ ; ONVIF may be alternative but exact firmware and availability of features must be checked. Vendor third-party compatibility caveat https://www.tp-link.com/us/support/faq/4416/ . Verify hardware version, authentication, local-only behavior and physical availability; no hardware test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-bulb/tapo-l530e/",
+    "status": "under-review",
+    "reason": "Tapo L530E multicolor Wi-Fi bulb, official India product page; explicit exact model support https://www.home-assistant.io/integrations/tplink/ and India hardware support https://www.tp-link.com/in/support/download/tapo-l530e/. Verify socket type, hardware version, stock, firmware and offline operation; no hardware test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-hub/tapo-h100/",
+    "status": "under-review",
+    "reason": "Tapo H100 hub listed by TP-Link India and supported explicitly at https://www.home-assistant.io/integrations/tplink/. Authentication required and firmware may require third-party integration toggle; community report https://community.home-assistant.io/t/tapo-unsupported-device-encrypt-scheme-tpap-found-a-workaround-custom-integration/1026982 flags a recent firmware issue, not independently reproduced. India stock and exact revision unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t110/",
+    "status": "under-review",
+    "reason": "Tapo T110 contact sensor India listing; official Home Assistant TP-Link integration supports as hub-connected device https://www.home-assistant.io/integrations/tplink/. Requires compatible hub; firmware, regional SKU and local behavior not physically tested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t310/",
+    "status": "under-review",
+    "reason": "Tapo T310 temperature/humidity sensor India listing specifies H100 required; exact model supported as hub-connected device https://www.home-assistant.io/integrations/tplink/. Verify regional revision, hub firmware and actual availability; no device test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-zbminil2-extreme-zigbee-mini-smart-switch-1283",
+    "status": "under-review",
+    "reason": "SONOFF ZBMINIL2 no-neutral Zigbee relay India listing; exact model support https://www.zigbee2mqtt.io/devices/ZBMINIL2.html. Verify stock, hardware revision, coordinator firmware and installation by qualified electrician. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-snzb-02d-smart-temperature-humidity-sensor-831",
+    "status": "under-review",
+    "reason": "SONOFF SNZB-02D LCD temperature/humidity sensor India listing; exact Zigbee2MQTT support https://www.zigbee2mqtt.io/devices/SNZB-02D.html; documented reporting behavior after OTA update. Verify stock, revision and actual pairing; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-zigbee-door-window-sensor-snzb-04p-932",
+    "status": "under-review",
+    "reason": "SONOFF SNZB-04P Zigbee door/window contact sensor India listing; exact model support https://www.zigbee2mqtt.io/devices/SNZB-04P.html. Verify stock and coordinator firmware; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.cohesiveglobal.com/shelly/shelly-1pm-gen3.php",
+    "status": "under-review",
+    "reason": "Shelly 1PM Gen3 Indian distributor listing; native Home Assistant Shelly integration https://www.home-assistant.io/integrations/shelly/ documents generation 3 support. Model-specific firmware/entity behavior, local stock, price and physical testing pending; qualified electrician for mains installation.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.cohesiveglobal.com/shelly/shelly-1pm-mini-gen3.php",
+    "status": "under-review",
+    "reason": "Shelly 1PM Mini Gen3 India distributor listing; generation 3 supported by native https://www.home-assistant.io/integrations/shelly/. Exact SKU/firmware, metering entities, stock and local operation untested. Qualified electrician for mains installation.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.cohesiveglobal.com/shelly/shelly-1-mini-gen3.php",
+    "status": "under-review",
+    "reason": "Shelly 1 Mini Gen3 India distributor listing; native Shelly generation 3 integration documented https://www.home-assistant.io/integrations/shelly/. Do not equate dry-contact relay features with metering models; exact hardware revision and firmware, stock, entity support and physical testing pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://dbgtechstore.in/products/aqara-door-and-window-sensor-p2",
+    "status": "under-review",
+    "reason": "Aqara Door and Window Sensor P2 DW-S02D, Indian reseller lists INR 5190 before GST / INR 6124 including GST, out of stock at reviewed crawl. Exact model Works with Home Assistant certified https://www.home-assistant.io/integrations/aqara/ ; Matter over Thread requires controller and border router. Do not confuse with Zigbee. Physical testing and live stock unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://dbgtechstore.in/products/aqara-motion-and-light-sensor-p2",
+    "status": "under-review",
+    "reason": "Aqara Motion and Light Sensor P2 ML-S03E Indian reseller lists INR 5930 before GST / INR 6997 including GST, out of stock at reviewed crawl. Exact model certified https://www.home-assistant.io/integrations/aqara/ ; Matter over Thread requires controller and border router. Actual pairing and live stock unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://architechlabs.in/products/home-assistant-connect-zbt-2",
+    "status": "under-review",
+    "reason": "Home Assistant Connect ZBT-2 official Nabu Casa adapter, India retailer listing; official Zigbee documentation https://www.home-assistant.io/connectivity/zigbee/. Configurable for Zigbee or Thread, not simultaneously; verify local stock, regional price, firmware and actual pairing. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://architechlabs.in/products/switchbot-bot",
+    "status": "under-review",
+    "reason": "SwitchBot Bot button pusher, Indian retailer listing; exact Bot (WoHand) supported via official local Bluetooth integration https://www.home-assistant.io/integrations/switchbot/. Vendor hub is optional for remote access, not established as necessary for local HA Bluetooth. Verify exact model, stock, Bluetooth range and pairing; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-senseguard-presence-core-24ghz-zigbee-human-presence-sensor-s-1556",
+    "status": "under-review",
+    "reason": "SONOFF SNZB-06P24 24 GHz mmWave presence sensor India product listing, exact-model Zigbee2MQTT https://www.zigbee2mqtt.io/devices/SNZB-06P24.html documents occupancy zones and OTA. Verify stock, exact model/firmware, coordinator and actual pairing; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://in.poshace.com/broadlink-rm4-mini-smart-remote-2-4ghz-wi-fi-only-ir-blaster-hub-for-smart-home-automation-infrared-tv-air-conditioner-remote-replacement-compatible-with-alexa-google-assistant-ifttt.html",
+    "status": "under-review",
+    "reason": "Broadlink RM4 mini exact model, India-facing import-to-order retailer listing observed 2026-12-16: INR 4139 prepaid / 4599 COD including duties and taxes; not domestic stock, retailer estimates 12–21 days. Official HA integration https://www.home-assistant.io/integrations/broadlink/ lists RM4 mini as IR remote; 2.4 GHz Wi-Fi, not RF. Verify setup/unlock, firmware, actual availability and local operation. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.ikea.com/in/en/p/rodret-wireless-dimmer-power-switch-smart-white-40559798/",
+    "status": "under-review",
+    "reason": "IKEA RODRET wireless dimmer/power switch article 405.597.98, India listing; INR 499 observed 2026-12-16 at https://www.ikea.com/in/en/cat/smart-lighting-36812/. Zigbee2MQTT exact device E2201 documented https://www.zigbee2mqtt.io/devices/E2201.html. Confirm India label/model mapping, coordinator, stock and physical pairing; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-zb-dongle-p-zigbee-30-usb-dongle-plus-wireless-zigbee-gateway-analyzer-zigbee2mqtt-usb-interface-capture-with-antenna-979",
+    "status": "under-review",
+    "reason": "SONOFF ZBDongle-P USB coordinator India listing; exact zStack adapter documented https://www.zigbee2mqtt.io/guide/adapters/zstack.html. Verify coordinator firmware, revision and stock; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/6920075777659-sonoff-dongle-e-zigbee3-0-usb-zb-usb-interface-capture-with-antenna-gateway-analyzer-base-on-ti-cc2652p-cp2102n-995",
+    "status": "under-review",
+    "reason": "SONOFF ZBDongle-E India listing; EmberZNet adapter documented https://www.zigbee2mqtt.io/guide/adapters/emberznet.html. Retailer URL/image metadata incorrectly references CC2652P while category https://www.sonoff.in/shop/category/zigbee-devices-58 identifies EFR32MG21; confirm physical model before purchase. Coordinator firmware and pairing untested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.croma.com/croma-109-cm-43-inch-1-star-qled-4k-ultra-hd-smart-google-tv-with-google-voice-assistant-2026-model-/p/323042",
+    "status": "under-review",
+    "reason": "Croma 43-inch 2026 QLED Google TV exact model CREL043UGQ024652, Indian retailer product listing and explicit verified model in https://www.home-assistant.io/integrations/croma_infrared/; new core integration December 2026 https://www.home-assistant.io/blog/2026/12/02/release-202612/. Requires configured IR emitter; commands one-way, assumed rather than measured state. Other models not certified by this evidence. Stock and physical testing pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.ikea.com/in/en/customer-service/product-support/support-for-dirigera-hub-and-ikea-home-smart-app-pub28333db0/",
+    "status": "under-review",
+    "reason": "IKEA DIRIGERA hub India official support page; Home Assistant https://www.home-assistant.io/integrations/tradfri/ explicitly supports DIRIGERA via Matter or HomeKit device, not legacy TRADFRI integration. Matter bridge documentation https://www.home-assistant.io/integrations/matter/. Exact India retail SKU, stock, firmware and exposed device entities unverified; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://web.smarteefi.com/sf-powerplug.html",
+    "status": "under-review",
+    "reason": "Smarteefi SE51 and SE51-USB power extensions made in India, exact model specifications in official vendor catalogue. Manufacturer HACS integration https://github.com/coreembedded/smarteefi-homeassistant documents switch/outlet entities, tested x86 Linux 64-bit, polling updates. Exact model/firmware mapping and local versus cloud dependency not independently established; community fork https://community.home-assistant.io/t/custom-integration-smarteefi-smart-power-strip-switches-made-in-india-with-device-registry-local-control/1033526 reports local control but is not certification. Verify stock, separate model rows, security and pairing. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.smartify.in/docs/products/retrofit/1-channel-zigbee-retrofit-relay",
+    "status": "under-review",
+    "reason": "Smartify Layer Relay 1 India catalog Zigbee 3.0 single channel retrofit relay, SRP INR 4500. Vendor HA ZHA/Zigbee2MQTT instructions https://docs.smartify.in/docs/for-installers/home-assistant-config, independent exact fingerprint support unverified. Confirm model identifier, stock, firmware and pairing. Qualified electrician required; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://docs.smartify.in/docs/products/retrofit/1-channel-zigbee-retrofit-dimmer",
+    "status": "under-review",
+    "reason": "Smartify Layer Dimmer 1 India catalog Zigbee retrofit dimmer, SRP INR 4200 per https://docs.smartify.in/docs/products/retrofit. Vendor HA setup https://docs.smartify.in/docs/for-installers/home-assistant-config; independent exact fingerprint/firmware and dimming compatibility not established. Confirm stock, pairing and load type; qualified electrician required. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.lighting.philips.co.in/consumer/p/bulb-philips-smart-wi-fi-9w-led-bulb-b22-pro/8718699732561",
+    "status": "under-review",
+    "reason": "Philips Smart Wi-Fi 9W B22 Pro, India EAN 8718699732561, MRP INR 1999, explicitly WiZ app compatible. Official Home Assistant WiZ integration https://www.home-assistant.io/integrations/wiz/ uses local push with local connectivity enabled. Exact EAN/firmware pairing, feature support and stock untested; not exact-model certification.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://atomberg.com/products/atomberg-renesa-halo-bldc-motor-3-blade-ceiling-fan?variant=45713699831861",
+    "status": "under-review",
+    "reason": "Atomberg Renesa Halo India-made smart fan, official product FAQ explicitly names Home Assistant via public API. Supported device families https://developer.atomberg-iot.com/supported-devices/ and custom cloud integration https://github.com/ratulbmg/atomberg-home-assistant; upstream core proposal discussed at https://github.com/orgs/home-assistant/discussions/5498, not evidence of merged native support. Exact hardware model mapping, stock, cloud API credentials, firmware and actual pairing untested. Do not equate cloud integration with local control.",
+    "checked_on": "2026-12-16"
   }
 ]
