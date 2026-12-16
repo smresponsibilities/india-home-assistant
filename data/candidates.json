@@ -172,5 +172,11 @@
     "status": "under-review",
     "reason": "Atomberg Renesa Halo India-made smart fan, official product FAQ explicitly names Home Assistant via public API. Supported device families https://developer.atomberg-iot.com/supported-devices/ and custom cloud integration https://github.com/ratulbmg/atomberg-home-assistant; upstream core proposal discussed at https://github.com/orgs/home-assistant/discussions/5498, not evidence of merged native support. Exact hardware model mapping, stock, cloud API credentials, firmware and actual pairing untested. Do not equate cloud integration with local control.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.mi.com/in/product/xiaomi-smart-air-purifier-4/specs/",
+    "status": "under-review",
+    "reason": "Xiaomi Smart Air Purifier 4 India SKU model AC-M16-SC, 2.4 GHz Wi-Fi. Exact physical model and protocol ID zhimi.airp.mb5 explicitly listed at https://www.home-assistant.io/integrations/xiaomi_miio/. MiOT controls, fan modes, sensors; verify account setup, token handling, firmware, stock and actual local/cloud behavior. No physical test.",
+    "checked_on": "2026-12-16"
   }
 ]
