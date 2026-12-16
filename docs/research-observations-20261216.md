@@ -9,5 +9,6 @@ Additional exact-model evidence: SNZB-01P, SNZB-02D and MINIR4M. Existing switch
 Sixth expansion: Eight previously queued exact Tapo models now structured. Support-only listings do not establish Indian sales; no stock or physical testing claimed.
 Seventh expansion: Four cameras use upstream community support evidence, not the official HA core supported model list. Indian product listings do not establish retail stock; physical tests absent.
 Eighth expansion: Battery-powered cameras may not provide ONVIF events. C420S2 is a bundle observation, not two device models. Community upstream issue 1496 is a specific H200/C420 firmware report, not a physical test performed here.
+Ninth expansion: Xiaomi purifier 4 exact retail model maps to official HA support. Compact community support and historical core mismatch are preserved, without firmware modification advice. IKEA 10 W and 30 W driver observations remain held pending article-to-hardware mapping.
 
-72 structured observations; 77 source-register entries; 0 structured contradictions; 75 candidate URLs. All under review. CSV is a flat convenience export; JSON retains provenance and contradictions. No automated admission.
+76 structured observations; 86 source-register entries; 0 structured contradictions; 83 candidate URLs. All under review. CSV is a flat convenience export; JSON retains provenance and contradictions. No automated admission.

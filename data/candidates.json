@@ -448,5 +448,53 @@
     "status": "under-review",
     "reason": "Community report of H200/C420 reload hang at specified firmware; not a universal failure. Unknown fields remain under review.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.mi.com/in/product/xiaomi-smart-air-purifier-4/specs/",
+    "status": "under-review",
+    "reason": "India specifications AC-M16-SC, 2.4 GHz Wi-Fi, 100–240 V 50/60 Hz. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.home-assistant.io/integrations/xiaomi_miio/",
+    "status": "under-review",
+    "reason": "Official integration identifies AC-M16-SC as zhimi.airp.mb5. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.mi.com/in/product/mijia-smart-air-purifier-4-compact/specs/",
+    "status": "under-review",
+    "reason": "India specifications AC-M18-SC, rated 200–240 V 50/60 Hz. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/dhewg/esphome-miot/issues/22",
+    "status": "under-review",
+    "reason": "Community board/model mapping and revision-dependent firmware limitations; not a recommended modification. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/al-one/hass-xiaomi-miot/releases",
+    "status": "under-review",
+    "reason": "Community integration release 1.1.1 improves zhimi.airp.cpa4. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/home-assistant/core/issues/123010",
+    "status": "under-review",
+    "reason": "Historical model identifier mismatch report; current core support must be verified. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.ikea.com/in/en/p/tradfri-driver-for-wireless-control-smart-grey-30356188/",
+    "status": "under-review",
+    "reason": "India article 303.561.88 10 W LED driver. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/ICPSHC24-30EU-IL-1_ICPSHC24-10EU-IL-2.html",
+    "status": "under-review",
+    "reason": "Upstream lists 30 W and 10 W driver identifiers; exact retail article mapping not physically verified. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
   }
 ]

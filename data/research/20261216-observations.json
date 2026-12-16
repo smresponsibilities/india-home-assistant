@@ -555,6 +555,69 @@
       "scope": "Community report of H200/C420 reload hang at specified firmware; not a universal failure",
       "observed_on": "2026-12-16",
       "kind": "community"
+    },
+    {
+      "id": "xiaomi-ac-m16-in",
+      "url": "https://www.mi.com/in/product/xiaomi-smart-air-purifier-4/specs/",
+      "scope": "India specifications AC-M16-SC, 2.4 GHz Wi-Fi, 100–240 V 50/60 Hz",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "ha-xiaomi-miio",
+      "url": "https://www.home-assistant.io/integrations/xiaomi_miio/",
+      "scope": "Official integration identifies AC-M16-SC as zhimi.airp.mb5",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "xiaomi-ac-m18-in",
+      "url": "https://www.mi.com/in/product/mijia-smart-air-purifier-4-compact/specs/",
+      "scope": "India specifications AC-M18-SC, rated 200–240 V 50/60 Hz",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "xiaomi-compact-mapping",
+      "url": "https://github.com/dhewg/esphome-miot/issues/22",
+      "scope": "Community board/model mapping and revision-dependent firmware limitations; not a recommended modification",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "xiaomi-compact-miot-release",
+      "url": "https://github.com/al-one/hass-xiaomi-miot/releases",
+      "scope": "Community integration release 1.1.1 improves zhimi.airp.cpa4",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "xiaomi-compact-ha-issue",
+      "url": "https://github.com/home-assistant/core/issues/123010",
+      "scope": "Historical model identifier mismatch report; current core support must be verified",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "ikea-tradfri-30-in",
+      "url": "https://www.ikea.com/in/en/p/tradfri-driver-for-wireless-control-smart-grey-40342662/",
+      "scope": "India article 403.426.62 30 W LED driver",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "ikea-tradfri-10-in",
+      "url": "https://www.ikea.com/in/en/p/tradfri-driver-for-wireless-control-smart-grey-30356188/",
+      "scope": "India article 303.561.88 10 W LED driver",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "z2m-tradfri-drivers",
+      "url": "https://www.zigbee2mqtt.io/devices/ICPSHC24-30EU-IL-1_ICPSHC24-10EU-IL-2.html",
+      "scope": "Upstream lists 30 W and 10 W driver identifiers; exact retail article mapping not physically verified",
+      "observed_on": "2026-12-16",
+      "kind": "community"
     }
   ],
   "records": [
@@ -3740,7 +3803,193 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "xiaomi-ac-m16-sc",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Xiaomi",
+        "product": "Smart Air Purifier 4",
+        "retail_identifier": "AC-M16-SC",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "2.4 GHz Wi-Fi; MiOT",
+        "integration": "Xiaomi Home (official core xiaomi_miio)",
+        "integration_scope": "Exact AC-M16-SC maps to zhimi.airp.mb5; on/off and preset controls documented; firmware and Indian physical operation untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": "100–240 V AC, 50/60 Hz",
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "xiaomi-ac-m16-in"
+        ],
+        "product": [
+          "xiaomi-ac-m16-in"
+        ],
+        "retail_identifier": [
+          "xiaomi-ac-m16-in"
+        ],
+        "india_listing": [
+          "xiaomi-ac-m16-in"
+        ],
+        "protocol": [
+          "xiaomi-ac-m16-in",
+          "ha-xiaomi-miio"
+        ],
+        "integration": [
+          "ha-xiaomi-miio"
+        ],
+        "integration_scope": [
+          "ha-xiaomi-miio"
+        ],
+        "voltage": [
+          "xiaomi-ac-m16-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "xiaomi-ac-m18-sc",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Xiaomi",
+        "product": "Mijia Smart Air Purifier 4 Compact",
+        "retail_identifier": "AC-M18-SC",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Xiaomi Miot (community candidate)",
+        "integration_scope": "Community AC-M18-SC mapping to zhimi.airp.cpa4 and release improvement; historical core identifier mismatch, revision-dependent firmware reports; India variant compatibility unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": "200–240 V AC, 50/60 Hz",
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "xiaomi-ac-m18-in"
+        ],
+        "product": [
+          "xiaomi-ac-m18-in"
+        ],
+        "retail_identifier": [
+          "xiaomi-ac-m18-in"
+        ],
+        "india_listing": [
+          "xiaomi-ac-m18-in"
+        ],
+        "integration": [
+          "xiaomi-compact-miot-release"
+        ],
+        "integration_scope": [
+          "xiaomi-compact-mapping",
+          "xiaomi-compact-miot-release",
+          "xiaomi-compact-ha-issue"
+        ],
+        "voltage": [
+          "xiaomi-ac-m18-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "ikea-tradfri-driver-30w",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "IKEA",
+        "product": "TRADFRI 30 W wireless LED driver",
+        "retail_identifier": "403.426.62",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Zigbee2MQTT (candidate mapping)",
+        "integration_scope": "Upstream lists 30 W ICPSHC24 driver; exact Indian article-to-hardware revision mapping unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "ikea-tradfri-30-in"
+        ],
+        "product": [
+          "ikea-tradfri-30-in"
+        ],
+        "retail_identifier": [
+          "ikea-tradfri-30-in"
+        ],
+        "india_listing": [
+          "ikea-tradfri-30-in"
+        ],
+        "integration": [
+          "z2m-tradfri-drivers"
+        ],
+        "integration_scope": [
+          "ikea-tradfri-30-in",
+          "z2m-tradfri-drivers"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "ikea-tradfri-driver-10w",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "IKEA",
+        "product": "TRADFRI 10 W wireless LED driver",
+        "retail_identifier": "303.561.88",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Zigbee2MQTT (candidate mapping)",
+        "integration_scope": "Upstream lists 10 W ICPSHC24 driver; exact Indian article-to-hardware revision mapping unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "ikea-tradfri-10-in"
+        ],
+        "product": [
+          "ikea-tradfri-10-in"
+        ],
+        "retail_identifier": [
+          "ikea-tradfri-10-in"
+        ],
+        "india_listing": [
+          "ikea-tradfri-10-in"
+        ],
+        "integration": [
+          "z2m-tradfri-drivers"
+        ],
+        "integration_scope": [
+          "ikea-tradfri-10-in",
+          "z2m-tradfri-drivers"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Three SONOFF models separately matched against exact Zigbee2MQTT documentation and Indian storefront; stock and firmware remain unknown.\nFifth expansion: India download catalog and HA supported-model list intersected by exact model; no inference of retail availability from support listings. Tapo H110 launch saved as lead only, not confirmed HA support. SONOFF dongle-E store text has conflicting chipset wording; rely on exact adapter documentation and confirm hardware before purchase.\nAdditional exact-model evidence: SNZB-01P, SNZB-02D and MINIR4M. Existing switches, coordinators and strip records from the concurrent branch update were deduplicated. India listing is not retail stock or a physical test.\nSixth expansion: Eight previously queued exact Tapo models now structured. Support-only listings do not establish Indian sales; no stock or physical testing claimed.\nSeventh expansion: Four cameras use upstream community support evidence, not the official HA core supported model list. Indian product listings do not establish retail stock; physical tests absent.\nEighth expansion: Battery-powered cameras may not provide ONVIF events. C420S2 is a bundle observation, not two device models. Community upstream issue 1496 is a specific H200/C420 firmware report, not a physical test performed here."
+  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Three SONOFF models separately matched against exact Zigbee2MQTT documentation and Indian storefront; stock and firmware remain unknown.\nFifth expansion: India download catalog and HA supported-model list intersected by exact model; no inference of retail availability from support listings. Tapo H110 launch saved as lead only, not confirmed HA support. SONOFF dongle-E store text has conflicting chipset wording; rely on exact adapter documentation and confirm hardware before purchase.\nAdditional exact-model evidence: SNZB-01P, SNZB-02D and MINIR4M. Existing switches, coordinators and strip records from the concurrent branch update were deduplicated. India listing is not retail stock or a physical test.\nSixth expansion: Eight previously queued exact Tapo models now structured. Support-only listings do not establish Indian sales; no stock or physical testing claimed.\nSeventh expansion: Four cameras use upstream community support evidence, not the official HA core supported model list. Indian product listings do not establish retail stock; physical tests absent.\nEighth expansion: Battery-powered cameras may not provide ONVIF events. C420S2 is a bundle observation, not two device models. Community upstream issue 1496 is a specific H200/C420 firmware report, not a physical test performed here.\nNinth expansion: Xiaomi purifier 4 exact retail model maps to official HA support. Compact community support and historical core mismatch are preserved, without firmware modification advice. IKEA 10 W and 30 W driver observations remain held pending article-to-hardware mapping."
 }
