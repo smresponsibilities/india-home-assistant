@@ -88,5 +88,17 @@
     "status": "under-review",
     "reason": "Aqara Motion and Light Sensor P2 ML-S03E Indian reseller lists INR 5930 before GST / INR 6997 including GST, out of stock at reviewed crawl. Exact model certified https://www.home-assistant.io/integrations/aqara/ ; Matter over Thread requires controller and border router. Actual pairing and live stock unverified.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://architechlabs.in/products/home-assistant-connect-zbt-2",
+    "status": "under-review",
+    "reason": "Home Assistant Connect ZBT-2 official Nabu Casa adapter, India retailer listing; official Zigbee documentation https://www.home-assistant.io/connectivity/zigbee/. Configurable for Zigbee or Thread, not simultaneously; verify local stock, regional price, firmware and actual pairing. No physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://architechlabs.in/products/switchbot-bot",
+    "status": "under-review",
+    "reason": "SwitchBot Bot button pusher, Indian retailer listing; exact Bot (WoHand) supported via official local Bluetooth integration https://www.home-assistant.io/integrations/switchbot/. Vendor hub is optional for remote access, not established as necessary for local HA Bluetooth. Verify exact model, stock, Bluetooth range and pairing; no physical test.",
+    "checked_on": "2026-12-16"
   }
 ]
