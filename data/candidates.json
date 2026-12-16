@@ -308,7 +308,7 @@
   {
     "url": "https://github.com/selvakk2k/ha-panasonic-ac-in",
     "status": "under-review",
-    "reason": "Apache-2.0 Home Assistant integration for India-market Panasonic air conditioners using the MirAIe platform; explicitly not compatible with global Comfort Cloud models. README documents combined Cloud MQTT, local UDP, Matter and local IR failover, energy statistics and inverter diagnostics, with a companion dashboard card. Review API credentials, cloud account handling, local network permissions, IR/Matter fallback and exact model coverage. Third-party integration; physical compatibility and firmware matrix not independently tested.",
+    "reason": "Creator @selvakk2k explicitly approved inclusion with “Sure, go ahead” in issue #2: https://github.com/smresponsibilities/india-home-assistant/issues/2#issuecomment-7737035482. Consent is satisfied; do not request it again. Apache-2.0 custom Home Assistant integration for India-market Panasonic air conditioners using MirAIe. Its README describes cloud MQTT, local UDP, Matter and local IR fallback, energy statistics and inverter diagnostics. This remains a research candidate, not a model-level catalog entry: exact supported Panasonic India model numbers/revisions, firmware matrix, cloud credential handling, local-network permissions and independent test evidence must be verified before publishing under the repo's exact-model criteria. No physical testing claimed.",
     "checked_on": "2026-12-16"
   },
   {
