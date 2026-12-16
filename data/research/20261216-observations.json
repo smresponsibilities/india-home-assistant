@@ -506,6 +506,55 @@
       "scope": "India outdoor Wi-Fi camera model listing; stock and delivered revision unknown",
       "observed_on": "2026-12-16",
       "kind": "official"
+    },
+    {
+      "id": "sonoff-05p-in",
+      "url": "https://www.sonoff.in/shop/sonoff-zigbee-water-leak-sensor-snzb-05p-937",
+      "scope": "India storefront exact model listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "z2m-05p",
+      "url": "https://www.zigbee2mqtt.io/devices/SNZB-05P.html",
+      "scope": "Exact model Zigbee2MQTT water leak sensor documentation",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "tapo-c425-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c425/",
+      "scope": "India wire-free model product page",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c410-in",
+      "url": "https://www.tp-link.com/in/support/download/tapo-c410/",
+      "scope": "India download support listing, not retail stock",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c420s2-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c420s2/",
+      "scope": "India two-camera system product page",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c530ws-v2-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c530ws/v2/",
+      "scope": "India V2 model listing, Wi-Fi and Ethernet",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c420-reload-issue",
+      "url": "https://github.com/JurajNyiri/HomeAssistant-Tapo-Control/issues/1496",
+      "scope": "Community report of H200/C420 reload hang at specified firmware; not a universal failure",
+      "observed_on": "2026-12-16",
+      "kind": "community"
     }
   ],
   "records": [
@@ -3466,7 +3515,232 @@
         ]
       },
       "contradictions": []
+    },
+    {
+      "id": "sonoff-snzb-05p",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "SNZB-05P water leak sensor",
+        "retail_identifier": "SNZB-05P",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee 3.0",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model documented, coordinator and MQTT bridge required; physical operation untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-05p-in"
+        ],
+        "product": [
+          "sonoff-05p-in"
+        ],
+        "retail_identifier": [
+          "sonoff-05p-in"
+        ],
+        "india_listing": [
+          "sonoff-05p-in"
+        ],
+        "protocol": [
+          "z2m-05p"
+        ],
+        "integration": [
+          "z2m-05p"
+        ],
+        "integration_scope": [
+          "z2m-05p"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c425",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C425",
+        "retail_identifier": "C425",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Tapo Cameras Control (community)",
+        "integration_scope": "Battery camera; community upstream model list; ONVIF events may be unavailable",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c425-in"
+        ],
+        "product": [
+          "tapo-c425-in"
+        ],
+        "retail_identifier": [
+          "tapo-c425-in"
+        ],
+        "india_listing": [
+          "tapo-c425-in"
+        ],
+        "integration": [
+          "tapo-community-camera"
+        ],
+        "integration_scope": [
+          "tapo-community-camera"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c410",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C410",
+        "retail_identifier": "C410",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Tapo Cameras Control (community)",
+        "integration_scope": "Battery camera; community upstream model list; ONVIF events may be unavailable",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c410-in"
+        ],
+        "product": [
+          "tapo-c410-in"
+        ],
+        "retail_identifier": [
+          "tapo-c410-in"
+        ],
+        "india_support_listing": [
+          "tapo-c410-in"
+        ],
+        "integration": [
+          "tapo-community-camera"
+        ],
+        "integration_scope": [
+          "tapo-community-camera"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c420s2",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C420S2",
+        "retail_identifier": "C420S2",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Tapo Cameras Control (community)",
+        "integration_scope": "Two-camera bundle, not two model records; community list includes C420S2; H200/C420 reload issue reported separately",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c420s2-in"
+        ],
+        "product": [
+          "tapo-c420s2-in"
+        ],
+        "retail_identifier": [
+          "tapo-c420s2-in"
+        ],
+        "india_listing": [
+          "tapo-c420s2-in"
+        ],
+        "integration": [
+          "tapo-community-camera"
+        ],
+        "integration_scope": [
+          "tapo-community-camera",
+          "tapo-c420-reload-issue"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c530ws",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C530WS",
+        "retail_identifier": "C530WS",
+        "hardware_revision": "V2",
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi or Ethernet",
+        "integration": "Tapo Cameras Control (community)",
+        "integration_scope": "Community model list; V2 Indian listing, exact firmware support untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c530ws-v2-in"
+        ],
+        "product": [
+          "tapo-c530ws-v2-in"
+        ],
+        "retail_identifier": [
+          "tapo-c530ws-v2-in"
+        ],
+        "india_listing": [
+          "tapo-c530ws-v2-in"
+        ],
+        "integration": [
+          "tapo-community-camera"
+        ],
+        "integration_scope": [
+          "tapo-community-camera"
+        ],
+        "hardware_revision": [
+          "tapo-c530ws-v2-in"
+        ],
+        "protocol": [
+          "tapo-c530ws-v2-in"
+        ]
+      },
+      "contradictions": []
     }
   ],
-  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Three SONOFF models separately matched against exact Zigbee2MQTT documentation and Indian storefront; stock and firmware remain unknown.\nFifth expansion: India download catalog and HA supported-model list intersected by exact model; no inference of retail availability from support listings. Tapo H110 launch saved as lead only, not confirmed HA support. SONOFF dongle-E store text has conflicting chipset wording; rely on exact adapter documentation and confirm hardware before purchase.\nAdditional exact-model evidence: SNZB-01P, SNZB-02D and MINIR4M. Existing switches, coordinators and strip records from the concurrent branch update were deduplicated. India listing is not retail stock or a physical test.\nSixth expansion: Eight previously queued exact Tapo models now structured. Support-only listings do not establish Indian sales; no stock or physical testing claimed.\nSeventh expansion: Four cameras use upstream community support evidence, not the official HA core supported model list. Indian product listings do not establish retail stock; physical tests absent."
+  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Three SONOFF models separately matched against exact Zigbee2MQTT documentation and Indian storefront; stock and firmware remain unknown.\nFifth expansion: India download catalog and HA supported-model list intersected by exact model; no inference of retail availability from support listings. Tapo H110 launch saved as lead only, not confirmed HA support. SONOFF dongle-E store text has conflicting chipset wording; rely on exact adapter documentation and confirm hardware before purchase.\nAdditional exact-model evidence: SNZB-01P, SNZB-02D and MINIR4M. Existing switches, coordinators and strip records from the concurrent branch update were deduplicated. India listing is not retail stock or a physical test.\nSixth expansion: Eight previously queued exact Tapo models now structured. Support-only listings do not establish Indian sales; no stock or physical testing claimed.\nSeventh expansion: Four cameras use upstream community support evidence, not the official HA core supported model list. Indian product listings do not establish retail stock; physical tests absent.\nEighth expansion: Battery-powered cameras may not provide ONVIF events. C420S2 is a bundle observation, not two device models. Community upstream issue 1496 is a specific H200/C420 firmware report, not a physical test performed here."
 }

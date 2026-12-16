@@ -8,5 +8,6 @@ Fifth expansion: India download catalog and HA supported-model list intersected 
 Additional exact-model evidence: SNZB-01P, SNZB-02D and MINIR4M. Existing switches, coordinators and strip records from the concurrent branch update were deduplicated. India listing is not retail stock or a physical test.
 Sixth expansion: Eight previously queued exact Tapo models now structured. Support-only listings do not establish Indian sales; no stock or physical testing claimed.
 Seventh expansion: Four cameras use upstream community support evidence, not the official HA core supported model list. Indian product listings do not establish retail stock; physical tests absent.
+Eighth expansion: Battery-powered cameras may not provide ONVIF events. C420S2 is a bundle observation, not two device models. Community upstream issue 1496 is a specific H200/C420 firmware report, not a physical test performed here.
 
-67 structured observations; 70 source-register entries; 0 structured contradictions; 68 candidate URLs. All under review. CSV is a flat convenience export; JSON retains provenance and contradictions. No automated admission.
+72 structured observations; 77 source-register entries; 0 structured contradictions; 75 candidate URLs. All under review. CSV is a flat convenience export; JSON retains provenance and contradictions. No automated admission.

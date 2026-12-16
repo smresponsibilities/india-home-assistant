@@ -406,5 +406,47 @@
     "status": "under-review",
     "reason": "India outdoor Wi-Fi camera model listing; stock and delivered revision unknown. Unknown fields remain under review.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-zigbee-water-leak-sensor-snzb-05p-937",
+    "status": "under-review",
+    "reason": "India storefront exact model listing. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/SNZB-05P.html",
+    "status": "under-review",
+    "reason": "Exact model Zigbee2MQTT water leak sensor documentation. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c425/",
+    "status": "under-review",
+    "reason": "India wire-free model product page. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-c410/",
+    "status": "under-review",
+    "reason": "India download support listing, not retail stock. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c420s2/",
+    "status": "under-review",
+    "reason": "India two-camera system product page. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c530ws/v2/",
+    "status": "under-review",
+    "reason": "India V2 model listing, Wi-Fi and Ethernet. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/JurajNyiri/HomeAssistant-Tapo-Control/issues/1496",
+    "status": "under-review",
+    "reason": "Community report of H200/C420 reload hang at specified firmware; not a universal failure. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
   }
 ]
