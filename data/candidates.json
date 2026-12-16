@@ -76,5 +76,17 @@
     "status": "under-review",
     "reason": "Shelly 1 Mini Gen3 India distributor listing; native Shelly generation 3 integration documented https://www.home-assistant.io/integrations/shelly/. Do not equate dry-contact relay features with metering models; exact hardware revision and firmware, stock, entity support and physical testing pending.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://dbgtechstore.in/products/aqara-door-and-window-sensor-p2",
+    "status": "under-review",
+    "reason": "Aqara Door and Window Sensor P2 DW-S02D, Indian reseller lists INR 5190 before GST / INR 6124 including GST, out of stock at reviewed crawl. Exact model Works with Home Assistant certified https://www.home-assistant.io/integrations/aqara/ ; Matter over Thread requires controller and border router. Do not confuse with Zigbee. Physical testing and live stock unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://dbgtechstore.in/products/aqara-motion-and-light-sensor-p2",
+    "status": "under-review",
+    "reason": "Aqara Motion and Light Sensor P2 ML-S03E Indian reseller lists INR 5930 before GST / INR 6997 including GST, out of stock at reviewed crawl. Exact model certified https://www.home-assistant.io/integrations/aqara/ ; Matter over Thread requires controller and border router. Actual pairing and live stock unverified.",
+    "checked_on": "2026-12-16"
   }
 ]
