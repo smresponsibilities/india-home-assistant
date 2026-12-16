@@ -16,5 +16,11 @@
     "status": "under-review",
     "reason": "Tapo C200 India official camera listing; exact model supported by HA TP-Link Smart Home https://www.home-assistant.io/integrations/tplink/ ; ONVIF may be alternative but exact firmware and availability of features must be checked. Vendor third-party compatibility caveat https://www.tp-link.com/us/support/faq/4416/ . Verify hardware version, authentication, local-only behavior and physical availability; no hardware test.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/smart-bulb/tapo-l530e/",
+    "status": "under-review",
+    "reason": "Tapo L530E multicolor Wi-Fi bulb, official India product page; explicit exact model support https://www.home-assistant.io/integrations/tplink/ and India hardware support https://www.tp-link.com/in/support/download/tapo-l530e/. Verify socket type, hardware version, stock, firmware and offline operation; no hardware test.",
+    "checked_on": "2026-12-16"
   }
 ]
