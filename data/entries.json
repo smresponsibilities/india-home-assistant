@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "id": "panasonic-cs-cu-eu18cky5xfm",
+    "name": "Panasonic CS-CU-EU18CKY5XFM",
+    "category": "Fans and appliances",
+    "url": "https://github.com/selvakk2k/ha-panasonic-ac-in",
+    "description": "Indian-market Panasonic inverter AC with documented MirAIe Home Assistant integration.",
+    "sources": [
+      "https://github.com/selvakk2k/ha-panasonic-ac-in#tested-ac-models",
+      "https://github.com/selvakk2k/ha-panasonic-ac-in#control-modes--architecture",
+      "https://github.com/selvakk2k/ha-panasonic-ac-in#configuration--per-device-options",
+      "https://github.com/smresponsibilities/india-home-assistant/issues/2#issuecomment-7737035482"
+    ],
+    "verified_on": "2026-12-15",
+    "status": "documented",
+    "metadata": {
+      "model": "CS-CU-EU18CKY5XFM",
+      "hardware_firmware": "EU Series 1.5T inverter; maintainer reports firmware 3.02+",
+      "protocol": "Cloud MQTT and local UDP; integration also supports compatible Matter and IR hardware",
+      "integration": "Panasonic AC India custom integration (miraie_in)",
+      "setup": "Home Assistant 2024.1+; Marketplace, legacy HACS or manual installation as documented",
+      "operation_local_cloud": "Local-only mode requires no cloud login according to maintainer; cloud and hybrid modes optional",
+      "offline_behavior": "Local UDP and optional IR fallback documented; not independently tested on this model",
+      "power_loss_recovery": "Unknown; not tested",
+      "availability": "Indian-market model documented by integration maintainer; current retail availability unknown",
+      "limitations": "Not for global Comfort Cloud models; Matter and IR depend on compatible hardware; no independent physical test",
+      "evidence_class": "Maintainer-reported physical hardware verification; directory review of documentation only"
+    }
+  }
+]

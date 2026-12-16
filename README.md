@@ -4,7 +4,9 @@ Exact-model India availability and Home Assistant integration evidence.
 
 Draft infrastructure. Only reviewed, approved entries may appear here.
 
-No approved entries yet. This is not a launch-ready directory.
+## Fans and appliances
+
+- [Panasonic CS-CU-EU18CKY5XFM](<https://github.com/selvakk2k/ha-panasonic-ac-in>) - Indian-market Panasonic inverter AC with documented MirAIe Home Assistant integration.
 
 ## Contributing
 
