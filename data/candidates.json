@@ -310,5 +310,17 @@
     "status": "under-review",
     "reason": "MIT-licensed Home Assistant custom integration for Indian BLDC ceiling fans using IR blasters. README documents native fan entities, speed tiers, timer modes and smart power-switch bindings; named supported brands include Atomberg, Superfan, Orient, Activa and Goldmedal, with ESPHome/Broadlink/Tuya multi-blaster dispatch. Verify the exact remote protocol and fan model before use; IR control may not provide true device state feedback, and power restoration behavior depends on the fan and smart switch. No physical testing or manufacturer affiliation.",
     "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/selvakk2k/ha-panasonic-ac-in",
+    "status": "requires-manual-verification",
+    "reason": "Apache-2.0 Home Assistant integration for Panasonic air conditioners on India's MirAIe platform. README documents cloud MQTT, local UDP, Matter and IR fallback, physical testing on multiple Indian inverter models, energy/diagnostic entities and explicit model-specific capability gating. It is unofficial; credentials, cloud/local protocol behavior, hardware coverage and claimed physical-test results still need independent verification.",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "url": "https://github.com/ankur-dm/AtombergHA",
+    "status": "requires-manual-verification",
+    "reason": "MIT unofficial Home Assistant integration for Atomberg fans, water purifiers and smart locks. README documents local-only fan/purifier operation without an account, optional official Public API v2 for cloud features, UI setup, CI validation and release packaging. Hardware coverage, API quota/auth handling, local UDP protocol behavior and physical-device claims need independent verification.",
+    "checked_on": "2026-12-17"
   }
 ]
