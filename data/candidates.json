@@ -322,5 +322,11 @@
     "status": "requires-manual-verification",
     "reason": "MIT unofficial Home Assistant integration for Atomberg fans, water purifiers and smart locks. README documents local-only fan/purifier operation without an account, optional official Public API v2 for cloud features, UI setup, CI validation and release packaging. Hardware coverage, API quota/auth handling, local UDP protocol behavior and physical-device claims need independent verification.",
     "checked_on": "2026-12-17"
+  },
+  {
+    "url": "https://github.com/amithbalan/carrier-ac-ir",
+    "status": "requires-manual-verification",
+    "reason": "MIT Home Assistant integration for Carrier Midea India IR air conditioners. It implements the Midea 48-bit frame directly, documents captured timings/checksums, distinguishes hardware-verified from inferred commands, and tests the encoder against frames recorded from a real RG56CMI-B0 remote. Exact AC/remote compatibility, assumed-state limitations and broader physical-device coverage still need independent verification.",
+    "checked_on": "2026-12-19"
   }
 ]
