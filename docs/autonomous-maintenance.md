@@ -18,6 +18,15 @@ The trusted scheduled-main audit can publish a single review-only PR on `automat
 
 In underrated directories, `maintenance_publish.py --mode stars` **calculates proposals only** in this workflow; it does not write the catalog. Any future scheduled star writer requires a separate implementation, review and opt-in. Existing admission stars remain immutable. No new admission or consent is inferred. No scheduled review writer has run on main yet; PR CI verifies the preparation logic and offline audit. A real scheduled-main execution and controlled writer acceptance are still required before enabling publication.
 
+## Activation and rollback checklist
+
+1. Keep `MAINTENANCE_REVIEW_PUBLISH_ENABLED` unset (or `false`) while validating the merged scheduled read-only audit. A green pull-request audit does not certify the scheduled writer.
+2. Confirm the scheduled audit artifact includes a matching `base_sha` and `catalog_sha256`, and inspect any generated review records. Check that the catalog and editorial decisions remain unchanged.
+3. Review the `tests/test_maintenance_publication_git.py` results, repository branch protection, and the GitHub Actions setting permitting creation of pull requests. Obtain explicit owner approval before enabling writes.
+4. To opt in, set repository **Settings → Secrets and variables → Actions → Variables → `MAINTENANCE_REVIEW_PUBLISH_ENABLED`** to `true`. The write job only runs on scheduled `main` events, never pull requests or manual dispatch.
+5. Inspect the first scheduled writer run and its proposed `automation/maintenance-review` PR. Verify the diff contains only `docs/maintenance-review.json`. Do not treat observations as approved catalog corrections.
+6. To stop subsequent publication, set the variable to `false` or delete it. This does not cancel a writer job already running; cancel that run in GitHub Actions if immediate suspension is required. Do not force-push or delete the managed branch as an automatic rollback.
+
 ## Contributor-refresh partial failures
 
 Defer structurally valid stale PR base identities without approving them; current PRs continue. Malformed/duplicate identities and advancing main remain hard failures. Cache keys separate authenticated API from public sources. Release changes produce review records. A manually closed review PR holds publication even if the branch was deleted. Disposable Git integration tests exercise review publication without external writes.
