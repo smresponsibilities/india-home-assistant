@@ -1,5 +1,12 @@
 name: Autonomous maintenance audit
 on:
+  pull_request:
+    paths:
+      - '.github/workflows/autonomous-maintenance.yml'
+      - 'scripts/maintenance_*.py'
+      - 'scripts/autonomous_maintenance.py'
+      - 'tests/test_maintenance_*.py'
+      - 'tests/test_autonomous_maintenance.py'
   push:
     branches: ['feat/autonomous-maintenance']
   schedule:
@@ -27,7 +34,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   audit:
-    if: github.event_name == 'push' || github.ref == 'refs/heads/main' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/feat/autonomous-maintenance')
+    if: github.event_name == 'pull_request' || github.event_name == 'push' || github.ref == 'refs/heads/main' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/feat/autonomous-maintenance')
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -68,7 +75,7 @@ jobs:
             '55 4 1 * *') mode=monthly ;;
           esac
           args=()
-          if [[ "$EVENT" == push ]]; then args+=(--offline); mode=monthly; fi
+          if [[ "$EVENT" == push || "$EVENT" == pull_request ]]; then args+=(--offline); mode=monthly; fi
           python3 scripts/autonomous_maintenance.py --mode "$mode" "${args[@]}" \
             --cache "$RUNNER_TEMP/directory-maintenance-cache/state.json" \
             --output "$RUNNER_TEMP/directory-maintenance-report.json"
