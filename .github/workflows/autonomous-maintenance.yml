@@ -85,6 +85,12 @@ jobs:
           if [[ "$EVENT" == workflow_dispatch ]]; then
             python3 scripts/maintenance_live_acceptance.py "$RUNNER_TEMP/directory-maintenance-report.json"
           fi
+      - name: Rehearse review publisher without writes
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
+        run: |
+          python3 scripts/maintenance_review_pr.py \
+            --report "$RUNNER_TEMP/directory-maintenance-report.json" --dry-run
+          git diff --exit-code
       - name: Live API smoke on trusted feature push (read-only)
         if: github.event_name == 'push'
         env:
