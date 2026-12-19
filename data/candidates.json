@@ -334,5 +334,353 @@
     "status": "requires-manual-verification",
     "reason": "MIT Home Assistant integration for local control of Atomberg smart BLDC fans over LAN UDP and Bluetooth, without cloud/account dependency after provisioning. README documents discovery, Wi-Fi/BLE fallback, power/speed/sleep/timer/light entities, HACS installation and series-based capability mapping; only S2/Renesa Elite is explicitly hardware-verified and model mapping is described as approximate. Verify protocol provenance, compatibility across models, BLE/LAN security, onboarding dependency and maintainer permission before admission.",
     "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-l510e/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo L510E India support listing; official HA TP-Link Smart Home lists model https://www.home-assistant.io/integrations/tplink/. India support listing is not proof of retail stock or electrical variant; hold.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-p100/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo P100 India support listing V2; official HA TP-Link Smart Home lists P100 https://www.home-assistant.io/integrations/tplink/. Indian plug/socket compatibility, stock and exact firmware unknown; hold.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-p115/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo P115 India support listing V1; official HA TP-Link Smart Home lists P115 https://www.home-assistant.io/integrations/tplink/. International voltage and socket variants differ; India support page is not proof of local retail compatibility; hold.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c100/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C100 India product page; official HA TP-Link Smart Home lists C100 https://www.home-assistant.io/integrations/tplink/. Revision, local stream capabilities, account/setup and offline behavior unknown; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.philips-hue.com/en-in/p/hue-bridge/8719514342545",
+    "status": "under-review",
+    "reason": "Philips Hue Bridge EAN 8719514342545 Indian product listing. Official HA Hue integration https://www.home-assistant.io/integrations/hue/ documents local event stream on V2 square bridge; exact hardware model and Indian stock need confirmation. Setup uses router and Hue app; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.philips-hue.com/en-in/p/hue-white-and-color-ambiance-a60-e27-smart-bulb-800/8719514393110",
+    "status": "under-review",
+    "reason": "Hue A60 E27 800-class colour bulb EAN 8719514393110: Indian product listing confirms Bluetooth and bridge support, 806 lm. HA Hue https://www.home-assistant.io/integrations/hue/ and Hue BLE https://www.home-assistant.io/integrations/hue_ble/ integration-level evidence only. Exact model/revision, offline setup and stock unverified.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.philips-hue.com/en-in/p/hue-white-and-color-ambiance-a60-e27-smart-bulb-800/8718696725603",
+    "status": "under-review",
+    "reason": "Hue A60 E27 EAN 8718696725603 Indian listing explicitly says item no longer available; older bridge-required model. Historical availability only; do not publish as currently sold. HA Hue integration-level evidence https://www.home-assistant.io/integrations/hue/.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.philips-hue.com/en-in/p/hue-white-and-color-ambiance-starter-kit-3-e27-smart-bulbs-1100/8719514457751",
+    "status": "under-review",
+    "reason": "Philips Hue 3 E27 bulb plus Bridge kit EAN 8719514457751 Indian listing; bundle not three independent device models. HA Hue integration https://www.home-assistant.io/integrations/hue/; exact component IDs and stock pending.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://atomberg.com/products/atomberg-renesa-elite-bldc-motor-3-blade-ceiling-fan?sku=FG0675",
+    "status": "under-review",
+    "reason": "Atomberg Renesa Elite Smart SKU FG0675 India product listing. Community cloud integration https://github.com/ratulbmg/atomberg-home-assistant lists Renesa Elite among Wi-Fi models; not official HA core integration. Exact hardware/firmware and SKU-specific entity support untested.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://atomberg.com/products/atomberg-renesa-halo-bldc-motor-3-blade-ceiling-fan?variant=45713699700789",
+    "status": "under-review",
+    "reason": "Atomberg Renesa Halo India product listing confirms app/voice IoT control; community Atomberg integration https://github.com/ratulbmg/atomberg-home-assistant does not explicitly list Halo in retrieved supported model list. HA compatibility unknown; do not infer from Elite or Renesa family.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://tinxy.in/product/2-node-smart-switch/",
+    "status": "under-review",
+    "reason": "Tinxy 2 Node smart switch India product listing. Community cloud integration https://github.com/arevindh/ha-tinxy-cloud and local https://github.com/arevindh/tinxylocal; local support limited to older models according to cloud repo. Exact revision, key provisioning and model compatibility unknown; no physical test.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c220/v1/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C220 India product page; current retail stock unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-c225/v1/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C225 India support documentation only; current retail availability unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-l535e/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo L535E India support documentation only; current retail availability unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c720/",
+    "status": "under-review",
+    "reason": "TP-Link Tapo C720 India product page; current retail stock unknown. Model listed by official HA integration https://www.home-assistant.io/integrations/tplink; exact hardware firmware compatibility, setup and offline behavior untested. ",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/faq/3658/",
+    "status": "under-review",
+    "reason": "India water leak sensor support FAQ; no retail stock proof. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/SNZB-02P.html",
+    "status": "under-review",
+    "reason": "Exact-model Zigbee2MQTT compatibility. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/SNZB-03P",
+    "status": "under-review",
+    "reason": "Exact-model Zigbee2MQTT compatibility. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/E2013.html",
+    "status": "under-review",
+    "reason": "PARASOLL exact model and known battery/availability issues; Indian retail evidence missing. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/E2134.html",
+    "status": "under-review",
+    "reason": "VALLHORN exact model; India retail evidence missing. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/E2202.html",
+    "status": "under-review",
+    "reason": "BADRING exact model; India retail evidence missing. Stock and hardware revision remain unknown unless documented.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/SNZB-04P.html",
+    "status": "under-review",
+    "reason": "Exact model tamper, battery and voltage entities. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/SNZB-06P.html",
+    "status": "under-review",
+    "reason": "Exact model occupancy and adjustable timeout/sensitivity. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/SNZB-06P24.html",
+    "status": "under-review",
+    "reason": "Exact model occupancy zone and radar controls. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/?type=smb",
+    "status": "under-review",
+    "reason": "India support catalog model names, not confirmation of Indian retail stock or regional electrical variant. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/press/news/22533/",
+    "status": "under-review",
+    "reason": "India product launch; exact model not in official HA list. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-zbmini-zigbee-two-way-smart-switch-981",
+    "status": "under-review",
+    "reason": "India storefront exact model. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/category/zigbee-devices-58",
+    "status": "under-review",
+    "reason": "India storefront model listing. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/ZBMINI",
+    "status": "under-review",
+    "reason": "Exact model switch support. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/ZBMINIL2.html",
+    "status": "under-review",
+    "reason": "Exact model switch; end device, not router. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/ZBMINIR2.html",
+    "status": "under-review",
+    "reason": "Exact model switch and detached relay controls. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/productssonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e-995",
+    "status": "under-review",
+    "reason": "India exact adapter listing; chipset listing inconsistent. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-zb-dongle-p-zigbee-30-usb-dongle-plus-wireless-zigbee-gateway-analyzer-zigbee2mqtt-usb-interface-capture-with-antenna-979?attribute_values=2",
+    "status": "under-review",
+    "reason": "India exact adapter listing. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/guide/adapters/emberznet.html",
+    "status": "under-review",
+    "reason": "ZBDongle-E adapter support. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/guide/adapters/zstack.html",
+    "status": "under-review",
+    "reason": "ZBDongle-P CC2652P versus E EFR32MG21 adapter distinction. See structured source register; unresolved fields remain unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.shop.sonoff.in/product/sonoff-zigbee-wireless-switch-snzb-01p/",
+    "status": "under-review",
+    "reason": "India exact model storefront listing. Stock and physical testing unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/SNZB-01P.html",
+    "status": "under-review",
+    "reason": "Integration evidence: Button actions and battery; sleeping end device; coordinator and MQTT bridge required.. Stock and physical testing unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/SNZB-02D.html",
+    "status": "under-review",
+    "reason": "Integration evidence: Temperature and humidity reporting; upstream notes reporting parameters can reset after firmware update; coordinator and MQTT bridge required.. Stock and physical testing unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.sonoff.in/shop/sonoff-minir4m-mini-extreme-wifi-smart-home-switch-detach-relay-matter-voice-control-with-alexa-google-home-811",
+    "status": "under-review",
+    "reason": "India exact model storefront listing. Stock and physical testing unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.home-assistant.io/integrations/matter/",
+    "status": "under-review",
+    "reason": "Integration evidence: India listing names Matter and Home Assistant; official integration supports local communication. Exact device commissioning, hardware revision and offline setup untested.. Stock and physical testing unknown.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/JurajNyiri/HomeAssistant-Tapo-Control",
+    "status": "under-review",
+    "reason": "Upstream community list of user-reported supported cameras; firmware and ONVIF limitations documented. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c310/",
+    "status": "under-review",
+    "reason": "India outdoor Wi-Fi camera model listing; stock and delivered revision unknown. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c320ws/",
+    "status": "under-review",
+    "reason": "India outdoor Wi-Fi camera model listing; stock and delivered revision unknown. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c500/?app=t",
+    "status": "under-review",
+    "reason": "India outdoor Wi-Fi camera model listing; stock and delivered revision unknown. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c510w/",
+    "status": "under-review",
+    "reason": "India outdoor Wi-Fi camera model listing; stock and delivered revision unknown. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/SNZB-05P.html",
+    "status": "under-review",
+    "reason": "Exact model Zigbee2MQTT water leak sensor documentation. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c425/",
+    "status": "under-review",
+    "reason": "India wire-free model product page. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/support/download/tapo-c410/",
+    "status": "under-review",
+    "reason": "India download support listing, not retail stock. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c420s2/",
+    "status": "under-review",
+    "reason": "India two-camera system product page. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c530ws/v2/",
+    "status": "under-review",
+    "reason": "India V2 model listing, Wi-Fi and Ethernet. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/JurajNyiri/HomeAssistant-Tapo-Control/issues/1496",
+    "status": "under-review",
+    "reason": "Community report of H200/C420 reload hang at specified firmware; not a universal failure. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.home-assistant.io/integrations/xiaomi_miio/",
+    "status": "under-review",
+    "reason": "Official integration identifies AC-M16-SC as zhimi.airp.mb5. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.mi.com/in/product/mijia-smart-air-purifier-4-compact/specs/",
+    "status": "under-review",
+    "reason": "India specifications AC-M18-SC, rated 200–240 V 50/60 Hz. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/dhewg/esphome-miot/issues/22",
+    "status": "under-review",
+    "reason": "Community board/model mapping and revision-dependent firmware limitations; not a recommended modification. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/al-one/hass-xiaomi-miot/releases",
+    "status": "under-review",
+    "reason": "Community integration release 1.1.1 improves zhimi.airp.cpa4. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://github.com/home-assistant/core/issues/123010",
+    "status": "under-review",
+    "reason": "Historical model identifier mismatch report; current core support must be verified. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.ikea.com/in/en/p/tradfri-driver-for-wireless-control-smart-grey-30356188/",
+    "status": "under-review",
+    "reason": "India article 303.561.88 10 W LED driver. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "url": "https://www.zigbee2mqtt.io/devices/ICPSHC24-30EU-IL-1_ICPSHC24-10EU-IL-2.html",
+    "status": "under-review",
+    "reason": "Upstream lists 30 W and 10 W driver identifiers; exact retail article mapping not physically verified. Unknown fields remain under review.",
+    "checked_on": "2026-12-16"
   }
 ]
