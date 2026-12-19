@@ -23,6 +23,9 @@ class MaintenanceTests(unittest.TestCase):
         self.assertIn('args+=(--offline); mode=monthly', workflow)
         self.assertIn("contents: read", workflow)
         self.assertIn("pull-requests: write", workflow)
+        self.assertIn("Rehearse review publisher without writes", workflow)
+        self.assertIn("--dry-run", workflow)
+        self.assertIn("git diff --exit-code", workflow)
 
     def test_identity(self):
         self.assertEqual(repo_key("https://github.com/Owner/Repo.git"), "owner/repo")
