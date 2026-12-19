@@ -84,6 +84,32 @@ class PublicationGitTests(unittest.TestCase):
     def branch_head(self):
         return self.run_git(self.remote, "rev-parse", "refs/heads/" + publisher.BRANCH)
 
+    def test_dry_run_does_not_contact_remote_or_write(self):
+        self.make_report("one")
+        before = self.git("status", "--porcelain")
+        original = self.command
+
+        def reject_network(*args, **kwargs):
+            if args[0] == "gh" or (args[0] == "git" and args[1] in
+                                   ("ls-remote", "fetch", "push")):
+                raise AssertionError("dry run attempted remote access")
+            return original(*args, **kwargs)
+
+        with patch.object(publisher, "command", side_effect=reject_network):
+            publisher.publish(self.report, dry_run=True)
+        self.assertEqual(self.git("status", "--porcelain"), before)
+        self.assertEqual(self.run_git(self.remote, "rev-parse", "refs/heads/main"), self.base)
+        self.assertEqual(self.creates, 0)
+
+    def test_dry_run_rejects_stale_report(self):
+        self.make_report("one")
+        data = json.loads(self.report.read_text())
+        data["base_sha"] = "0" * 40
+        self.report.write_text(json.dumps(data))
+        with self.assertRaisesRegex(ValueError, "Report identity mismatch"):
+            publisher.publish(self.report, dry_run=True)
+        self.assertEqual(self.creates, 0)
+
     def test_create_repeat_update_and_preserve_main(self):
         self.make_report("one")
         publisher.publish(self.report)
