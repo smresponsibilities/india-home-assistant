@@ -106,7 +106,7 @@ jobs:
           if-no-files-found: error
   publish-review:
     needs: audit
-    if: github.event_name == 'schedule' && github.ref == 'refs/heads/main' && github.repository_owner == 'smresponsibilities'
+    if: github.event_name == 'schedule' && github.ref == 'refs/heads/main' && github.repository_owner == 'smresponsibilities' && vars.MAINTENANCE_REVIEW_PUBLISH_ENABLED == 'true'
     permissions:
       contents: write
       pull-requests: write
