@@ -1,0 +1,3995 @@
+{
+  "field_names": [
+    "brand",
+    "product",
+    "retail_identifier",
+    "hardware_revision",
+    "india_listing",
+    "current_stock",
+    "protocol",
+    "integration",
+    "integration_scope",
+    "local_control",
+    "cloud_dependency",
+    "offline_setup",
+    "physical_test",
+    "voltage",
+    "india_support_listing"
+  ],
+  "sources": [
+    {
+      "id": "hue-bridge-in",
+      "url": "https://www.philips-hue.com/en-in/p/hue-bridge/8719514342545",
+      "observed_on": "2026-12-16",
+      "scope": "India product listing",
+      "kind": "official"
+    },
+    {
+      "id": "hue-bulb-new",
+      "url": "https://www.philips-hue.com/en-in/p/hue-white-and-color-ambiance-a60-e27-smart-bulb-800/8719514393110",
+      "observed_on": "2026-12-16",
+      "scope": "India bulb listing and Bluetooth/bridge features",
+      "kind": "official"
+    },
+    {
+      "id": "hue-bulb-old",
+      "url": "https://www.philips-hue.com/en-in/p/hue-white-and-color-ambiance-a60-e27-smart-bulb-800/8718696725603",
+      "observed_on": "2026-12-16",
+      "scope": "India listing explicitly no longer available",
+      "kind": "official"
+    },
+    {
+      "id": "ha-hue",
+      "url": "https://www.home-assistant.io/integrations/hue/",
+      "observed_on": "2026-12-16",
+      "scope": "Official Hue integration, local event stream for V2 bridge",
+      "kind": "official"
+    },
+    {
+      "id": "ha-hue-ble",
+      "url": "https://www.home-assistant.io/integrations/hue_ble",
+      "observed_on": "2026-12-16",
+      "scope": "Official Hue BLE integration class, not individual SKU certification",
+      "kind": "official"
+    },
+    {
+      "id": "atomberg-elite",
+      "url": "https://atomberg.com/products/atomberg-renesa-elite-bldc-motor-3-blade-ceiling-fan?sku=FG0675",
+      "observed_on": "2026-12-16",
+      "scope": "India product listing",
+      "kind": "official"
+    },
+    {
+      "id": "atomberg-community",
+      "url": "https://github.com/ratulbmg/atomberg-home-assistant",
+      "observed_on": "2026-12-16",
+      "scope": "Community integration lists Renesa Elite; cloud API",
+      "kind": "community"
+    },
+    {
+      "id": "atomberg-halo",
+      "url": "https://atomberg.com/products/atomberg-renesa-halo-bldc-motor-3-blade-ceiling-fan?variant=45713699700789",
+      "observed_on": "2026-12-16",
+      "scope": "India product listing and app control",
+      "kind": "official"
+    },
+    {
+      "id": "tinxy-2node",
+      "url": "https://tinxy.in/product/2-node-smart-switch/",
+      "observed_on": "2026-12-16",
+      "scope": "India product listing",
+      "kind": "official"
+    },
+    {
+      "id": "ha-tplink-models",
+      "url": "https://www.home-assistant.io/integrations/tplink",
+      "scope": "Official model support list; exact hardware/firmware and country variant not guaranteed",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c220-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c220/v1/",
+      "scope": "India C220 V1 product page",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c520ws-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c520ws/",
+      "scope": "India outdoor Wi-Fi camera product page",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c225-in",
+      "url": "https://www.tp-link.com/in/support/download/tapo-c225/v1/",
+      "scope": "India V1 support listing; not retail availability",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-l535e-in",
+      "url": "https://www.tp-link.com/in/support/download/tapo-l535e/",
+      "scope": "India V1 support listing; not retail availability",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c325wb-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c325wb/",
+      "scope": "India outdoor Wi-Fi camera listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c720-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c720/",
+      "scope": "India floodlight camera listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-h100-in",
+      "url": "https://www.tp-link.com/in/home-networking/smart-hub/tapo-h100/",
+      "scope": "India Sub-GHz smart hub product page",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-t100-in",
+      "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t100/v1/",
+      "scope": "India V1 motion sensor listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-t110-in",
+      "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t110/",
+      "scope": "India contact sensor product",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-t310-in",
+      "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t310/",
+      "scope": "India temperature humidity sensor product",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-t315-in",
+      "url": "https://www.tp-link.com/in/smart-home/smart-sensor/tapo-t315/",
+      "scope": "India temperature humidity monitor product",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-t300-in",
+      "url": "https://www.tp-link.com/in/support/faq/3658/",
+      "scope": "India water leak sensor support FAQ; no retail stock proof",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-s200b-in",
+      "url": "https://www.tp-link.com/in/home-networking/smart-switch/tapo-s200b/",
+      "scope": "India smart button product",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-s200d-in",
+      "url": "https://www.tp-link.com/in/home-networking/smart-switch/tapo-s200d/",
+      "scope": "India dimmer remote product",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-02p-in",
+      "url": "https://www.sonoff.in/shop/sonoff-snzb-02p-zigbee-temperature-and-humidity-sensor-936",
+      "scope": "India storefront exact model listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-03p-in",
+      "url": "https://www.sonoff.in/shop/sonoff-snzb-03p-zigbee30-motion-sensor-5-seconds-faster-detection-smart-home-security-human-body-detection-smart-scene-via-ewelink-work-with-alexa-google-home-934",
+      "scope": "India storefront exact model listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "z2m-02p",
+      "url": "https://www.zigbee2mqtt.io/devices/SNZB-02P.html",
+      "scope": "Exact-model Zigbee2MQTT compatibility",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "z2m-03p",
+      "url": "https://www.zigbee2mqtt.io/devices/SNZB-03P",
+      "scope": "Exact-model Zigbee2MQTT compatibility",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "z2m-ikea-parasoll",
+      "url": "https://www.zigbee2mqtt.io/devices/E2013.html",
+      "scope": "PARASOLL exact model and known battery/availability issues; Indian retail evidence missing",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "z2m-ikea-vallhorn",
+      "url": "https://www.zigbee2mqtt.io/devices/E2134.html",
+      "scope": "VALLHORN exact model; India retail evidence missing",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "z2m-ikea-badring",
+      "url": "https://www.zigbee2mqtt.io/devices/E2202.html",
+      "scope": "BADRING exact model; India retail evidence missing",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "sonoff-04p-in",
+      "url": "https://www.sonoff.in/shop/sonoff-zigbee-door-window-sensor-snzb-04p-932",
+      "scope": "India storefront exact contact sensor",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-06p-in",
+      "url": "https://www.sonoff.in/shop/sonoff-snzb-06p-zigbee-human-presence-sensor-933",
+      "scope": "India storefront 5.8 GHz presence sensor",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-06p24-in",
+      "url": "https://www.sonoff.in/shop/sonoff-senseguard-presence-core-24ghz-zigbee-human-presence-sensor-s-1556",
+      "scope": "India storefront 24 GHz presence sensor",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "z2m-04p",
+      "url": "https://www.zigbee2mqtt.io/devices/SNZB-04P.html",
+      "scope": "Exact model tamper, battery and voltage entities",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "z2m-06p",
+      "url": "https://www.zigbee2mqtt.io/devices/SNZB-06P.html",
+      "scope": "Exact model occupancy and adjustable timeout/sensitivity",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "z2m-06p24",
+      "url": "https://www.zigbee2mqtt.io/devices/SNZB-06P24.html",
+      "scope": "Exact model occupancy zone and radar controls",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "tplink-india-download",
+      "url": "https://www.tp-link.com/in/support/download/?type=smb",
+      "scope": "India support catalog model names, not confirmation of Indian retail stock or regional electrical variant",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-l920-in",
+      "url": "https://www.tp-link.com/in/home-networking/smart-bulb/tapo-l920-5/",
+      "scope": "India light strip product listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-l930-in",
+      "url": "https://www.tp-link.com/in/home-networking/smart-bulb/tapo-l930-5/",
+      "scope": "India light strip product listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-h110-launch",
+      "url": "https://www.tp-link.com/in/press/news/22533/",
+      "scope": "India product launch; exact model not in official HA list",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-zbmini-in",
+      "url": "https://www.sonoff.in/shop/sonoff-zbmini-zigbee-two-way-smart-switch-981",
+      "scope": "India storefront exact model",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-zbminil2-in",
+      "url": "https://www.sonoff.in/shop/sonoff-zbminil2-extreme-zigbee-mini-smart-switch-1283",
+      "scope": "India storefront exact model",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-zbminir2-in",
+      "url": "https://www.sonoff.in/shop/category/zigbee-devices-58",
+      "scope": "India storefront model listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-zbmini-z2m",
+      "url": "https://www.zigbee2mqtt.io/devices/ZBMINI",
+      "scope": "Exact model switch support",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "sonoff-zbminil2-z2m",
+      "url": "https://www.zigbee2mqtt.io/devices/ZBMINIL2.html",
+      "scope": "Exact model switch; end device, not router",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "sonoff-zbminir2-z2m",
+      "url": "https://www.zigbee2mqtt.io/devices/ZBMINIR2.html",
+      "scope": "Exact model switch and detached relay controls",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "sonoff-dongle-e-in",
+      "url": "https://www.sonoff.in/shop/productssonoff-zigbee-3-0-usb-dongle-plus-zbdongle-e-995",
+      "scope": "India exact adapter listing; chipset listing inconsistent",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-dongle-p-in",
+      "url": "https://www.sonoff.in/shop/sonoff-zb-dongle-p-zigbee-30-usb-dongle-plus-wireless-zigbee-gateway-analyzer-zigbee2mqtt-usb-interface-capture-with-antenna-979?attribute_values=2",
+      "scope": "India exact adapter listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "z2m-ember",
+      "url": "https://www.zigbee2mqtt.io/guide/adapters/emberznet.html",
+      "scope": "ZBDongle-E adapter support",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "z2m-zstack",
+      "url": "https://www.zigbee2mqtt.io/guide/adapters/zstack.html",
+      "scope": "ZBDongle-P CC2652P versus E EFR32MG21 adapter distinction",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "sonoff-snzb-01p-in",
+      "url": "https://www.shop.sonoff.in/product/sonoff-zigbee-wireless-switch-snzb-01p/",
+      "scope": "India exact model storefront listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-snzb-01p-integration",
+      "url": "https://www.zigbee2mqtt.io/devices/SNZB-01P.html",
+      "scope": "Integration evidence: Button actions and battery; sleeping end device; coordinator and MQTT bridge required.",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "sonoff-snzb-02d-in",
+      "url": "https://www.sonoff.in/shop/sonoff-snzb-02d-smart-temperature-humidity-sensor-831",
+      "scope": "India exact model storefront listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-snzb-02d-integration",
+      "url": "https://www.zigbee2mqtt.io/devices/SNZB-02D.html",
+      "scope": "Integration evidence: Temperature and humidity reporting; upstream notes reporting parameters can reset after firmware update; coordinator and MQTT bridge required.",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "sonoff-minir4m-in",
+      "url": "https://www.sonoff.in/shop/sonoff-minir4m-mini-extreme-wifi-smart-home-switch-detach-relay-matter-voice-control-with-alexa-google-home-811",
+      "scope": "India exact model storefront listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-minir4m-integration",
+      "url": "https://www.home-assistant.io/integrations/matter/",
+      "scope": "Integration evidence: India listing names Matter and Home Assistant; official integration supports local communication. Exact device commissioning, hardware revision and offline setup untested.",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-p110-in",
+      "url": "https://www.tp-link.com/in/home-networking/smart-plug/tapo-p110/",
+      "scope": "India model product listing; actual stock unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-p100-in",
+      "url": "https://www.tp-link.com/in/support/download/tapo-p100/",
+      "scope": "India model download support page; retail availability unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-p115-in",
+      "url": "https://www.tp-link.com/in/support/download/tapo-p115/",
+      "scope": "India model download support page; retail availability unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-l530e-in",
+      "url": "https://www.tp-link.com/in/home-networking/smart-bulb/tapo-l530e/",
+      "scope": "India model product listing; actual stock unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-l510e-in",
+      "url": "https://www.tp-link.com/in/support/download/tapo-l510e/",
+      "scope": "India model download support page; retail availability unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c100-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c100/",
+      "scope": "India model product listing; actual stock unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c200-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c200/",
+      "scope": "India model product listing; actual stock unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c210-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c210/",
+      "scope": "India model product listing; actual stock unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-community-camera",
+      "url": "https://github.com/JurajNyiri/HomeAssistant-Tapo-Control",
+      "scope": "Upstream community list of user-reported supported cameras; firmware and ONVIF limitations documented",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "tapo-c310-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c310/",
+      "scope": "India outdoor Wi-Fi camera model listing; stock and delivered revision unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c320ws-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c320ws/",
+      "scope": "India outdoor Wi-Fi camera model listing; stock and delivered revision unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c500-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c500/?app=t",
+      "scope": "India outdoor Wi-Fi camera model listing; stock and delivered revision unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c510w-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c510w/",
+      "scope": "India outdoor Wi-Fi camera model listing; stock and delivered revision unknown",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "sonoff-05p-in",
+      "url": "https://www.sonoff.in/shop/sonoff-zigbee-water-leak-sensor-snzb-05p-937",
+      "scope": "India storefront exact model listing",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "z2m-05p",
+      "url": "https://www.zigbee2mqtt.io/devices/SNZB-05P.html",
+      "scope": "Exact model Zigbee2MQTT water leak sensor documentation",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "tapo-c425-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c425/",
+      "scope": "India wire-free model product page",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c410-in",
+      "url": "https://www.tp-link.com/in/support/download/tapo-c410/",
+      "scope": "India download support listing, not retail stock",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c420s2-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c420s2/",
+      "scope": "India two-camera system product page",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c530ws-v2-in",
+      "url": "https://www.tp-link.com/in/home-networking/cloud-camera/tapo-c530ws/v2/",
+      "scope": "India V2 model listing, Wi-Fi and Ethernet",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "tapo-c420-reload-issue",
+      "url": "https://github.com/JurajNyiri/HomeAssistant-Tapo-Control/issues/1496",
+      "scope": "Community report of H200/C420 reload hang at specified firmware; not a universal failure",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "xiaomi-ac-m16-in",
+      "url": "https://www.mi.com/in/product/xiaomi-smart-air-purifier-4/specs/",
+      "scope": "India specifications AC-M16-SC, 2.4 GHz Wi-Fi, 100–240 V 50/60 Hz",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "ha-xiaomi-miio",
+      "url": "https://www.home-assistant.io/integrations/xiaomi_miio/",
+      "scope": "Official integration identifies AC-M16-SC as zhimi.airp.mb5",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "xiaomi-ac-m18-in",
+      "url": "https://www.mi.com/in/product/mijia-smart-air-purifier-4-compact/specs/",
+      "scope": "India specifications AC-M18-SC, rated 200–240 V 50/60 Hz",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "xiaomi-compact-mapping",
+      "url": "https://github.com/dhewg/esphome-miot/issues/22",
+      "scope": "Community board/model mapping and revision-dependent firmware limitations; not a recommended modification",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "xiaomi-compact-miot-release",
+      "url": "https://github.com/al-one/hass-xiaomi-miot/releases",
+      "scope": "Community integration release 1.1.1 improves zhimi.airp.cpa4",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "xiaomi-compact-ha-issue",
+      "url": "https://github.com/home-assistant/core/issues/123010",
+      "scope": "Historical model identifier mismatch report; current core support must be verified",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    },
+    {
+      "id": "ikea-tradfri-30-in",
+      "url": "https://www.ikea.com/in/en/p/tradfri-driver-for-wireless-control-smart-grey-40342662/",
+      "scope": "India article 403.426.62 30 W LED driver",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "ikea-tradfri-10-in",
+      "url": "https://www.ikea.com/in/en/p/tradfri-driver-for-wireless-control-smart-grey-30356188/",
+      "scope": "India article 303.561.88 10 W LED driver",
+      "observed_on": "2026-12-16",
+      "kind": "official"
+    },
+    {
+      "id": "z2m-tradfri-drivers",
+      "url": "https://www.zigbee2mqtt.io/devices/ICPSHC24-30EU-IL-1_ICPSHC24-10EU-IL-2.html",
+      "scope": "Upstream lists 30 W and 10 W driver identifiers; exact retail article mapping not physically verified",
+      "observed_on": "2026-12-16",
+      "kind": "community"
+    }
+  ],
+  "records": [
+    {
+      "id": "hue-bridge-8719514342545",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Philips Hue",
+        "product": "Hue Bridge",
+        "retail_identifier": "EAN 8719514342545",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Hue",
+        "integration_scope": "official integration; V2 local event stream, exact revision unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "hue-bridge-in"
+        ],
+        "product": [
+          "hue-bridge-in"
+        ],
+        "retail_identifier": [
+          "hue-bridge-in"
+        ],
+        "india_listing": [
+          "hue-bridge-in"
+        ],
+        "integration": [
+          "ha-hue"
+        ],
+        "integration_scope": [
+          "ha-hue"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hue-bulb-8719514393110",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Philips Hue",
+        "product": "A60 E27 800-class colour bulb",
+        "retail_identifier": "EAN 8719514393110",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Bluetooth; Hue Bridge supported",
+        "integration": "Hue / Hue BLE",
+        "integration_scope": "official integration family; exact SKU compatibility unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "hue-bulb-new"
+        ],
+        "product": [
+          "hue-bulb-new"
+        ],
+        "retail_identifier": [
+          "hue-bulb-new"
+        ],
+        "india_listing": [
+          "hue-bulb-new"
+        ],
+        "protocol": [
+          "hue-bulb-new"
+        ],
+        "integration": [
+          "ha-hue",
+          "ha-hue-ble"
+        ],
+        "integration_scope": [
+          "ha-hue",
+          "ha-hue-ble"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "hue-bulb-8718696725603",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Philips Hue",
+        "product": "A60 E27 800-class colour bulb",
+        "retail_identifier": "EAN 8718696725603",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": "manufacturer says no longer available",
+        "protocol": null,
+        "integration": "Hue",
+        "integration_scope": "official integration family; exact SKU compatibility unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "hue-bulb-old"
+        ],
+        "product": [
+          "hue-bulb-old"
+        ],
+        "retail_identifier": [
+          "hue-bulb-old"
+        ],
+        "india_listing": [
+          "hue-bulb-old"
+        ],
+        "current_stock": [
+          "hue-bulb-old"
+        ],
+        "integration": [
+          "ha-hue"
+        ],
+        "integration_scope": [
+          "ha-hue"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "atomberg-renesa-elite-fg0675",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Atomberg",
+        "product": "Renesa Elite Smart",
+        "retail_identifier": "SKU FG0675",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "atomberg-home-assistant",
+        "integration_scope": "community cloud API; model family listed, SKU untested",
+        "local_control": null,
+        "cloud_dependency": true,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "atomberg-elite"
+        ],
+        "product": [
+          "atomberg-elite"
+        ],
+        "retail_identifier": [
+          "atomberg-elite"
+        ],
+        "india_listing": [
+          "atomberg-elite"
+        ],
+        "integration": [
+          "atomberg-community"
+        ],
+        "integration_scope": [
+          "atomberg-community"
+        ],
+        "cloud_dependency": [
+          "atomberg-community"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "atomberg-renesa-halo",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Atomberg",
+        "product": "Renesa Halo",
+        "retail_identifier": null,
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": null,
+        "integration_scope": null,
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "atomberg-halo"
+        ],
+        "product": [
+          "atomberg-halo"
+        ],
+        "india_listing": [
+          "atomberg-halo"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tinxy-2-node",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Tinxy",
+        "product": "2 Node Smart Switch",
+        "retail_identifier": null,
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": null,
+        "integration_scope": null,
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tinxy-2node"
+        ],
+        "product": [
+          "tinxy-2node"
+        ],
+        "india_listing": [
+          "tinxy-2node"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c220",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C220 Pan/tilt security camera",
+        "retail_identifier": "C220",
+        "hardware_revision": "V1",
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c220-in"
+        ],
+        "product": [
+          "tapo-c220-in"
+        ],
+        "retail_identifier": [
+          "tapo-c220-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "hardware_revision": [
+          "tapo-c220-in"
+        ],
+        "india_listing": [
+          "tapo-c220-in"
+        ],
+        "protocol": [
+          "tapo-c220-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c520ws",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C520WS Outdoor pan/tilt camera",
+        "retail_identifier": "C520WS",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c520ws-in"
+        ],
+        "product": [
+          "tapo-c520ws-in"
+        ],
+        "retail_identifier": [
+          "tapo-c520ws-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-c520ws-in"
+        ],
+        "protocol": [
+          "tapo-c520ws-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c225",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C225 Pan/tilt security camera",
+        "retail_identifier": "C225",
+        "hardware_revision": "V1",
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c225-in"
+        ],
+        "product": [
+          "tapo-c225-in"
+        ],
+        "retail_identifier": [
+          "tapo-c225-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "hardware_revision": [
+          "tapo-c225-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-l535e",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo L535E Smart bulb",
+        "retail_identifier": "L535E",
+        "hardware_revision": "V1",
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-l535e-in"
+        ],
+        "product": [
+          "tapo-l535e-in"
+        ],
+        "retail_identifier": [
+          "tapo-l535e-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "hardware_revision": [
+          "tapo-l535e-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c325wb",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C325WB Outdoor security camera",
+        "retail_identifier": "C325WB",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c325wb-in"
+        ],
+        "product": [
+          "tapo-c325wb-in"
+        ],
+        "retail_identifier": [
+          "tapo-c325wb-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-c325wb-in"
+        ],
+        "protocol": [
+          "tapo-c325wb-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c720",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C720 Floodlight camera",
+        "retail_identifier": "C720",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c720-in"
+        ],
+        "product": [
+          "tapo-c720-in"
+        ],
+        "retail_identifier": [
+          "tapo-c720-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-c720-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-h100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo H100 Smart hub",
+        "retail_identifier": "H100",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Sub-GHz",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-h100-in"
+        ],
+        "product": [
+          "tapo-h100-in"
+        ],
+        "retail_identifier": [
+          "tapo-h100-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-h100-in"
+        ],
+        "protocol": [
+          "tapo-h100-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-t100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo T100 Motion sensor",
+        "retail_identifier": "T100",
+        "hardware_revision": "V1",
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official model list, hub-connected; variant untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-t100-in"
+        ],
+        "product": [
+          "tapo-t100-in"
+        ],
+        "retail_identifier": [
+          "tapo-t100-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "hardware_revision": [
+          "tapo-t100-in"
+        ],
+        "india_listing": [
+          "tapo-t100-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-t110",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo T110 contact sensor",
+        "retail_identifier": "T110",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official Home Assistant hub-connected model list; exact Indian hardware revision untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-t110-in"
+        ],
+        "product": [
+          "tapo-t110-in"
+        ],
+        "retail_identifier": [
+          "tapo-t110-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-t110-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-t310",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo T310 temperature and humidity sensor",
+        "retail_identifier": "T310",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official Home Assistant hub-connected model list; exact Indian hardware revision untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-t310-in"
+        ],
+        "product": [
+          "tapo-t310-in"
+        ],
+        "retail_identifier": [
+          "tapo-t310-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-t310-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-t315",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo T315 temperature and humidity monitor",
+        "retail_identifier": "T315",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official Home Assistant hub-connected model list; exact Indian hardware revision untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-t315-in"
+        ],
+        "product": [
+          "tapo-t315-in"
+        ],
+        "retail_identifier": [
+          "tapo-t315-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-t315-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-t300",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo T300 water leak sensor",
+        "retail_identifier": "T300",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official Home Assistant hub-connected model list; exact Indian hardware revision untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-t300-in"
+        ],
+        "product": [
+          "tapo-t300-in"
+        ],
+        "retail_identifier": [
+          "tapo-t300-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-s200b",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo S200B smart button",
+        "retail_identifier": "S200B",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official Home Assistant hub-connected model list; exact Indian hardware revision untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-s200b-in"
+        ],
+        "product": [
+          "tapo-s200b-in"
+        ],
+        "retail_identifier": [
+          "tapo-s200b-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-s200b-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-s200d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo S200D remote dimmer",
+        "retail_identifier": "S200D",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official Home Assistant hub-connected model list; exact Indian hardware revision untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-s200d-in"
+        ],
+        "product": [
+          "tapo-s200d-in"
+        ],
+        "retail_identifier": [
+          "tapo-s200d-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-s200d-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-snzb-02p",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "SNZB-02P temperature and humidity sensor",
+        "retail_identifier": "SNZB-02P",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee 3.0",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model documented by Zigbee2MQTT; Home Assistant via MQTT requires compatible coordinator; physical setup untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-02p-in"
+        ],
+        "product": [
+          "sonoff-02p-in"
+        ],
+        "retail_identifier": [
+          "sonoff-02p-in"
+        ],
+        "india_listing": [
+          "sonoff-02p-in"
+        ],
+        "protocol": [
+          "sonoff-02p-in"
+        ],
+        "integration": [
+          "z2m-02p"
+        ],
+        "integration_scope": [
+          "z2m-02p"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-snzb-03p",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "SNZB-03P motion sensor",
+        "retail_identifier": "SNZB-03P",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee 3.0",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model documented by Zigbee2MQTT; Home Assistant via MQTT requires compatible coordinator; physical setup untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-03p-in"
+        ],
+        "product": [
+          "sonoff-03p-in"
+        ],
+        "retail_identifier": [
+          "sonoff-03p-in"
+        ],
+        "india_listing": [
+          "sonoff-03p-in"
+        ],
+        "protocol": [
+          "sonoff-03p-in"
+        ],
+        "integration": [
+          "z2m-03p"
+        ],
+        "integration_scope": [
+          "z2m-03p"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "ikea-e2013",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "IKEA",
+        "product": "PARASOLL",
+        "retail_identifier": "E2013",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model; upstream warns of battery drain and recurring unavailability; India retail listing missing",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "z2m-ikea-parasoll"
+        ],
+        "product": [
+          "z2m-ikea-parasoll"
+        ],
+        "retail_identifier": [
+          "z2m-ikea-parasoll"
+        ],
+        "integration": [
+          "z2m-ikea-parasoll"
+        ],
+        "integration_scope": [
+          "z2m-ikea-parasoll"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "ikea-e2134",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "IKEA",
+        "product": "VALLHORN",
+        "retail_identifier": "E2134",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model documented; India retail listing missing",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "z2m-ikea-vallhorn"
+        ],
+        "product": [
+          "z2m-ikea-vallhorn"
+        ],
+        "retail_identifier": [
+          "z2m-ikea-vallhorn"
+        ],
+        "integration": [
+          "z2m-ikea-vallhorn"
+        ],
+        "integration_scope": [
+          "z2m-ikea-vallhorn"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "ikea-e2202",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "IKEA",
+        "product": "BADRING",
+        "retail_identifier": "E2202",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model documented; India retail listing missing",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "z2m-ikea-badring"
+        ],
+        "product": [
+          "z2m-ikea-badring"
+        ],
+        "retail_identifier": [
+          "z2m-ikea-badring"
+        ],
+        "integration": [
+          "z2m-ikea-badring"
+        ],
+        "integration_scope": [
+          "z2m-ikea-badring"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-snzb-04p",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "SNZB-04P Door/window sensor",
+        "retail_identifier": "SNZB-04P",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model documented: tamper, battery and voltage; coordinator and MQTT bridge required; no physical verification",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-04p-in"
+        ],
+        "product": [
+          "sonoff-04p-in"
+        ],
+        "retail_identifier": [
+          "sonoff-04p-in"
+        ],
+        "india_listing": [
+          "sonoff-04p-in"
+        ],
+        "protocol": [
+          "sonoff-04p-in"
+        ],
+        "integration": [
+          "z2m-04p"
+        ],
+        "integration_scope": [
+          "z2m-04p"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-snzb-06p",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "SNZB-06P 5.8 GHz presence sensor",
+        "retail_identifier": "SNZB-06P",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model documented: occupancy, timeout and sensitivity; coordinator and MQTT bridge required; no physical verification",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-06p-in"
+        ],
+        "product": [
+          "sonoff-06p-in"
+        ],
+        "retail_identifier": [
+          "sonoff-06p-in"
+        ],
+        "india_listing": [
+          "sonoff-06p-in"
+        ],
+        "protocol": [
+          "sonoff-06p-in"
+        ],
+        "integration": [
+          "z2m-06p"
+        ],
+        "integration_scope": [
+          "z2m-06p"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-snzb-06p24",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "SNZB-06P24 24 GHz presence sensor",
+        "retail_identifier": "SNZB-06P24",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model documented: occupancy zones and radar sensitivity; coordinator and MQTT bridge required; no physical verification",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-06p24-in"
+        ],
+        "product": [
+          "sonoff-06p24-in"
+        ],
+        "retail_identifier": [
+          "sonoff-06p24-in"
+        ],
+        "india_listing": [
+          "sonoff-06p24-in"
+        ],
+        "protocol": [
+          "sonoff-06p24-in"
+        ],
+        "integration": [
+          "z2m-06p24"
+        ],
+        "integration_scope": [
+          "z2m-06p24"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-p116m",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Tapo",
+        "product": "P116M plug",
+        "retail_identifier": "P116M",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tplink-india-download"
+        ],
+        "product": [
+          "tplink-india-download"
+        ],
+        "retail_identifier": [
+          "tplink-india-download"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c110",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Tapo",
+        "product": "C110 camera",
+        "retail_identifier": "C110",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tplink-india-download"
+        ],
+        "product": [
+          "tplink-india-download"
+        ],
+        "retail_identifier": [
+          "tplink-india-download"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-tc70",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Tapo",
+        "product": "TC70 camera",
+        "retail_identifier": "TC70",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tplink-india-download"
+        ],
+        "product": [
+          "tplink-india-download"
+        ],
+        "retail_identifier": [
+          "tplink-india-download"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-l530b",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Tapo",
+        "product": "L530B bulb",
+        "retail_identifier": "L530B",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tplink-india-download"
+        ],
+        "product": [
+          "tplink-india-download"
+        ],
+        "retail_identifier": [
+          "tplink-india-download"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-l900-10",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Tapo",
+        "product": "L900-10 light strip",
+        "retail_identifier": "L900-10",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tplink-india-download"
+        ],
+        "product": [
+          "tplink-india-download"
+        ],
+        "retail_identifier": [
+          "tplink-india-download"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-l900-5",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Tapo",
+        "product": "L900-5 light strip",
+        "retail_identifier": "L900-5",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tplink-india-download"
+        ],
+        "product": [
+          "tplink-india-download"
+        ],
+        "retail_identifier": [
+          "tplink-india-download"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-l920-5",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Tapo",
+        "product": "L920-5 light strip",
+        "retail_identifier": "L920-5",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tapo-l920-in"
+        ],
+        "product": [
+          "tapo-l920-in"
+        ],
+        "retail_identifier": [
+          "tapo-l920-in"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-l920-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-l930-5",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Tapo",
+        "product": "L930-5 light strip",
+        "retail_identifier": "L930-5",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tapo-l930-in"
+        ],
+        "product": [
+          "tapo-l930-in"
+        ],
+        "retail_identifier": [
+          "tapo-l930-in"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "india_listing": [
+          "tapo-l930-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-s210",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Tapo",
+        "product": "S210 switch",
+        "retail_identifier": "S210",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tplink-india-download"
+        ],
+        "product": [
+          "tplink-india-download"
+        ],
+        "retail_identifier": [
+          "tplink-india-download"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-s220",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Tapo",
+        "product": "S220 switch",
+        "retail_identifier": "S220",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tplink-india-download"
+        ],
+        "product": [
+          "tplink-india-download"
+        ],
+        "retail_identifier": [
+          "tplink-india-download"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-h200",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Tapo",
+        "product": "H200 hub",
+        "retail_identifier": "H200",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tplink-india-download"
+        ],
+        "product": [
+          "tplink-india-download"
+        ],
+        "retail_identifier": [
+          "tplink-india-download"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-rv30-max",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Tapo",
+        "product": "RV30 Max robot vacuum",
+        "retail_identifier": "RV30 Max",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tplink-india-download"
+        ],
+        "product": [
+          "tplink-india-download"
+        ],
+        "retail_identifier": [
+          "tplink-india-download"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-rv20-max-plus",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Tapo",
+        "product": "RV20 Max Plus robot vacuum",
+        "retail_identifier": "RV20 Max Plus",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tplink-india-download"
+        ],
+        "product": [
+          "tplink-india-download"
+        ],
+        "retail_identifier": [
+          "tplink-india-download"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "kasa-hs100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Kasa",
+        "product": "HS100 plug",
+        "retail_identifier": "HS100",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tplink-india-download"
+        ],
+        "product": [
+          "tplink-india-download"
+        ],
+        "retail_identifier": [
+          "tplink-india-download"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "kasa-hs200",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Kasa",
+        "product": "HS200 switch",
+        "retail_identifier": "HS200",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tplink-india-download"
+        ],
+        "product": [
+          "tplink-india-download"
+        ],
+        "retail_identifier": [
+          "tplink-india-download"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "kasa-lb100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Kasa",
+        "product": "LB100 bulb",
+        "retail_identifier": "LB100",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tplink-india-download"
+        ],
+        "product": [
+          "tplink-india-download"
+        ],
+        "retail_identifier": [
+          "tplink-india-download"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "kasa-lb110",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Kasa",
+        "product": "LB110 bulb",
+        "retail_identifier": "LB110",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tplink-india-download"
+        ],
+        "product": [
+          "tplink-india-download"
+        ],
+        "retail_identifier": [
+          "tplink-india-download"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "kasa-lb130",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Kasa",
+        "product": "LB130 bulb",
+        "retail_identifier": "LB130",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tplink-india-download"
+        ],
+        "product": [
+          "tplink-india-download"
+        ],
+        "retail_identifier": [
+          "tplink-india-download"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "kasa-kl110",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link Kasa",
+        "product": "KL110 bulb",
+        "retail_identifier": "KL110",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Official supported-model list; Indian hardware revision and physical test unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tplink-india-download"
+        ],
+        "product": [
+          "tplink-india-download"
+        ],
+        "retail_identifier": [
+          "tplink-india-download"
+        ],
+        "india_support_listing": [
+          "tplink-india-download"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-zbmini",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "ZBMINI smart relay",
+        "retail_identifier": "ZBMINI",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Switch control; exact model documented, no physical test",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-zbmini-in"
+        ],
+        "product": [
+          "sonoff-zbmini-in"
+        ],
+        "retail_identifier": [
+          "sonoff-zbmini-in"
+        ],
+        "india_listing": [
+          "sonoff-zbmini-in"
+        ],
+        "protocol": [
+          "sonoff-zbmini-in"
+        ],
+        "integration": [
+          "sonoff-zbmini-z2m"
+        ],
+        "integration_scope": [
+          "sonoff-zbmini-z2m"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-zbminil2",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "ZBMINIL2 smart relay",
+        "retail_identifier": "ZBMINIL2",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Switch control; Zigbee end device, not router; exact model documented, no physical test",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-zbminil2-in"
+        ],
+        "product": [
+          "sonoff-zbminil2-in"
+        ],
+        "retail_identifier": [
+          "sonoff-zbminil2-in"
+        ],
+        "india_listing": [
+          "sonoff-zbminil2-in"
+        ],
+        "protocol": [
+          "sonoff-zbminil2-in"
+        ],
+        "integration": [
+          "sonoff-zbminil2-z2m"
+        ],
+        "integration_scope": [
+          "sonoff-zbminil2-z2m"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-zbminir2",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "ZBMINIR2 smart relay",
+        "retail_identifier": "ZBMINIR2",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Switch control and detached relay settings; exact model documented, no physical test",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-zbminir2-in"
+        ],
+        "product": [
+          "sonoff-zbminir2-in"
+        ],
+        "retail_identifier": [
+          "sonoff-zbminir2-in"
+        ],
+        "india_listing": [
+          "sonoff-zbminir2-in"
+        ],
+        "protocol": [
+          "sonoff-zbminir2-in"
+        ],
+        "integration": [
+          "sonoff-zbminir2-z2m"
+        ],
+        "integration_scope": [
+          "sonoff-zbminir2-z2m"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-dongle-e",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "ZBDongle-E USB Zigbee coordinator",
+        "retail_identifier": "ZBDongle-E",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Adapter support documented; compatible coordinator firmware required; no physical test",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-dongle-e-in"
+        ],
+        "product": [
+          "sonoff-dongle-e-in"
+        ],
+        "retail_identifier": [
+          "sonoff-dongle-e-in"
+        ],
+        "india_listing": [
+          "sonoff-dongle-e-in"
+        ],
+        "protocol": [
+          "sonoff-dongle-e-in"
+        ],
+        "integration": [
+          "z2m-ember"
+        ],
+        "integration_scope": [
+          "z2m-ember"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-dongle-p",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "ZBDongle-P USB Zigbee coordinator",
+        "retail_identifier": "ZBDongle-P",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Adapter support documented; compatible coordinator firmware required; no physical test",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-dongle-p-in"
+        ],
+        "product": [
+          "sonoff-dongle-p-in"
+        ],
+        "retail_identifier": [
+          "sonoff-dongle-p-in"
+        ],
+        "india_listing": [
+          "sonoff-dongle-p-in"
+        ],
+        "protocol": [
+          "sonoff-dongle-p-in"
+        ],
+        "integration": [
+          "z2m-zstack"
+        ],
+        "integration_scope": [
+          "z2m-zstack"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-snzb-01p",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "SNZB-01P wireless button",
+        "retail_identifier": "SNZB-01P",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Button actions and battery; sleeping end device; coordinator and MQTT bridge required.",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-snzb-01p-in"
+        ],
+        "product": [
+          "sonoff-snzb-01p-in"
+        ],
+        "retail_identifier": [
+          "sonoff-snzb-01p-in"
+        ],
+        "india_listing": [
+          "sonoff-snzb-01p-in"
+        ],
+        "protocol": [
+          "sonoff-snzb-01p-in"
+        ],
+        "integration": [
+          "sonoff-snzb-01p-in",
+          "sonoff-snzb-01p-integration"
+        ],
+        "integration_scope": [
+          "sonoff-snzb-01p-in",
+          "sonoff-snzb-01p-integration"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-snzb-02d",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "SNZB-02D LCD temperature and humidity sensor",
+        "retail_identifier": "SNZB-02D",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Temperature and humidity reporting; upstream notes reporting parameters can reset after firmware update; coordinator and MQTT bridge required.",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-snzb-02d-in"
+        ],
+        "product": [
+          "sonoff-snzb-02d-in"
+        ],
+        "retail_identifier": [
+          "sonoff-snzb-02d-in"
+        ],
+        "india_listing": [
+          "sonoff-snzb-02d-in"
+        ],
+        "protocol": [
+          "sonoff-snzb-02d-in"
+        ],
+        "integration": [
+          "sonoff-snzb-02d-in",
+          "sonoff-snzb-02d-integration"
+        ],
+        "integration_scope": [
+          "sonoff-snzb-02d-in",
+          "sonoff-snzb-02d-integration"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-minir4m",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "MINIR4M Matter smart relay",
+        "retail_identifier": "MINIR4M",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Matter over Wi-Fi",
+        "integration": "Matter",
+        "integration_scope": "India listing names Matter and Home Assistant; official integration supports local communication. Exact device commissioning, hardware revision and offline setup untested.",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-minir4m-in"
+        ],
+        "product": [
+          "sonoff-minir4m-in"
+        ],
+        "retail_identifier": [
+          "sonoff-minir4m-in"
+        ],
+        "india_listing": [
+          "sonoff-minir4m-in"
+        ],
+        "protocol": [
+          "sonoff-minir4m-in"
+        ],
+        "integration": [
+          "sonoff-minir4m-in",
+          "sonoff-minir4m-integration"
+        ],
+        "integration_scope": [
+          "sonoff-minir4m-in",
+          "sonoff-minir4m-integration"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-p110",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo P110 Wi-Fi energy monitoring plug",
+        "retail_identifier": "P110",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Exact model listed by official Home Assistant integration; Indian revision, socket/voltage and physical operation unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-p110-in"
+        ],
+        "product": [
+          "tapo-p110-in"
+        ],
+        "retail_identifier": [
+          "tapo-p110-in"
+        ],
+        "india_listing": [
+          "tapo-p110-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "protocol": [
+          "tapo-p110-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-p100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo P100 smart plug",
+        "retail_identifier": "P100",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Exact model listed by official Home Assistant integration; Indian revision, socket/voltage and physical operation unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tapo-p100-in"
+        ],
+        "product": [
+          "tapo-p100-in"
+        ],
+        "retail_identifier": [
+          "tapo-p100-in"
+        ],
+        "india_support_listing": [
+          "tapo-p100-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-p115",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo P115 smart plug",
+        "retail_identifier": "P115",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Exact model listed by official Home Assistant integration; Indian revision, socket/voltage and physical operation unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tapo-p115-in"
+        ],
+        "product": [
+          "tapo-p115-in"
+        ],
+        "retail_identifier": [
+          "tapo-p115-in"
+        ],
+        "india_support_listing": [
+          "tapo-p115-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-l530e",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo L530E Wi-Fi multicolor bulb",
+        "retail_identifier": "L530E",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Exact model listed by official Home Assistant integration; Indian revision, socket/voltage and physical operation unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-l530e-in"
+        ],
+        "product": [
+          "tapo-l530e-in"
+        ],
+        "retail_identifier": [
+          "tapo-l530e-in"
+        ],
+        "india_listing": [
+          "tapo-l530e-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "protocol": [
+          "tapo-l530e-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-l510e",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo L510E smart bulb",
+        "retail_identifier": "L510E",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Exact model listed by official Home Assistant integration; Indian revision, socket/voltage and physical operation unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tapo-l510e-in"
+        ],
+        "product": [
+          "tapo-l510e-in"
+        ],
+        "retail_identifier": [
+          "tapo-l510e-in"
+        ],
+        "india_support_listing": [
+          "tapo-l510e-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c100",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C100 Wi-Fi security camera",
+        "retail_identifier": "C100",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Exact model listed by official Home Assistant integration; Indian revision, socket/voltage and physical operation unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c100-in"
+        ],
+        "product": [
+          "tapo-c100-in"
+        ],
+        "retail_identifier": [
+          "tapo-c100-in"
+        ],
+        "india_listing": [
+          "tapo-c100-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "protocol": [
+          "tapo-c100-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c200",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C200 Wi-Fi pan/tilt security camera",
+        "retail_identifier": "C200",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Exact model listed by official Home Assistant integration; Indian revision, socket/voltage and physical operation unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c200-in"
+        ],
+        "product": [
+          "tapo-c200-in"
+        ],
+        "retail_identifier": [
+          "tapo-c200-in"
+        ],
+        "india_listing": [
+          "tapo-c200-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "protocol": [
+          "tapo-c200-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c210",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C210 Wi-Fi pan/tilt security camera",
+        "retail_identifier": "C210",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "TP-Link Smart Home",
+        "integration_scope": "Exact model listed by official Home Assistant integration; Indian revision, socket/voltage and physical operation unverified",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c210-in"
+        ],
+        "product": [
+          "tapo-c210-in"
+        ],
+        "retail_identifier": [
+          "tapo-c210-in"
+        ],
+        "india_listing": [
+          "tapo-c210-in"
+        ],
+        "integration": [
+          "ha-tplink-models"
+        ],
+        "integration_scope": [
+          "ha-tplink-models"
+        ],
+        "protocol": [
+          "tapo-c210-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c310",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C310 outdoor camera",
+        "retail_identifier": "C310",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "Tapo Cameras Control (community)",
+        "integration_scope": "Upstream lists user-reported model support; not official core model certification; firmware and ONVIF event support may vary",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c310-in"
+        ],
+        "product": [
+          "tapo-c310-in"
+        ],
+        "retail_identifier": [
+          "tapo-c310-in"
+        ],
+        "india_listing": [
+          "tapo-c310-in"
+        ],
+        "protocol": [
+          "tapo-c310-in"
+        ],
+        "integration": [
+          "tapo-community-camera"
+        ],
+        "integration_scope": [
+          "tapo-community-camera"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c320ws",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C320WS outdoor camera",
+        "retail_identifier": "C320WS",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "Tapo Cameras Control (community)",
+        "integration_scope": "Upstream lists user-reported model support; not official core model certification; firmware and ONVIF event support may vary",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c320ws-in"
+        ],
+        "product": [
+          "tapo-c320ws-in"
+        ],
+        "retail_identifier": [
+          "tapo-c320ws-in"
+        ],
+        "india_listing": [
+          "tapo-c320ws-in"
+        ],
+        "protocol": [
+          "tapo-c320ws-in"
+        ],
+        "integration": [
+          "tapo-community-camera"
+        ],
+        "integration_scope": [
+          "tapo-community-camera"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c500",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C500 outdoor camera",
+        "retail_identifier": "C500",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "Tapo Cameras Control (community)",
+        "integration_scope": "Upstream lists user-reported model support; not official core model certification; firmware and ONVIF event support may vary",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c500-in"
+        ],
+        "product": [
+          "tapo-c500-in"
+        ],
+        "retail_identifier": [
+          "tapo-c500-in"
+        ],
+        "india_listing": [
+          "tapo-c500-in"
+        ],
+        "protocol": [
+          "tapo-c500-in"
+        ],
+        "integration": [
+          "tapo-community-camera"
+        ],
+        "integration_scope": [
+          "tapo-community-camera"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c510w",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C510W outdoor camera",
+        "retail_identifier": "C510W",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi",
+        "integration": "Tapo Cameras Control (community)",
+        "integration_scope": "Upstream lists user-reported model support; not official core model certification; firmware and ONVIF event support may vary",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c510w-in"
+        ],
+        "product": [
+          "tapo-c510w-in"
+        ],
+        "retail_identifier": [
+          "tapo-c510w-in"
+        ],
+        "india_listing": [
+          "tapo-c510w-in"
+        ],
+        "protocol": [
+          "tapo-c510w-in"
+        ],
+        "integration": [
+          "tapo-community-camera"
+        ],
+        "integration_scope": [
+          "tapo-community-camera"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "sonoff-snzb-05p",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "SONOFF",
+        "product": "SNZB-05P water leak sensor",
+        "retail_identifier": "SNZB-05P",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Zigbee 3.0",
+        "integration": "Zigbee2MQTT",
+        "integration_scope": "Exact model documented, coordinator and MQTT bridge required; physical operation untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "sonoff-05p-in"
+        ],
+        "product": [
+          "sonoff-05p-in"
+        ],
+        "retail_identifier": [
+          "sonoff-05p-in"
+        ],
+        "india_listing": [
+          "sonoff-05p-in"
+        ],
+        "protocol": [
+          "z2m-05p"
+        ],
+        "integration": [
+          "z2m-05p"
+        ],
+        "integration_scope": [
+          "z2m-05p"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c425",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C425",
+        "retail_identifier": "C425",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Tapo Cameras Control (community)",
+        "integration_scope": "Battery camera; community upstream model list; ONVIF events may be unavailable",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c425-in"
+        ],
+        "product": [
+          "tapo-c425-in"
+        ],
+        "retail_identifier": [
+          "tapo-c425-in"
+        ],
+        "india_listing": [
+          "tapo-c425-in"
+        ],
+        "integration": [
+          "tapo-community-camera"
+        ],
+        "integration_scope": [
+          "tapo-community-camera"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c410",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C410",
+        "retail_identifier": "C410",
+        "hardware_revision": null,
+        "india_listing": null,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Tapo Cameras Control (community)",
+        "integration_scope": "Battery camera; community upstream model list; ONVIF events may be unavailable",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": true
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c410-in"
+        ],
+        "product": [
+          "tapo-c410-in"
+        ],
+        "retail_identifier": [
+          "tapo-c410-in"
+        ],
+        "india_support_listing": [
+          "tapo-c410-in"
+        ],
+        "integration": [
+          "tapo-community-camera"
+        ],
+        "integration_scope": [
+          "tapo-community-camera"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c420s2",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C420S2",
+        "retail_identifier": "C420S2",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Tapo Cameras Control (community)",
+        "integration_scope": "Two-camera bundle, not two model records; community list includes C420S2; H200/C420 reload issue reported separately",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c420s2-in"
+        ],
+        "product": [
+          "tapo-c420s2-in"
+        ],
+        "retail_identifier": [
+          "tapo-c420s2-in"
+        ],
+        "india_listing": [
+          "tapo-c420s2-in"
+        ],
+        "integration": [
+          "tapo-community-camera"
+        ],
+        "integration_scope": [
+          "tapo-community-camera",
+          "tapo-c420-reload-issue"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "tapo-c530ws",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "TP-Link",
+        "product": "Tapo C530WS",
+        "retail_identifier": "C530WS",
+        "hardware_revision": "V2",
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "Wi-Fi or Ethernet",
+        "integration": "Tapo Cameras Control (community)",
+        "integration_scope": "Community model list; V2 Indian listing, exact firmware support untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "tapo-c530ws-v2-in"
+        ],
+        "product": [
+          "tapo-c530ws-v2-in"
+        ],
+        "retail_identifier": [
+          "tapo-c530ws-v2-in"
+        ],
+        "india_listing": [
+          "tapo-c530ws-v2-in"
+        ],
+        "integration": [
+          "tapo-community-camera"
+        ],
+        "integration_scope": [
+          "tapo-community-camera"
+        ],
+        "hardware_revision": [
+          "tapo-c530ws-v2-in"
+        ],
+        "protocol": [
+          "tapo-c530ws-v2-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "xiaomi-ac-m16-sc",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Xiaomi",
+        "product": "Smart Air Purifier 4",
+        "retail_identifier": "AC-M16-SC",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": "2.4 GHz Wi-Fi; MiOT",
+        "integration": "Xiaomi Home (official core xiaomi_miio)",
+        "integration_scope": "Exact AC-M16-SC maps to zhimi.airp.mb5; on/off and preset controls documented; firmware and Indian physical operation untested",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": "100–240 V AC, 50/60 Hz",
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "xiaomi-ac-m16-in"
+        ],
+        "product": [
+          "xiaomi-ac-m16-in"
+        ],
+        "retail_identifier": [
+          "xiaomi-ac-m16-in"
+        ],
+        "india_listing": [
+          "xiaomi-ac-m16-in"
+        ],
+        "protocol": [
+          "xiaomi-ac-m16-in",
+          "ha-xiaomi-miio"
+        ],
+        "integration": [
+          "ha-xiaomi-miio"
+        ],
+        "integration_scope": [
+          "ha-xiaomi-miio"
+        ],
+        "voltage": [
+          "xiaomi-ac-m16-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "xiaomi-ac-m18-sc",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "Xiaomi",
+        "product": "Mijia Smart Air Purifier 4 Compact",
+        "retail_identifier": "AC-M18-SC",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Xiaomi Miot (community candidate)",
+        "integration_scope": "Community AC-M18-SC mapping to zhimi.airp.cpa4 and release improvement; historical core identifier mismatch, revision-dependent firmware reports; India variant compatibility unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": "200–240 V AC, 50/60 Hz",
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "xiaomi-ac-m18-in"
+        ],
+        "product": [
+          "xiaomi-ac-m18-in"
+        ],
+        "retail_identifier": [
+          "xiaomi-ac-m18-in"
+        ],
+        "india_listing": [
+          "xiaomi-ac-m18-in"
+        ],
+        "integration": [
+          "xiaomi-compact-miot-release"
+        ],
+        "integration_scope": [
+          "xiaomi-compact-mapping",
+          "xiaomi-compact-miot-release",
+          "xiaomi-compact-ha-issue"
+        ],
+        "voltage": [
+          "xiaomi-ac-m18-in"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "ikea-tradfri-driver-30w",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "IKEA",
+        "product": "TRADFRI 30 W wireless LED driver",
+        "retail_identifier": "403.426.62",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Zigbee2MQTT (candidate mapping)",
+        "integration_scope": "Upstream lists 30 W ICPSHC24 driver; exact Indian article-to-hardware revision mapping unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "ikea-tradfri-30-in"
+        ],
+        "product": [
+          "ikea-tradfri-30-in"
+        ],
+        "retail_identifier": [
+          "ikea-tradfri-30-in"
+        ],
+        "india_listing": [
+          "ikea-tradfri-30-in"
+        ],
+        "integration": [
+          "z2m-tradfri-drivers"
+        ],
+        "integration_scope": [
+          "ikea-tradfri-30-in",
+          "z2m-tradfri-drivers"
+        ]
+      },
+      "contradictions": []
+    },
+    {
+      "id": "ikea-tradfri-driver-10w",
+      "observed_on": "2026-12-16",
+      "status": "under-review",
+      "fields": {
+        "brand": "IKEA",
+        "product": "TRADFRI 10 W wireless LED driver",
+        "retail_identifier": "303.561.88",
+        "hardware_revision": null,
+        "india_listing": true,
+        "current_stock": null,
+        "protocol": null,
+        "integration": "Zigbee2MQTT (candidate mapping)",
+        "integration_scope": "Upstream lists 10 W ICPSHC24 driver; exact Indian article-to-hardware revision mapping unresolved",
+        "local_control": null,
+        "cloud_dependency": null,
+        "offline_setup": null,
+        "physical_test": null,
+        "voltage": null,
+        "india_support_listing": null
+      },
+      "evidence": {
+        "brand": [
+          "ikea-tradfri-10-in"
+        ],
+        "product": [
+          "ikea-tradfri-10-in"
+        ],
+        "retail_identifier": [
+          "ikea-tradfri-10-in"
+        ],
+        "india_listing": [
+          "ikea-tradfri-10-in"
+        ],
+        "integration": [
+          "z2m-tradfri-drivers"
+        ],
+        "integration_scope": [
+          "ikea-tradfri-10-in",
+          "z2m-tradfri-drivers"
+        ]
+      },
+      "contradictions": []
+    }
+  ],
+  "notes": "Retail EAN/SKU is not a hardware revision. Family-level compatibility is not exact-model certification. Null physical_test means no physical-test evidence; no device was tested. Historical availability is retained separately from current stock.\nSecond expansion: product-specific claims, distinct tariff offers, and exact model names are retained as partial observations. No purchase, installation, retail stock check or device testing was performed. Unknown is null.\nThird expansion: Product-level partial observations; unknown fields retained and no physical testing or transactions claimed.\nFourth expansion: Three SONOFF models separately matched against exact Zigbee2MQTT documentation and Indian storefront; stock and firmware remain unknown.\nFifth expansion: India download catalog and HA supported-model list intersected by exact model; no inference of retail availability from support listings. Tapo H110 launch saved as lead only, not confirmed HA support. SONOFF dongle-E store text has conflicting chipset wording; rely on exact adapter documentation and confirm hardware before purchase.\nAdditional exact-model evidence: SNZB-01P, SNZB-02D and MINIR4M. Existing switches, coordinators and strip records from the concurrent branch update were deduplicated. India listing is not retail stock or a physical test.\nSixth expansion: Eight previously queued exact Tapo models now structured. Support-only listings do not establish Indian sales; no stock or physical testing claimed.\nSeventh expansion: Four cameras use upstream community support evidence, not the official HA core supported model list. Indian product listings do not establish retail stock; physical tests absent.\nEighth expansion: Battery-powered cameras may not provide ONVIF events. C420S2 is a bundle observation, not two device models. Community upstream issue 1496 is a specific H200/C420 firmware report, not a physical test performed here.\nNinth expansion: Xiaomi purifier 4 exact retail model maps to official HA support. Compact community support and historical core mismatch are preserved, without firmware modification advice. IKEA 10 W and 30 W driver observations remain held pending article-to-hardware mapping."
+}
