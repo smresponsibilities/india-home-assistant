@@ -24,6 +24,8 @@ class MaintenanceTests(unittest.TestCase):
         self.assertIn("contents: read", workflow)
         self.assertIn("pull-requests: write", workflow)
         self.assertIn("Rehearse review publisher without writes", workflow)
+        rehearsal = workflow.split("      - name: Rehearse review publisher without writes", 1)[1].split("      - name:", 1)[0]
+        self.assertNotIn("        if:", rehearsal)
         self.assertIn("--dry-run", workflow)
         self.assertIn("git diff --exit-code", workflow)
 
