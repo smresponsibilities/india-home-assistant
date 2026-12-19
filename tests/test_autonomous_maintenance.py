@@ -13,6 +13,17 @@ from unittest.mock import patch
 
 
 class MaintenanceTests(unittest.TestCase):
+    def test_workflow_publication_requires_explicit_opt_in(self):
+        workflow = (Path(__file__).resolve().parents[1] /
+                    ".github/workflows/autonomous-maintenance.yml").read_text()
+        self.assertIn("vars.MAINTENANCE_REVIEW_PUBLISH_ENABLED == 'true'", workflow)
+        self.assertIn("github.event_name == 'schedule'", workflow)
+        self.assertIn("github.ref == 'refs/heads/main'", workflow)
+        self.assertIn("github.event_name == 'pull_request'", workflow)
+        self.assertIn('args+=(--offline); mode=monthly', workflow)
+        self.assertIn("contents: read", workflow)
+        self.assertIn("pull-requests: write", workflow)
+
     def test_identity(self):
         self.assertEqual(repo_key("https://github.com/Owner/Repo.git"), "owner/repo")
         for url in ("https://github.com/a/b/issues/1", "https://github.com@evil.com/a/b",
