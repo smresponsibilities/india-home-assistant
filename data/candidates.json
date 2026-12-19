@@ -328,5 +328,11 @@
     "status": "requires-manual-verification",
     "reason": "MIT Home Assistant integration for Carrier Midea India IR air conditioners. It implements the Midea 48-bit frame directly, documents captured timings/checksums, distinguishes hardware-verified from inferred commands, and tests the encoder against frames recorded from a real RG56CMI-B0 remote. Exact AC/remote compatibility, assumed-state limitations and broader physical-device coverage still need independent verification.",
     "checked_on": "2026-12-19"
+  },
+  {
+    "url": "https://github.com/allusv/atomberg-local",
+    "status": "requires-manual-verification",
+    "reason": "MIT Home Assistant integration for local control of Atomberg smart BLDC fans over LAN UDP and Bluetooth, without cloud/account dependency after provisioning. README documents discovery, Wi-Fi/BLE fallback, power/speed/sleep/timer/light entities, HACS installation and series-based capability mapping; only S2/Renesa Elite is explicitly hardware-verified and model mapping is described as approximate. Verify protocol provenance, compatibility across models, BLE/LAN security, onboarding dependency and maintainer permission before admission.",
+    "checked_on": "2026-12-19"
   }
 ]
